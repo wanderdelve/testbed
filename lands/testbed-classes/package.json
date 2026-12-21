@@ -1,0 +1,28 @@
+{
+  "slug": "testbed-classes",
+  "name": "Testbed classes",
+  "version": "0.2",
+  "format": "1.0",
+  "dependencies": [
+    {
+      "slug": "stock-objects",
+      "version": "1.0"
+    },
+    {
+      "slug": "stock-gameplay",
+      "version": "1.0"
+    },
+    {
+      "slug": "stock-grounds",
+      "version": "1.0"
+    },
+    {
+      "slug": "stock-models",
+      "version": "1.0"
+    },
+    {
+      "slug": "stock-audio",
+      "version": "1.0"
+    }
+  ]
+}
