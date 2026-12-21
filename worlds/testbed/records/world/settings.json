@@ -1,0 +1,47 @@
+{
+  "scores": ["barrow-mounds", "broken-tower", "harbor-watch", "hearth-village", "old-mine", "open-vale", "quiet-abbey", "wary-farmstead"],
+  "name": "Testbed",
+  "levelCap": 20,
+  "origins": [
+    {
+      "origin": "stock-gameplay:human",
+      "arrivals": ["testbed-verdant:g3pgq6ml"],
+      "classes": ["testbed-classes:adventur", "stock-gameplay:warrior", "stock-gameplay:paladin", "stock-gameplay:druid", "stock-gameplay:mage"]
+    },
+    {
+      "origin": "stock-gameplay:elf",
+      "arrivals": ["testbed-verdant:g3pgq6ml"],
+      "classes": ["testbed-classes:adventur", "stock-gameplay:warrior", "stock-gameplay:paladin", "stock-gameplay:druid", "stock-gameplay:mage"]
+    },
+    {
+      "origin": "stock-gameplay:dwarf",
+      "arrivals": ["testbed-verdant:g3pgq6ml"],
+      "classes": ["testbed-classes:adventur", "stock-gameplay:warrior", "stock-gameplay:paladin", "stock-gameplay:druid", "stock-gameplay:mage"]
+    },
+    {
+      "origin": "stock-gameplay:halfling",
+      "arrivals": ["testbed-verdant:g3pgq6ml"],
+      "classes": ["testbed-classes:adventur", "stock-gameplay:warrior", "stock-gameplay:paladin", "stock-gameplay:druid", "stock-gameplay:mage"]
+    },
+    {
+      "origin": "stock-gameplay:gnome",
+      "arrivals": ["testbed-verdant:g3pgq6ml"],
+      "classes": ["testbed-classes:adventur", "stock-gameplay:warrior", "stock-gameplay:paladin", "stock-gameplay:druid", "stock-gameplay:mage"]
+    }
+  ],
+  "professions": {
+    "blacksmithing": "stock-gameplay:blacksmithing",
+    "mining": "stock-gameplay:mining",
+    "herbalism": "stock-gameplay:herbalism",
+    "alchemy": "stock-gameplay:alchemy",
+    "tailoring": "stock-gameplay:tailoring",
+    "first-aid": "stock-gameplay:first-aid",
+    "skinning": "stock-gameplay:skinning",
+    "leatherworking": "stock-gameplay:leatherworking",
+    "enchanting": "stock-gameplay:enchanting",
+    "engineering": "stock-gameplay:engineering",
+    "fishing": "stock-gameplay:fishing",
+    "cooking": "stock-gameplay:cooking"
+  },
+  "classes": ["testbed-classes:adventur", "stock-gameplay:warrior", "stock-gameplay:paladin", "stock-gameplay:druid", "stock-gameplay:mage"]
+}

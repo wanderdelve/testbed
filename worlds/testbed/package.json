@@ -1,0 +1,50 @@
+{
+  "slug": "testbed",
+  "name": "Testbed",
+  "version": "0.6",
+  "format": "1.0",
+  "dependencies": [
+    {
+      "slug": "stock-objects",
+      "version": "1.0",
+      "hash": "6e615d2891aa0ae15c633e7be00351f7f42cf0b5174fcd9221285d0644579ad9"
+    },
+    {
+      "slug": "stock-gameplay",
+      "version": "1.0",
+      "hash": "5621de4b160121fb49e1333a2b14d5df35955694034a95db30bfba25ffb2732c"
+    },
+    {
+      "slug": "stock-grounds",
+      "version": "1.0",
+      "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+    },
+    {
+      "slug": "stock-models",
+      "version": "1.0",
+      "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+    },
+    {
+      "slug": "stock-audio",
+      "version": "1.0",
+      "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+    },
+    {
+      "slug": "testbed-classes",
+      "version": "0.2"
+    },
+    {
+      "slug": "testbed-main",
+      "version": "0.2"
+    },
+    {
+      "slug": "testbed-verdant",
+      "version": "0.2"
+    },
+    {
+      "slug": "stock-soundfonts",
+      "version": "1.0",
+      "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+    }
+  ]
+}

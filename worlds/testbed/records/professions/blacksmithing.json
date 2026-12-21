@@ -1,0 +1,69 @@
+{
+  "$overrides": "stock-gameplay:blacksmithing",
+  "notes": "The testbed's change to stock Blacksmithing: a starter recipe and a trained one of its own, with their items, and no Copper Bracers.",
+  "items": [
+    {
+      "id": "nails",
+      "name": "Testbed Nails",
+      "icon": "weight",
+      "quality": "common",
+      "itemLevel": 5,
+      "description": "What a new smith makes first: a recipe learned with the profession.",
+      "price": 2,
+      "stack": 50
+    },
+    {
+      "id": "horseshoe",
+      "name": "Testbed Horseshoe",
+      "icon": "weight",
+      "quality": "common",
+      "itemLevel": 15,
+      "description": "Proof that a world can add to a stock profession.",
+      "price": 12,
+      "stack": 20
+    }
+  ],
+  "recipes": [
+    {
+      "id": "nails",
+      "learn": 1,
+      "gray": 30,
+      "station": "anvil",
+      "tool": "stock-gameplay:smithing-hammer",
+      "time": 2,
+      "reagents": [
+        {
+          "item": "stock-gameplay:copper-bar",
+          "count": 1
+        }
+      ],
+      "makes": {
+        "item": "stock-gameplay:blacksmithing/nails",
+        "count": 5
+      }
+    },
+    {
+      "id": "horseshoe",
+      "learn": 1,
+      "gray": 40,
+      "cost": 5,
+      "station": "anvil",
+      "tool": "stock-gameplay:smithing-hammer",
+      "time": 2,
+      "reagents": [
+        {
+          "item": "stock-gameplay:copper-bar",
+          "count": 1
+        }
+      ],
+      "makes": {
+        "item": "stock-gameplay:blacksmithing/horseshoe",
+        "count": 2
+      }
+    }
+  ],
+  "remove": {
+    "recipes": ["copper-bracers"],
+    "drops": ["plans-copper-bracers"]
+  }
+}
