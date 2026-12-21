@@ -1,0 +1,9 @@
+{
+  "id": "mobgl023",
+  "creature": "stock-gameplay:bandit-thief",
+  "at": [12438.2, null, 13775.8],
+  "yaw": 17,
+  "levels": [3, 4],
+  "respawn": 90,
+  "wander": 12
+}

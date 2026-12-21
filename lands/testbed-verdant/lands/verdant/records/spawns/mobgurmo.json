@@ -1,0 +1,10 @@
+{
+  "id": "mobgurmo",
+  "creature": "stock-gameplay:stag",
+  "at": [12575.5, null, 18800],
+  "yaw": 28,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild163"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "whwidow0",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Marta Coyle",
+  "title": "Widow of Westhill",
+  "dialogue": "whwidow0",
+  "lean": "feminine",
+  "at": [12346, 20.3, 16990],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:well-water", "stock-gameplay:mild-spices"]
+  }
+}

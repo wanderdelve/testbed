@@ -1,0 +1,10 @@
+{
+  "id": "mobilnos",
+  "creature": "stock-gameplay:stag",
+  "at": [16915.4, null, 14954.1],
+  "yaw": 277,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild047"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mob64ms3",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [11768.1, 55.1, 15970.7],
+  "yaw": 358,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spwbandt"
+}

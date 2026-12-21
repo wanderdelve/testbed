@@ -1,0 +1,14 @@
+{
+  "id": "slabmzn4",
+  "at": [20282, 68.47, 16348],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [39, 0],
+    [64, 0],
+    [64, 10],
+    [39, 10]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru051"
+}

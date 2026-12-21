@@ -1,0 +1,16 @@
+{
+  "id": "slabjhxp",
+  "at": [16535.75, 22, 20528.16],
+  "turn": [130, -46.64, 0],
+  "outline": [
+    [0, 0],
+    [7.04, 0],
+    [3.52, 12.38]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#9a8a5a",
+    "preset": "thatch"
+  },
+  "template": "bstru089"
+}

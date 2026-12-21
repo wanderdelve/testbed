@@ -1,0 +1,14 @@
+{
+  "id": "slab5vcy",
+  "at": [20676, 140.94, 16286],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [28, 0],
+    [28, 4.5],
+    [0, 4.5]
+  ],
+  "thickness": 1.5,
+  "surface": "stoneBlocks",
+  "template": "bstru041"
+}

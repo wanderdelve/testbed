@@ -1,0 +1,9 @@
+{
+  "id": "ashgrain",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "name": "Sack of Ashby Grain",
+  "icon": "wheat",
+  "description": "Oats, stamped with an A in tar. Chewed at one corner."
+}

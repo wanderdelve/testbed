@@ -1,0 +1,10 @@
+{
+  "id": "mobugi2s",
+  "creature": "stock-gameplay:stag",
+  "at": [20574.7, null, 13732.1],
+  "yaw": 122,
+  "levels": [8, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild050"
+}

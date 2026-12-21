@@ -1,0 +1,17 @@
+{
+  "id": "slabste9",
+  "at": [14569.01, 7.42, 20697.51],
+  "turn": [150, -90, 0],
+  "outline": [
+    [0, 0],
+    [5.8, 0],
+    [5.8, 7],
+    [0, 7]
+  ],
+  "thickness": 0.8,
+  "surface": {
+    "color": "#9a8a5a",
+    "preset": "thatch"
+  },
+  "template": "bstru089"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobgl012",
+  "creature": "stock-gameplay:hornet",
+  "at": [12482.6, null, 13092.3],
+  "yaw": 323,
+  "levels": [2, 3],
+  "respawn": 60,
+  "wander": 20
+}

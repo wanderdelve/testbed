@@ -1,0 +1,14 @@
+{
+  "id": "slabuboz",
+  "at": [11673, 70.98, 16077.6],
+  "turn": [90, -90, 0],
+  "outline": [
+    [0, 0],
+    [15.2, 0],
+    [15.2, 3.5],
+    [0, 3.5]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru057"
+}

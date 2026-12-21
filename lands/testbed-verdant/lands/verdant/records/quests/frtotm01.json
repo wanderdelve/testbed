@@ -1,0 +1,64 @@
+{
+  "id": "frtotm01",
+  "name": "Who Leads Them",
+  "level": 9,
+  "zone": "brackenv",
+  "giver": "swharpnr",
+  "text": {
+    "offer": "The wet ones carry these. Shell, bone, kelp. Same marks on every one. Somebody makes them. Bring me six from the raiders, west by the river or east past the point, and I'll tell you who.",
+    "summary": "Bring 6 Frogman Totems from the frogmen raiders west or east of Saltwick.",
+    "waiting": "Six. Wet ones have plenty.",
+    "done": "Same marks. A caller. A tidecaller, the old fishers said, though I thought it was a story. He'll be on the shore somewhere, far west, away from the fighting."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "frtotem1",
+      "count": 6,
+      "text": "Frogman Totem",
+      "drops": [
+        {
+          "creature": "stock-gameplay:amphen-hunter",
+          "area": "afrraid0",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock-gameplay:amphen-hunter",
+          "area": "afreast0",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock-gameplay:amphen-spearthrower",
+          "area": "afrraid0",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock-gameplay:amphen-spearthrower",
+          "area": "afreast0",
+          "chance": 0.5
+        }
+      ],
+      "mapAreas": ["afrraid0", "afreast0"]
+    }
+  ],
+  "requiredLevel": 7,
+  "after": ["frvill01"],
+  "hub": "hub00005",
+  "rewards": {
+    "xpScale": 0.49,
+    "choice": [
+      {
+        "item": "stock-gameplay:chainmail-leggings"
+      },
+      {
+        "item": "stock-gameplay:militia-helm"
+      },
+      {
+        "item": "stock-gameplay:homespun-robe"
+      },
+      {
+        "item": "stock-gameplay:tanned-gloves"
+      }
+    ]
+  }
+}

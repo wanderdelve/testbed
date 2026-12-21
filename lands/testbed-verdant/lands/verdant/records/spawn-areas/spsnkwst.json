@@ -1,0 +1,14 @@
+{
+  "id": "spsnkwst",
+  "area": "asnkwst0",
+  "notes": "Southvale snakes (5-6)",
+  "spawns": [
+    {
+      "density": 6,
+      "respawn": 150,
+      "creature": "stock-gameplay:snake",
+      "levels": [5, 6],
+      "wander": 60
+    }
+  ]
+}

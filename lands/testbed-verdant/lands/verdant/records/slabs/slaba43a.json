@@ -1,0 +1,14 @@
+{
+  "id": "slaba43a",
+  "at": [15772, 25.83, 17178],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [39, 0],
+    [64, 0],
+    [64, 10],
+    [39, 10]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru051"
+}

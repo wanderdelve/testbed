@@ -1,0 +1,76 @@
+{
+  "id": "pgore001",
+  "name": "Ore Samples",
+  "level": 9,
+  "zone": "brackenv",
+  "giver": "pgsmith0",
+  "text": {
+    "offer": "There's an old working on the slope west of the yard, the mine with the timber mouth. Lumps of ore lying all round it that nobody's bothered to pick up. Bring me six. I want to know what's in this mountain before I go up it.",
+    "summary": "Gather 6 lumps of ore round the old mine mouth west of the gate's yard.",
+    "waiting": "Ore?",
+    "done": "Look at that grain. Iron, and something brighter in it. Greyspur iron. I knew it."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "pool:ore",
+      "count": 6,
+      "text": "Ore samples gathered",
+      "time": 2,
+      "mapAreas": ["pool:ore"]
+    }
+  ],
+  "requiredLevel": 8,
+  "objectPools": [
+    {
+      "id": "ore",
+      "type": "stock-objects:bcave012",
+      "spots": [
+        {
+          "at": [15500, 13360],
+          "yaw": 0.3,
+          "scale": 0.6
+        },
+        {
+          "at": [15520, 13440],
+          "yaw": 1.6,
+          "scale": 0.6
+        },
+        {
+          "at": [15560, 13355],
+          "yaw": 2.4,
+          "scale": 0.6
+        },
+        {
+          "at": [15585, 13440],
+          "yaw": 0.9,
+          "scale": 0.6
+        },
+        {
+          "at": [15490, 13420],
+          "yaw": 2.9,
+          "scale": 0.6
+        },
+        {
+          "at": [15600, 13385],
+          "yaw": 1.2,
+          "scale": 0.6
+        },
+        {
+          "at": [15530, 13460],
+          "yaw": 2,
+          "scale": 0.6
+        },
+        {
+          "at": [15570, 13470],
+          "yaw": 0.5,
+          "scale": 0.6
+        }
+      ]
+    }
+  ],
+  "hub": "hub00003",
+  "rewards": {
+    "xpScale": 0.97
+  }
+}

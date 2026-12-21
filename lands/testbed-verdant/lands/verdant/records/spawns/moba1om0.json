@@ -1,0 +1,10 @@
+{
+  "id": "moba1om0",
+  "creature": "stock-gameplay:wolf",
+  "at": [16670.5, null, 18513.6],
+  "yaw": 220,
+  "levels": [7, 9],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild174"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobgaj86",
+  "creature": "stock-gameplay:snake",
+  "at": [18279.5, null, 16682.7],
+  "yaw": 136,
+  "levels": [7, 8],
+  "respawn": 150,
+  "wander": 60,
+  "spawnArea": "spsnkeas"
+}

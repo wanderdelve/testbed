@@ -1,0 +1,52 @@
+{
+  "id": "kbstor01",
+  "name": "Stolen Stores",
+  "level": 5,
+  "zone": "brackenv",
+  "giver": "ashfarmr",
+  "text": {
+    "offer": "Every night, kobolds. Out of the old mine on the hill, into my stores, and off with a sack each. Six sacks gone this week. They camp round the mine's mouth now, bold as crows. Get my grain back.",
+    "summary": "Bring back 6 Sacks of Ashby Grain from the kobolds at the old mine's mouth.",
+    "waiting": "Six sacks. I counted.",
+    "done": "Six. Good. Now, why are kobolds coming out of a mine they spent forty years digging? Something's wrong in there."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "ashgrain",
+      "count": 6,
+      "text": "Sack of Ashby Grain",
+      "drops": [
+        {
+          "creature": "stock-gameplay:kobold-runt",
+          "area": "amouth00",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock-gameplay:kobold-spearman",
+          "area": "amouth00",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock-gameplay:kobold-slinger",
+          "area": "amouth00",
+          "chance": 0.5
+        }
+      ],
+      "mapAreas": ["amouth00"]
+    }
+  ],
+  "requiredLevel": 4,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:battered-pauldrons"
+      },
+      {
+        "item": "stock-gameplay:linen-hood"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00001"
+}

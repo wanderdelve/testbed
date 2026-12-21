@@ -1,0 +1,10 @@
+{
+  "id": "mobs8gg8",
+  "creature": "stock-gameplay:boar",
+  "at": [14870, null, 18750],
+  "yaw": 43,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "splowbor"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobt20rt",
+  "creature": "stock-gameplay:boar",
+  "at": [15170, null, 18790],
+  "yaw": 232,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "splowbor"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobjhdhr",
+  "creature": "stock-gameplay:sand-crab",
+  "at": [19843.2, null, 20501.7],
+  "yaw": 126,
+  "levels": [7, 8],
+  "respawn": 150,
+  "wander": 30,
+  "spawnArea": "swild230"
+}

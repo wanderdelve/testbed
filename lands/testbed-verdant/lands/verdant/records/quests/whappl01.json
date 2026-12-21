@@ -1,0 +1,76 @@
+{
+  "id": "whappl01",
+  "name": "Windfall Apples",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "whyoung0",
+  "text": {
+    "offer": "I was picking up windfalls in the old trees, west, past the barn. I filled six baskets. Then the bandits came and I ran and left them. Can you get them? Ma will be cross about the baskets.",
+    "summary": "Fetch 6 baskets of windfall apples from the trees west of Westhill.",
+    "waiting": "Did you find them? Were the bandits there?",
+    "done": "All six! Ma, look! ... She's not looking. She's pleased though. That's her pleased face."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "pool:windfall",
+      "count": 6,
+      "text": "Baskets of windfalls fetched",
+      "time": 2,
+      "mapAreas": ["pool:windfall"]
+    }
+  ],
+  "requiredLevel": 5,
+  "objectPools": [
+    {
+      "id": "windfall",
+      "type": "stock-objects:b03x7jrh",
+      "spots": [
+        {
+          "at": [12010, 16850],
+          "yaw": 0.3,
+          "scale": 0.9
+        },
+        {
+          "at": [12045, 16890],
+          "yaw": 1.2,
+          "scale": 0.9
+        },
+        {
+          "at": [12080, 16860],
+          "yaw": 2.1,
+          "scale": 0.9
+        },
+        {
+          "at": [12020, 16950],
+          "yaw": 0.9,
+          "scale": 0.9
+        },
+        {
+          "at": [12070, 16990],
+          "yaw": 2.8,
+          "scale": 0.9
+        },
+        {
+          "at": [12105, 16935],
+          "yaw": 1.7,
+          "scale": 0.9
+        },
+        {
+          "at": [12030, 17040],
+          "yaw": 0.4,
+          "scale": 0.9
+        },
+        {
+          "at": [12095, 17060],
+          "yaw": 2.4,
+          "scale": 0.9
+        }
+      ]
+    }
+  ],
+  "hub": "hubwestf",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

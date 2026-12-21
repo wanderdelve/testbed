@@ -1,0 +1,13 @@
+{
+  "id": "slabiokx",
+  "at": [15950, 59.92, 16865],
+  "turn": [90, -62, 0],
+  "outline": [
+    [0, 0],
+    [-9, 19.17],
+    [-18, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru031"
+}

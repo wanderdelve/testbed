@@ -1,0 +1,9 @@
+{
+  "id": "wakherb1",
+  "name": "Waking Herb",
+  "icon": "oak-leaf",
+  "quality": "common",
+  "itemLevel": 5,
+  "description": "Pale leaves that smell of rain. The keepers brew them for the new-wakened.",
+  "stack": 20
+}

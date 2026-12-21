@@ -1,0 +1,10 @@
+{
+  "id": "mobewtep",
+  "creature": "stock-gameplay:boar",
+  "at": [16742.1, null, 16113],
+  "yaw": 283,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild117"
+}

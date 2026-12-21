@@ -1,0 +1,13 @@
+{
+  "id": "sphornmd",
+  "area": "ahornmd0",
+  "spawns": [
+    {
+      "density": 24,
+      "respawn": 120,
+      "creature": "stock-gameplay:hornet",
+      "levels": [5, 6],
+      "wander": 30
+    }
+  ]
+}

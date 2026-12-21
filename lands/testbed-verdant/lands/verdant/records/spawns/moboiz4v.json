@@ -1,0 +1,10 @@
+{
+  "id": "moboiz4v",
+  "creature": "stock-gameplay:wolf",
+  "at": [18919.6, null, 17810.7],
+  "yaw": 270,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild130"
+}

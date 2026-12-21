@@ -1,0 +1,17 @@
+{
+  "id": "slab4thb",
+  "at": [12399, 22.55, 16967],
+  "turn": [180, -90, 0],
+  "outline": [
+    [0, 0],
+    [8, 0],
+    [8, 11.93],
+    [0, 9.33]
+  ],
+  "thickness": 1,
+  "surface": {
+    "color": "#6e604e",
+    "preset": "woodgrain"
+  },
+  "template": "bstru069"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "slabtpt9",
+  "kind": "stairs",
+  "at": [18192, 221.49, 15308],
+  "turn": [-180, -45, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 22.63],
+    [0, 22.63]
+  ],
+  "thickness": 1,
+  "surface": "stone",
+  "steps": 27,
+  "template": "bstru062"
+}

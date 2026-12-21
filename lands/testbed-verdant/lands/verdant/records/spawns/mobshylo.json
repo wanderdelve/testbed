@@ -1,0 +1,10 @@
+{
+  "id": "mobshylo",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [16960.9, null, 15941.6],
+  "yaw": 319,
+  "levels": [5, 7],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "splkshor"
+}

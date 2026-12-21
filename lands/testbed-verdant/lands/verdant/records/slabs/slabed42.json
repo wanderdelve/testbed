@@ -1,0 +1,14 @@
+{
+  "id": "slabed42",
+  "at": [12397, 21.19, 17007],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [6, 0],
+    [6, 1.6],
+    [0, 1.6]
+  ],
+  "thickness": 1.8,
+  "surface": "woodgrain",
+  "template": "bstru068"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "slabcnug",
+  "at": [15864, 13.48, 16833.1],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [2, 0],
+    [2, 9],
+    [0, 9]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#6a665e",
+    "preset": "stoneBlocks"
+  },
+  "template": "bstru066"
+}

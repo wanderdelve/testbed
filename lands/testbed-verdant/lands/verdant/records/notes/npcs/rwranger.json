@@ -1,0 +1,8 @@
+{
+  "name": "Ranger Sela Marsh",
+  "traits": ["sardonic", "sharp-eyed", "loyal"],
+  "voice": "Dry asides. Knows every track. Mocks the bandits' fieldcraft.",
+  "questRelevance": "The river barrow, the Riverwatch road, the ledger.",
+  "zone": "brackenv",
+  "role": "A Riverwatch ranger"
+}

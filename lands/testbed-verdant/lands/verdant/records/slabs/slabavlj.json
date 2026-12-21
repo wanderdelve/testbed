@@ -1,0 +1,14 @@
+{
+  "id": "slabavlj",
+  "at": [17953.22, 46.09, 18753.38],
+  "turn": [100, 0, 0],
+  "outline": [
+    [0, 0],
+    [24, 0],
+    [24, 18],
+    [0, 18]
+  ],
+  "thickness": 1.5,
+  "surface": "floorboards",
+  "template": "bstru056"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "spbdhide",
+  "area": "abdhide0",
+  "notes": "The chief's guard at his hideout.",
+  "spawns": [
+    {
+      "density": 40,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-raider",
+      "levels": [9, 10],
+      "wander": 20
+    },
+    {
+      "density": 30,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-archer",
+      "levels": [9, 10],
+      "wander": 20
+    }
+  ]
+}

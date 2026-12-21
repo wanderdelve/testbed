@@ -1,0 +1,17 @@
+{
+  "id": "slabh77b",
+  "at": [19883.43, 81.28, 14118.8],
+  "turn": [20, -90, 0],
+  "outline": [
+    [0, 0],
+    [14, 0],
+    [14, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#6a665e",
+    "preset": "stoneBlocks"
+  },
+  "template": "bstru065"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Lise Gannet",
+  "traits": ["frantic", "exhausted", "determined"],
+  "voice": "Out of breath, pleading.",
+  "questRelevance": "Frogmen chain step 1, sending you to Saltwick.",
+  "zone": "brackenv",
+  "role": "The Saltwick messenger"
+}

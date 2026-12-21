@@ -1,0 +1,14 @@
+{
+  "id": "lkstall0",
+  "npc": "townfolk",
+  "wander": 0,
+  "name": "Dora Mayhew",
+  "at": [15950, 20.4, 16962],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:well-water", "stock-gameplay:smoked-sausage", "stock-gameplay:mint-tea", "stock-gameplay:coarse-thread", "stock-gameplay:glass-vial", "stock-gameplay:enchanting-vellum", "stock-gameplay:mining-pick", "stock-gameplay:skinning-knife", "stock-gameplay:fishing-pole", "stock-gameplay:smithing-hammer", "stock-gameplay:spanner", "stock-gameplay:cloth-pouch", "stock-gameplay:canvas-satchel", "stock-gameplay:travelers-haversack"]
+  },
+  "title": "General Goods"
+}

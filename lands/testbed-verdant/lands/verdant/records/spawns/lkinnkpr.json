@@ -1,0 +1,21 @@
+{
+  "id": "lkinnkpr",
+  "npc": "townfolk",
+  "wander": 0,
+  "name": "Bess Merriweather",
+  "title": "Innkeeper",
+  "dialogue": "lkinnkpr",
+  "mail": true,
+  "lean": "feminine",
+  "at": [16060, 22.75, 16962],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:well-water", "stock-gameplay:smoked-sausage", "stock-gameplay:mint-tea", "stock-gameplay:roast-fowl", "stock-gameplay:honeyed-milk", "stock-gameplay:mild-spices", "stock-gameplay:hot-spices", "stock-gameplay:flour", "stock-gameplay:cooking-oil"]
+  },
+  "trains": {
+    "profession": "cooking",
+    "upTo": "Journeyman"
+  }
+}

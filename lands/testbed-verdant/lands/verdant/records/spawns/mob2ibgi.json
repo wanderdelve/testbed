@@ -1,0 +1,10 @@
+{
+  "id": "mob2ibgi",
+  "creature": "stock-gameplay:wolf",
+  "at": [12076.5, null, 14938.9],
+  "yaw": 145,
+  "levels": [4, 6],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild075"
+}

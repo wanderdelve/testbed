@@ -1,0 +1,10 @@
+{
+  "id": "mobgkfpb",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [11565.2, 64.4, 15956.2],
+  "yaw": 267,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spwbandt"
+}

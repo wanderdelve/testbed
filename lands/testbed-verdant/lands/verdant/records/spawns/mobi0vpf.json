@@ -1,0 +1,10 @@
+{
+  "id": "mobi0vpf",
+  "creature": "stock-gameplay:wolf",
+  "at": [13327.5, null, 16635.7],
+  "yaw": 122,
+  "levels": [5, 7],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild115"
+}

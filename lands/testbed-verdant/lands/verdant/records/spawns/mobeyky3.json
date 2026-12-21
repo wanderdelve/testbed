@@ -1,0 +1,10 @@
+{
+  "id": "mobeyky3",
+  "creature": "stock-gameplay:wolf",
+  "at": [15326.5, null, 18857.2],
+  "yaw": 173,
+  "levels": [7, 9],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild186"
+}

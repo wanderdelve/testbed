@@ -1,0 +1,20 @@
+{
+  "id": "lkhunter",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Corin Vale",
+  "title": "Hunter",
+  "dialogue": "lkhunter",
+  "lean": "masculine",
+  "at": [15852, 34, 17252],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock-gameplay:skinning-knife", "stock-gameplay:salt"]
+  },
+  "trains": {
+    "profession": "skinning",
+    "upTo": "Journeyman"
+  }
+}

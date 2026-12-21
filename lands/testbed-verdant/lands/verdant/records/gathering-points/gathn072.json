@@ -1,0 +1,7 @@
+{
+  "id": "gathn072",
+  "profession": "herbalism",
+  "at": [19581, 15305.4],
+  "nodes": ["sage", "burdock", "blackthorn"],
+  "filled": true
+}

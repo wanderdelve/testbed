@@ -1,0 +1,10 @@
+{
+  "id": "mobimttd",
+  "creature": "stock-gameplay:zombie",
+  "at": [14686.4, null, 18662.7],
+  "yaw": 247,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spswbarw"
+}

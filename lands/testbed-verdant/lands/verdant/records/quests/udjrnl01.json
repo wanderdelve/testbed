@@ -1,0 +1,33 @@
+{
+  "id": "udjrnl01",
+  "name": "His Journal",
+  "level": 10,
+  "zone": "brackenv",
+  "giver": "rwcaptn0",
+  "text": {
+    "offer": "Take it to Lakeford. To the priest. He'll want it more than he'll want to read it.",
+    "summary": "Take Crale's Journal to Father Wren in Lakeford.",
+    "done": "'The Eye beneath Thornwood.' ... There are more of them. Not here. In Thornwood, beyond the hills. This isn't over, my friend. This was one of them."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "necjrnl1",
+      "count": 1,
+      "text": "Crale's Journal"
+    }
+  ],
+  "requiredLevel": 8,
+  "given": [
+    {
+      "item": "necjrnl1",
+      "count": 1
+    }
+  ],
+  "after": ["udnecr01"],
+  "turnIn": "lkpriest",
+  "hub": "hub00004",
+  "rewards": {
+    "xpScale": 0.55
+  }
+}

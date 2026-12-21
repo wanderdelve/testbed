@@ -1,0 +1,60 @@
+{
+  "id": "two-rooms",
+  "version": 1,
+  "name": "Two rooms",
+  "ground": "ground",
+  "theme": "stock-objects:cottage",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 13,
+      "areas": [
+        [
+          [0, 0],
+          [64, 0],
+          [64, 32],
+          [0, 32]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [0, 0],
+          "to": [64, 0]
+        },
+        {
+          "from": [64, 0],
+          "to": [64, 32]
+        },
+        {
+          "from": [64, 32],
+          "to": [0, 32],
+          "openings": [
+            {
+              "kind": "doorway",
+              "along": 44,
+              "width": 8,
+              "height": 11
+            }
+          ]
+        },
+        {
+          "from": [0, 32],
+          "to": [0, 0]
+        },
+        {
+          "from": [32, 0],
+          "to": [32, 32],
+          "openings": [
+            {
+              "kind": "doorway",
+              "along": 12,
+              "width": 8,
+              "height": 11
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

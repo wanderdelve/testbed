@@ -1,0 +1,10 @@
+{
+  "id": "mobwhnh1",
+  "creature": "stock-gameplay:wolf-pup",
+  "at": [10875.8, null, 13181.7],
+  "yaw": 90,
+  "levels": [4, 5],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild040"
+}

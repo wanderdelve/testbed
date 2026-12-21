@@ -1,0 +1,10 @@
+{
+  "id": "mobk715u",
+  "creature": "stock-gameplay:zombie",
+  "at": [19854.1, 62.8, 13980.6],
+  "yaw": 189,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprivbar"
+}

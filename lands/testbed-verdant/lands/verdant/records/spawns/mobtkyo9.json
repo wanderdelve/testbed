@@ -1,0 +1,9 @@
+{
+  "id": "mobtkyo9",
+  "creature": "stock-gameplay:kobold-spearman",
+  "wander": 4,
+  "at": [14002, 80.3, 13036],
+  "yaw": 0,
+  "levels": [6, 7],
+  "respawn": 240
+}

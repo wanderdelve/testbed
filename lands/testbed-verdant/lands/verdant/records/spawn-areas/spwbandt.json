@@ -1,0 +1,28 @@
+{
+  "id": "spwbandt",
+  "area": "awbandt0",
+  "notes": "Westhill bandits, holding the stolen seed.",
+  "spawns": [
+    {
+      "density": 14,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-raider",
+      "levels": [5, 6],
+      "wander": 20
+    },
+    {
+      "density": 10,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-thief",
+      "levels": [5, 6],
+      "wander": 20
+    },
+    {
+      "density": 10,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-archer",
+      "levels": [5, 6],
+      "wander": 20
+    }
+  ]
+}

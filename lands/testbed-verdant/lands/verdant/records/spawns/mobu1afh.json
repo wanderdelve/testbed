@@ -1,0 +1,10 @@
+{
+  "id": "mobu1afh",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [19813.2, 51.7, 18534],
+  "yaw": 39,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spbdcamp"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lkfrog01",
+  "name": "Frogmen at the Lake",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "lksergnt",
+  "text": {
+    "offer": "Frogmen. On the north-east shore of the lake. Never come this far inland. Not in my time. Kill eight. Then I'll know they can be killed, and so will my lads.",
+    "summary": "Kill 8 frogmen on the lake's north-east shore.",
+    "waiting": "Report.",
+    "done": "Eight. Good. They're scouting. For what, I don't know. Saltwick might."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:amphen-hunter",
+      "count": 8,
+      "area": "alkshor0",
+      "text": "Frogmen hunters killed",
+      "mapAreas": ["alkshor0"]
+    }
+  ],
+  "requiredLevel": 6,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:hide-leggings"
+      },
+      {
+        "item": "stock-gameplay:ringmail-vest"
+      },
+      {
+        "item": "stock-gameplay:wool-cloak"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00002"
+}

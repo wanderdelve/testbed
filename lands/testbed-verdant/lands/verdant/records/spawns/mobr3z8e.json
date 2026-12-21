@@ -1,0 +1,10 @@
+{
+  "id": "mobr3z8e",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [17823.9, 48.5, 18691],
+  "yaw": 358,
+  "levels": [9, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spbdhide"
+}

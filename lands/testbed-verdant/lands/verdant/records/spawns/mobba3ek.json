@@ -1,0 +1,10 @@
+{
+  "id": "mobba3ek",
+  "creature": "stock-gameplay:leopard",
+  "at": [19342.4, null, 13226.8],
+  "yaw": 146,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spsplepd"
+}

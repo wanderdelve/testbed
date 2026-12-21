@@ -1,0 +1,8 @@
+{
+  "name": "The bandit gang",
+  "zone": "brackenv",
+  "summary": "The bandits are introduced in the training glen: they have stolen supplies from Wakewell Abbey, and you get them back. The chain proper starts at Westhill farmstead, by the western hills; another quest leads you there, but it is not required. Ends at the chief's hideout.",
+  "quests": ["glsupl01", "bdwest01", "bdfenc01", "bdseed01", "bdordr01", "bdroad01", "bdldgr01", "bdchif01"],
+  "steps": ["Wakewell Abbey (bring): get back the supplies the glen thieves stole.", "Breadcrumb, optional (talk): Ashby farm sends you to Westhill farmstead.", "1. Fences down (kill): drive off the hill gap bandits, levels 5-6.", "2. Seed for spring (bring): bring back the stolen seed sacks from the Westhill bandits.", "3. Signed orders (talk): a bandit carries orders signed by a chief that mention Riverwatch; take them to Riverwatch's captain.", "4. The Riverwatch road (kill): clear the autumn wood bandits off the road, levels 7-8.", "5. The ledger (use): search their camp for a ledger that shows where the chief hides.", "6. The chief (kill): kill him at his hideout, levels 9-10."],
+  "ending": "After the chief falls, a line or two at Westhill and Ashby shows the siblings reconciled. Dialogue only."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "slab7e1t",
+  "at": [16030, 3.6, 16486],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [8, 0],
+    [8, 28],
+    [0, 28]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#8a6a44",
+    "tile": {
+      "image": "biplank0",
+      "every": 3,
+      "jitter": 0.1
+    },
+    "palette": ["#8a6a44", "#7a5a3a"]
+  },
+  "template": "bstru017"
+}

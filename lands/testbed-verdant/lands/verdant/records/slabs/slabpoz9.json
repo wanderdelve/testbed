@@ -1,0 +1,14 @@
+{
+  "id": "slabpoz9",
+  "at": [13494, 16.87, 14804],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [10, 0],
+    [22, 0],
+    [22, 4],
+    [10, 4]
+  ],
+  "thickness": 1.2,
+  "surface": "stone",
+  "template": "bstru038"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "swild237",
+  "area": "awild237",
+  "notes": "Wild haunted (8-9)",
+  "spawns": [
+    {
+      "density": 4.194,
+      "respawn": 180,
+      "creature": "stock-gameplay:cave-spider",
+      "levels": [8, 9],
+      "wander": 30
+    },
+    {
+      "density": 4.194,
+      "respawn": 180,
+      "creature": "stock-gameplay:wolf",
+      "levels": [8, 9],
+      "wander": 40
+    }
+  ]
+}

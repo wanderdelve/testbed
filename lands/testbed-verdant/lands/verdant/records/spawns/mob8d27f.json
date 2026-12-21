@@ -1,0 +1,10 @@
+{
+  "id": "mob8d27f",
+  "creature": "stock-gameplay:zombie",
+  "at": [19866.4, 82.4, 14139.8],
+  "yaw": 190,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprivbar"
+}

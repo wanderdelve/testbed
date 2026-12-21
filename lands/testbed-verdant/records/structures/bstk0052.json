@@ -1,0 +1,273 @@
+{
+  "id": "bstk0052",
+  "version": 1,
+  "name": "Shell hut",
+  "tags": ["home", "shore", "hut", "small"],
+  "theme": "stock-objects:reed",
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 9,
+      "pieces": [
+        {
+          "op": "add",
+          "outline": [
+            [-4, 0],
+            [-10, -6],
+            [-10, -14],
+            [-4, -20],
+            [4, -20],
+            [10, -14],
+            [10, -6],
+            [4, 0]
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-4, 0],
+          "to": [-10, -6]
+        },
+        {
+          "from": [-10, -6],
+          "to": [-10, -14]
+        },
+        {
+          "from": [-10, -14],
+          "to": [-4, -20]
+        },
+        {
+          "from": [-4, -20],
+          "to": [4, -20]
+        },
+        {
+          "from": [4, -20],
+          "to": [10, -14]
+        },
+        {
+          "from": [10, -14],
+          "to": [10, -6]
+        },
+        {
+          "from": [10, -6],
+          "to": [4, 0]
+        },
+        {
+          "from": [4, 0],
+          "to": [-4, 0]
+        }
+      ],
+      "areas": [
+        [
+          [-4, 0],
+          [-10, -6],
+          [-10, -14],
+          [-4, -20],
+          [4, -20],
+          [10, -14],
+          [10, -6],
+          [4, 0]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-4, 0],
+          "to": [-10, -6],
+          "paint": {
+            "left": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            },
+            "right": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            }
+          }
+        },
+        {
+          "from": [-10, -6],
+          "to": [-10, -14],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "sill": 4,
+              "height": 2.5,
+              "glass": false,
+              "along": 2.5
+            }
+          ],
+          "paint": {
+            "left": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            },
+            "right": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            }
+          }
+        },
+        {
+          "from": [-10, -14],
+          "to": [-4, -20],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "sill": 4,
+              "height": 2.5,
+              "glass": false,
+              "along": 2.743
+            }
+          ],
+          "paint": {
+            "left": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            },
+            "right": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            }
+          }
+        },
+        {
+          "from": [-4, -20],
+          "to": [4, -20],
+          "paint": {
+            "left": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            },
+            "right": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            }
+          }
+        },
+        {
+          "from": [4, -20],
+          "to": [10, -14],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "sill": 4,
+              "height": 2.5,
+              "glass": false,
+              "along": 2.743
+            }
+          ],
+          "paint": {
+            "left": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            },
+            "right": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            }
+          }
+        },
+        {
+          "from": [10, -14],
+          "to": [10, -6],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "sill": 4,
+              "height": 2.5,
+              "glass": false,
+              "along": 2.5
+            }
+          ],
+          "paint": {
+            "left": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            },
+            "right": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            }
+          }
+        },
+        {
+          "from": [10, -6],
+          "to": [4, 0],
+          "paint": {
+            "left": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            },
+            "right": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            }
+          }
+        },
+        {
+          "from": [4, 0],
+          "to": [-4, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 4.5,
+              "height": 7.5,
+              "along": 1.75
+            }
+          ],
+          "paint": {
+            "left": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            },
+            "right": {
+              "color": "#e8d4bc",
+              "preset": "sandstone"
+            }
+          }
+        }
+      ],
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [0, -15],
+          "up": 8
+        },
+        {
+          "kind": "lamp",
+          "at": [0, -5],
+          "up": 8
+        }
+      ]
+    }
+  ],
+  "roofs": [
+    {
+      "outline": [
+        [-4, 0],
+        [-10, -6],
+        [-10, -14],
+        [-4, -20],
+        [4, -20],
+        [10, -14],
+        [10, -6],
+        [4, 0]
+      ],
+      "y": 9,
+      "style": "cone",
+      "pitch": 45,
+      "overhang": 1.5,
+      "surface": {
+        "color": "#d89a8a",
+        "preset": "clayTiles"
+      }
+    }
+  ],
+  "collection": "6x4ru2gv"
+}

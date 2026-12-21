@@ -1,0 +1,14 @@
+{
+  "id": "slabcodl",
+  "at": [15893, 10.99, 16682],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [44, 0],
+    [44, 36],
+    [0, 36]
+  ],
+  "thickness": 0.5,
+  "surface": "floorboards",
+  "template": "bstru026"
+}

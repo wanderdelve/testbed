@@ -1,0 +1,10 @@
+{
+  "id": "mobkvnwd",
+  "creature": "stock-gameplay:zombie",
+  "at": [14579.6, null, 18650.8],
+  "yaw": 263,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spswbarw"
+}

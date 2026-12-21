@@ -1,0 +1,10 @@
+{
+  "id": "mob549fb",
+  "creature": "stock-gameplay:snake",
+  "at": [13513.6, null, 17082.4],
+  "yaw": 286,
+  "levels": [5, 6],
+  "respawn": 150,
+  "wander": 60,
+  "spawnArea": "spsnkwst"
+}

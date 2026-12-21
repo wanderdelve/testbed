@@ -1,0 +1,36 @@
+{
+  "id": "bdfenc01",
+  "name": "Fences Down",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "whwidow0",
+  "text": {
+    "offer": "They come through the gap in the hills, north-west of here. Every few nights. Go up there and teach them the way back. Eight of their raiders should do it.",
+    "summary": "Kill 8 bandit raiders at the hill gap, north-west of Westhill.",
+    "waiting": "Still coming.",
+    "done": "Quiet last night. First time in a month. Sit. There's stew."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:bandit-raider",
+      "count": 8,
+      "area": "ahillgp0",
+      "text": "Bandit raiders killed",
+      "mapAreas": ["ahillgp0"]
+    }
+  ],
+  "requiredLevel": 5,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:hide-shoulderpads"
+      },
+      {
+        "item": "stock-gameplay:ringmail-spaulders"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hubwestf"
+}

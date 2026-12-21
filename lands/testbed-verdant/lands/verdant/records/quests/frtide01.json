@@ -1,0 +1,41 @@
+{
+  "id": "frtide01",
+  "name": "The Tidecaller",
+  "level": 9,
+  "zone": "brackenv",
+  "giver": "swharbor",
+  "text": {
+    "offer": "Kett says there's one who calls them. Far west on the shore, past the ruins, a few huts on the sand. Kill him, and they've no reason to come back. Kill him, and I'll stop counting every morning.",
+    "summary": "Kill Siltunn the Moist at his huts on the shore far west of Saltwick.",
+    "waiting": "Is he dead?",
+    "done": "Then it's done. Forty-one people. I counted this morning. I'll count tomorrow too, but I'll sleep first."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "tidecllr",
+      "text": "Siltunn the Moist slain",
+      "mapAreas": ["atidec00"]
+    }
+  ],
+  "requiredLevel": 8,
+  "after": ["frtotm01", "frsieg01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:militia-pauldrons"
+      },
+      {
+        "item": "stock-gameplay:homespun-cuffs"
+      },
+      {
+        "item": "stock-gameplay:tanned-belt"
+      },
+      {
+        "item": "stock-gameplay:chainmail-boots"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00005"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobc20lw",
+  "creature": "stock-gameplay:sand-crab",
+  "at": [11209.6, null, 20041.9],
+  "yaw": 176,
+  "levels": [6, 7],
+  "respawn": 150,
+  "wander": 30,
+  "spawnArea": "swild208"
+}

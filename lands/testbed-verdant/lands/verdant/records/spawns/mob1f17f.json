@@ -1,0 +1,10 @@
+{
+  "id": "mob1f17f",
+  "creature": "stock-gameplay:amber-ooze",
+  "at": [11106.1, null, 13864],
+  "yaw": 287,
+  "levels": [4, 6],
+  "respawn": 180,
+  "wander": 30,
+  "spawnArea": "swild041"
+}

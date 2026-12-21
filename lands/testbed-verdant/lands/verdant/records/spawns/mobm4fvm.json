@@ -1,0 +1,10 @@
+{
+  "id": "mobm4fvm",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "at": [14615.2, 12.6, 18793.1],
+  "yaw": 38,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spswbarw"
+}

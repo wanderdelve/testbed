@@ -1,0 +1,14 @@
+{
+  "id": "slabhslc",
+  "at": [15850, 65.5, 16608],
+  "turn": [-90, -50, 0],
+  "outline": [
+    [0, 0],
+    [44, 0],
+    [44, -24.89],
+    [0, -24.89]
+  ],
+  "thickness": 0.6,
+  "surface": "clayTiles",
+  "template": "bstru049"
+}

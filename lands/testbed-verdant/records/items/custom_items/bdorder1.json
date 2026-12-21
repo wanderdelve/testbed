@@ -1,0 +1,9 @@
+{
+  "id": "bdorder1",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 1,
+  "name": "Signed Orders",
+  "icon": "scroll-unfurled",
+  "description": "Patrol times for Riverwatch, and orders to take the road. Signed 'D.M.'"
+}

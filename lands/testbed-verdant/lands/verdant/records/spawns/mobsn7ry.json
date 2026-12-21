@@ -1,0 +1,10 @@
+{
+  "id": "mobsn7ry",
+  "creature": "stock-gameplay:black-bear",
+  "at": [14350, null, 18410],
+  "yaw": 95,
+  "levels": [6, 8],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spswbear"
+}

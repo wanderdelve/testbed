@@ -1,0 +1,16 @@
+{
+  "id": "slab65ky",
+  "at": [14226, 59.78, 16548],
+  "turn": [15.21, -23.24, -34.58],
+  "outline": [
+    [0, 0],
+    [21.1, 0],
+    [5.74, -20.3]
+  ],
+  "thickness": 1,
+  "surface": {
+    "color": "#5f7f45",
+    "pattern": "grass"
+  },
+  "template": "bstru065"
+}

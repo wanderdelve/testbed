@@ -1,0 +1,10 @@
+{
+  "id": "mobihpv8",
+  "creature": "stock-gameplay:coral-snake",
+  "at": [14206.3, null, 15931.7],
+  "yaw": 134,
+  "levels": [3, 4],
+  "respawn": 120,
+  "wander": 60,
+  "spawnArea": "spsnkfld"
+}

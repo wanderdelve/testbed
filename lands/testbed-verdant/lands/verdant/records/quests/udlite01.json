@@ -1,0 +1,25 @@
+{
+  "id": "udlite01",
+  "name": "Lights in the Hills",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "lkpriest",
+  "text": {
+    "offer": "The earth pulls north-east, toward the hills past the river. Captain Ravel at Riverwatch watches that country. Ask him whether he has seen anything. Lights, perhaps. Things that walk at night.",
+    "summary": "Ask Captain Ravel at Riverwatch about the hills north-west of the fort.",
+    "done": "Lights? Every night. Round the broken tower. Ranger Marsh can tell you more."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "rwcaptn0"
+    }
+  ],
+  "requiredLevel": 6,
+  "after": ["udsoil01"],
+  "turnIn": "rwcaptn0",
+  "hub": "hub00002",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

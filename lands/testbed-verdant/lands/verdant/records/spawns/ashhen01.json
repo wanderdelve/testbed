@@ -1,0 +1,9 @@
+{
+  "id": "ashhen01",
+  "creature": "stock-gameplay:chicken",
+  "wander": 8,
+  "at": [13845, 28.8, 14985],
+  "yaw": 50,
+  "levels": 1,
+  "respawn": 180
+}

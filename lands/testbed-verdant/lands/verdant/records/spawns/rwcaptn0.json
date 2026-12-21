@@ -1,0 +1,13 @@
+{
+  "id": "rwcaptn0",
+  "npc": "soldier0",
+  "wander": 0,
+  "name": "Captain Edmund Ravel",
+  "title": "Captain of Riverwatch",
+  "dialogue": "rwcaptn0",
+  "lean": "masculine",
+  "at": [20242, 69.47, 16304],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300
+}

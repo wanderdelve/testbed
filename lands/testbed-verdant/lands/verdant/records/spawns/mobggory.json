@@ -1,0 +1,10 @@
+{
+  "id": "mobggory",
+  "creature": "stock-gameplay:black-bear",
+  "at": [19828.1, null, 19140.6],
+  "yaw": 352,
+  "levels": [8, 9],
+  "respawn": 240,
+  "wander": 30,
+  "spawnArea": "swild190"
+}

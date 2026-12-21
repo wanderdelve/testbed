@@ -1,0 +1,10 @@
+{
+  "id": "hub00002",
+  "name": "Lakeford",
+  "type": "town",
+  "at": [16000, 17100],
+  "goal": 0.8,
+  "levels": [7, 8],
+  "reach": 600,
+  "shown": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "bdldgr01",
+  "name": "The Ledger",
+  "level": 8,
+  "zone": "brackenv",
+  "giver": "rwranger",
+  "text": {
+    "offer": "Their camp's deeper in, south-east, on the rise. Someone in that camp keeps accounts. Bandits who sign orders keep ledgers. Find it.",
+    "summary": "Search the autumn wood bandit camp for their ledger.",
+    "waiting": "Found it?",
+    "done": "Payments to 'the chief'. And a drop point. West of here, between the woods and the Saltwick road. That's where he hides."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "objndk1h",
+      "text": "Ledger found",
+      "time": 4,
+      "mapAreas": ["abdcamp0"]
+    }
+  ],
+  "requiredLevel": 7,
+  "after": ["bdroad01"],
+  "rewards": {
+    "items": [
+      {
+        "item": "rwsatch1"
+      }
+    ],
+    "xpScale": 0.55
+  },
+  "hub": "hub00004"
+}

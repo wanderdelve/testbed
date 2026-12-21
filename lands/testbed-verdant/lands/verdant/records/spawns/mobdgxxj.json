@@ -1,0 +1,10 @@
+{
+  "id": "mobdgxxj",
+  "creature": "stock-gameplay:giant-rat",
+  "at": [13872.1, null, 15623.1],
+  "yaw": 76,
+  "levels": [4, 5],
+  "respawn": 120,
+  "wander": 30,
+  "spawnArea": "spfield0"
+}

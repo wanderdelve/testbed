@@ -1,0 +1,19 @@
+{
+  "id": "abbminer",
+  "npc": "keeper01",
+  "wander": 0,
+  "vendor": {
+    "sells": ["stock-gameplay:mining-pick"]
+  },
+  "trains": {
+    "profession": "mining",
+    "upTo": "Journeyman"
+  },
+  "name": "Keeper Corra Flint",
+  "title": "Miner",
+  "dialogue": "abbminer",
+  "at": [13266, 28, 12914],
+  "yaw": 270,
+  "levels": 10,
+  "respawn": 300
+}

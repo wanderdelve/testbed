@@ -1,0 +1,10 @@
+{
+  "id": "mobo77xi",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [14593.4, null, 20754.6],
+  "yaw": 210,
+  "levels": [9, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sptidec0"
+}

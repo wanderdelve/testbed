@@ -1,0 +1,16 @@
+{
+  "id": "slabvx3p",
+  "at": [14579.12, 14.42, 20691.2],
+  "turn": [240, -46.64, 0],
+  "outline": [
+    [0, 0],
+    [7.04, 0],
+    [3.52, 12.38]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#9a8a5a",
+    "preset": "thatch"
+  },
+  "template": "bstru089"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabje2d",
+  "at": [15982, 19.11, 16902],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [16, 0],
+    [16, 16],
+    [0, 16]
+  ],
+  "thickness": 1.5,
+  "surface": "flagstones",
+  "template": "bstru067"
+}

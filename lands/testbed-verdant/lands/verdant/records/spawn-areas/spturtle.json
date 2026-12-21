@@ -1,0 +1,14 @@
+{
+  "id": "spturtle",
+  "area": "aturtle0",
+  "notes": "Saltwick east strand turtles (10-11)",
+  "spawns": [
+    {
+      "density": 8,
+      "respawn": 180,
+      "creature": "stock-gameplay:snapping-turtle",
+      "levels": [10, 11],
+      "wander": 40
+    }
+  ]
+}

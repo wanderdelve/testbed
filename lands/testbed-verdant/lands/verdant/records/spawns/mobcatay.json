@@ -1,0 +1,10 @@
+{
+  "id": "mobcatay",
+  "creature": "stock-gameplay:snake",
+  "at": [11319.9, null, 17431.7],
+  "yaw": 72,
+  "levels": [5, 6],
+  "respawn": 150,
+  "wander": 30,
+  "spawnArea": "swild141"
+}

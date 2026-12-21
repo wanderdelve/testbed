@@ -1,0 +1,10 @@
+{
+  "id": "mobcu5h5",
+  "creature": "stock-gameplay:stag",
+  "at": [17852.1, null, 15045.9],
+  "yaw": 282,
+  "levels": [8, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild094"
+}

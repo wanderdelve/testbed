@@ -1,0 +1,8 @@
+{
+  "name": "Warden Brannoc Stell",
+  "traits": ["laconic", "watchful", "dry"],
+  "voice": "One-line answers. Eyes on the pass. Speaks of Greyspur with respect.",
+  "questRelevance": "The trogs, the signal beacon; takes in the gate scout's breadcrumb. Points on to Greyspur in dialogue.",
+  "zone": "brackenv",
+  "role": "The gate warden"
+}

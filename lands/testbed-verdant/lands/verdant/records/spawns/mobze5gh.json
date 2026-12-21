@@ -1,0 +1,9 @@
+{
+  "id": "mobze5gh",
+  "creature": "stock-gameplay:kobold-slinger",
+  "wander": 4,
+  "at": [14158, 84.2, 13196],
+  "yaw": 270,
+  "levels": [5, 6],
+  "respawn": 240
+}

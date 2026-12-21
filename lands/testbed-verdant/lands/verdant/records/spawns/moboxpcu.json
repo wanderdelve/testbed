@@ -1,0 +1,10 @@
+{
+  "id": "moboxpcu",
+  "creature": "stock-gameplay:wolf",
+  "at": [18916.3, null, 15443.9],
+  "yaw": 272,
+  "levels": [8, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild091"
+}

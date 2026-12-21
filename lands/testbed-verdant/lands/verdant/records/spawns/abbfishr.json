@@ -1,0 +1,19 @@
+{
+  "id": "abbfishr",
+  "npc": "keeper01",
+  "wander": 0,
+  "vendor": {
+    "sells": ["stock-gameplay:fishing-pole"]
+  },
+  "trains": {
+    "profession": "fishing",
+    "upTo": "Journeyman"
+  },
+  "name": "Keeper Silas Reed",
+  "title": "Fisher",
+  "dialogue": "abbfishr",
+  "at": [13192, 28, 13004],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300
+}

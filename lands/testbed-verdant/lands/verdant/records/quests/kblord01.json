@@ -1,0 +1,43 @@
+{
+  "id": "kblord01",
+  "name": "The Barrow Lord",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "ashgranm",
+  "text": {
+    "offer": "There was a chieftain buried under that hill, with his spears and his people round him. If his dead are up, he's up. The rest follow him. Go through the mine to the barrow's round room and put him down, child. Then come back and I'll teach you the rest.",
+    "summary": "Kill the Barrow Lord in the barrow beyond the old mine's deep tunnel.",
+    "waiting": "He's still up. I can feel it in my knees.",
+    "done": "Down? Good. Now it needs closing, or something will only wake him again."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "barrowld",
+      "text": "Barrow Lord slain"
+    }
+  ],
+  "requiredLevel": 6,
+  "after": ["kbbarw01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:iron-greatsword"
+      },
+      {
+        "item": "stock-gameplay:woodsmans-axe"
+      },
+      {
+        "item": "stock-gameplay:iron-maul"
+      },
+      {
+        "item": "stock-gameplay:ash-spear"
+      },
+      {
+        "item": "stock-gameplay:ash-staff"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00001"
+}

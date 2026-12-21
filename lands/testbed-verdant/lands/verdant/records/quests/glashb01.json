@@ -1,0 +1,25 @@
+{
+  "id": "glashb01",
+  "name": "Down to Ashby Farm",
+  "level": 5,
+  "zone": "brackenv",
+  "giver": "abbabbot",
+  "text": {
+    "offer": "Every sleeper leaves us eventually, and I find I mind it less each time, which is either wisdom or age. Edric Ashby farms at the foot of the glen. He's had kobolds at his stores, and something under his hill. Go and see him. Tell him the abbot sent you, and watch him sigh.",
+    "summary": "Speak with Edric Ashby at Ashby farm, south of the glen.",
+    "done": "The abbot sent you? Course he did. Well, you've got two hands. That'll do."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "ashfarmr"
+    }
+  ],
+  "turnIn": "ashfarmr",
+  "after": ["glrntl01"],
+  "requiredLevel": 5,
+  "hub": "hub00000",
+  "rewards": {
+    "xpScale": 1.34
+  }
+}

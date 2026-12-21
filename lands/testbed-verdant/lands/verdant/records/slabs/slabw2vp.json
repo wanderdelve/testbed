@@ -1,0 +1,17 @@
+{
+  "id": "slabw2vp",
+  "at": [13658, 20.75, 14930],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [24, 0],
+    [24, 11.93],
+    [0, 11.93]
+  ],
+  "thickness": 1,
+  "surface": {
+    "color": "#6e604e",
+    "preset": "woodgrain"
+  },
+  "template": "bstru069"
+}

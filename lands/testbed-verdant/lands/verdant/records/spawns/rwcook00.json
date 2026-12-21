@@ -1,0 +1,13 @@
+{
+  "id": "rwcook00",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Camp Cook",
+  "at": [20258, 66.6, 16382],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock-gameplay:smoked-sausage", "stock-gameplay:mint-tea", "stock-gameplay:roast-fowl", "stock-gameplay:honeyed-milk"]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "spsnkeas",
+  "area": "asnkeas0",
+  "notes": "Dry hill snakes (7-8)",
+  "spawns": [
+    {
+      "density": 6,
+      "respawn": 150,
+      "creature": "stock-gameplay:snake",
+      "levels": [7, 8],
+      "wander": 60
+    }
+  ]
+}

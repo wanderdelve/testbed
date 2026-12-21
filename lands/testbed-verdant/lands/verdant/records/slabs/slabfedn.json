@@ -1,0 +1,14 @@
+{
+  "id": "slabfedn",
+  "at": [14556.34, 7.42, 20693.66],
+  "turn": [60, 0, 0],
+  "outline": [
+    [0, 0],
+    [20, 0],
+    [20, 20],
+    [0, 20]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "template": "bstru089"
+}

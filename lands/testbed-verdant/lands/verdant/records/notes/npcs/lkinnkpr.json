@@ -1,0 +1,8 @@
+{
+  "name": "Bess Merriweather",
+  "traits": ["jovial", "gossipy", "shrewd"],
+  "voice": "Big laugh. Knows everyone's business, and trades it.",
+  "questRelevance": "The ale order, the venison.",
+  "zone": "brackenv",
+  "role": "The innkeeper"
+}

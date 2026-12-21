@@ -1,0 +1,11 @@
+{
+  "id": "rwsatch1",
+  "name": "Ranger's Satchel",
+  "icon": "knapsack",
+  "quality": "common",
+  "itemLevel": 50,
+  "slots": 8,
+  "price": 2500,
+  "colors": ["#5a6a3a", "#3a2a1a"],
+  "description": "Waxed against the rain, with room for dispatches and more."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "seedsack",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "name": "Sack of Seed Corn",
+  "icon": "wheat",
+  "description": "Next year's corn, in a sack marked with a W."
+}

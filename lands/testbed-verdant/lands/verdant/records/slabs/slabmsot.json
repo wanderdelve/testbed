@@ -1,0 +1,13 @@
+{
+  "id": "slabmsot",
+  "at": [13898.5, 81.89, 14751.09],
+  "turn": [45, -36.65, 0],
+  "outline": [
+    [0, 0],
+    [17.81, 0],
+    [8.9, 26.8]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru036"
+}

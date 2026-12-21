@@ -1,0 +1,19 @@
+{
+  "id": "pgminer0",
+  "npc": "gatesol0",
+  "wander": 2,
+  "vendor": {
+    "sells": ["stock-gameplay:mining-pick"]
+  },
+  "trains": {
+    "profession": "mining",
+    "upTo": "Journeyman"
+  },
+  "name": "Tobias Rake",
+  "title": "Miner",
+  "dialogue": "pgminer0",
+  "at": [15580, 40.1, 13430],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

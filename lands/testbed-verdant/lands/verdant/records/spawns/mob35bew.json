@@ -1,0 +1,10 @@
+{
+  "id": "mob35bew",
+  "creature": "stock-gameplay:bandit-archer",
+  "at": [11681.1, 60.7, 15956.2],
+  "yaw": 65,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spwbandt"
+}

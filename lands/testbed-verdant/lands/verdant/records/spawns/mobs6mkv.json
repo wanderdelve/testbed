@@ -1,0 +1,10 @@
+{
+  "id": "mobs6mkv",
+  "creature": "stock-gameplay:stag",
+  "at": [15076.5, null, 14474.6],
+  "yaw": 282,
+  "levels": [4, 7],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild068"
+}

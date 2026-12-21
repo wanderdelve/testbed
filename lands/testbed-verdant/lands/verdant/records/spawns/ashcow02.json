@@ -1,0 +1,9 @@
+{
+  "id": "ashcow02",
+  "creature": "stock-gameplay:cow",
+  "wander": 12,
+  "at": [13510, 17.5, 14660],
+  "yaw": 140,
+  "levels": 1,
+  "respawn": 180
+}

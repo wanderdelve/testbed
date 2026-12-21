@@ -1,0 +1,10 @@
+{
+  "id": "moboglsi",
+  "creature": "stock-gameplay:boar",
+  "at": [15409.3, null, 12825.8],
+  "yaw": 204,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild033"
+}

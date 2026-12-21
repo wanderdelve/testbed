@@ -1,0 +1,21 @@
+{
+  "id": "swild214",
+  "area": "awild214",
+  "notes": "Wild beach (8-9)",
+  "spawns": [
+    {
+      "density": 5.033,
+      "respawn": 150,
+      "creature": "stock-gameplay:sand-crab",
+      "levels": [7, 8],
+      "wander": 30
+    },
+    {
+      "density": 1.678,
+      "respawn": 150,
+      "creature": "stock-gameplay:sand-crab",
+      "levels": [7, 8],
+      "wander": 30
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "swild225",
+  "area": "awild225",
+  "notes": "Wild swamp (7-8)",
+  "spawns": [
+    {
+      "density": 4.194,
+      "respawn": 180,
+      "creature": "stock-gameplay:amber-ooze",
+      "levels": [7, 8],
+      "wander": 30
+    },
+    {
+      "density": 2.097,
+      "respawn": 150,
+      "creature": "stock-gameplay:snake",
+      "levels": [7, 8],
+      "wander": 30
+    }
+  ]
+}

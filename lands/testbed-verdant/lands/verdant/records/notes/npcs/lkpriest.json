@@ -1,0 +1,8 @@
+{
+  "name": "Father Aldous Wren",
+  "traits": ["gentle", "scholarly", "stubborn"],
+  "voice": "Careful, exact words. Quotes old texts. Won't be hurried.",
+  "questRelevance": "Dead chain steps 1, 2 and 7; the blessed salt; takes in the glen's burial ring.",
+  "zone": "brackenv",
+  "role": "Lakeford's priest"
+}

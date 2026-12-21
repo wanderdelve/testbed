@@ -1,0 +1,10 @@
+{
+  "id": "mob3mblj",
+  "creature": "stock-gameplay:trog-earthcaller",
+  "at": [17222.6, null, 13342.1],
+  "yaw": 108,
+  "levels": [10, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfthtrg"
+}

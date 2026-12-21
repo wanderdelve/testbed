@@ -1,0 +1,21 @@
+{
+  "id": "spruinv0",
+  "area": "aruinv00",
+  "notes": "Frogmen holding the ruins of Fennick's Landing.",
+  "spawns": [
+    {
+      "density": 20,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-hunter",
+      "levels": [7, 9],
+      "wander": 20
+    },
+    {
+      "density": 14,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-spearthrower",
+      "levels": [7, 9],
+      "wander": 20
+    }
+  ]
+}

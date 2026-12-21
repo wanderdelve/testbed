@@ -1,0 +1,11 @@
+{
+  "id": "dmsack01",
+  "name": "Merrin's Take",
+  "icon": "swap-bag",
+  "quality": "common",
+  "itemLevel": 60,
+  "slots": 8,
+  "price": 2500,
+  "colors": ["#6a4a3a", "#c8a050"],
+  "description": "The sack Dace Merrin kept his share in."
+}

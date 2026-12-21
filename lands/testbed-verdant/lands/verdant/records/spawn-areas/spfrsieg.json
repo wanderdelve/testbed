@@ -1,0 +1,28 @@
+{
+  "id": "spfrsieg",
+  "area": "afrsieg0",
+  "notes": "The frogmen's siege line before Saltwick.",
+  "spawns": [
+    {
+      "density": 22,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-hunter",
+      "levels": [8, 9],
+      "wander": 20
+    },
+    {
+      "density": 14,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-spearthrower",
+      "levels": [8, 9],
+      "wander": 20
+    },
+    {
+      "density": 6,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-tidecaller",
+      "levels": [8, 9],
+      "wander": 20
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "udsalt01",
+  "name": "Blessed Salt",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "lkpriest",
+  "text": {
+    "offer": "Riverwatch's dead are buried outside their wall, and Captain Ravel asked me for salt to bless their graves. Will you take it? East, along the road, over the river.",
+    "summary": "Take the Blessed Salt to Captain Ravel at Riverwatch.",
+    "done": "Wren's salt. Good. My lads will sleep better. So will the ones outside the wall."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "blssalt1",
+      "count": 1,
+      "text": "Blessed Salt"
+    }
+  ],
+  "requiredLevel": 6,
+  "given": [
+    {
+      "item": "blssalt1",
+      "count": 1
+    }
+  ],
+  "turnIn": "rwcaptn0",
+  "hub": "hub00002",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

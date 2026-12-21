@@ -1,0 +1,14 @@
+{
+  "id": "slab8cq1",
+  "at": [17800, 9.25, 20314],
+  "turn": [270, 0, 0],
+  "outline": [
+    [0, 0],
+    [32, 0],
+    [32, 40],
+    [0, 40]
+  ],
+  "thickness": 1.5,
+  "surface": "stone",
+  "template": "bstru020"
+}

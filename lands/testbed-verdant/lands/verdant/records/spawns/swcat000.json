@@ -1,0 +1,9 @@
+{
+  "id": "swcat000",
+  "creature": "stock-gameplay:cat",
+  "wander": 6,
+  "at": [17560, 10.3, 20400],
+  "yaw": 0,
+  "levels": 1,
+  "respawn": 180
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabvzp7",
+  "at": [13796, 29.94, 14827],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [28, 0],
+    [28, 36],
+    [0, 36]
+  ],
+  "thickness": 1,
+  "surface": "floorboards",
+  "template": "bstru035"
+}

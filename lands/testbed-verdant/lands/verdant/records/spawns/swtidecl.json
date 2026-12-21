@@ -1,0 +1,9 @@
+{
+  "id": "swtidecl",
+  "creature": "tidecllr",
+  "wander": 0,
+  "at": [14500, 3, 20705],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

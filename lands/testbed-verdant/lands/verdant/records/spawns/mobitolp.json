@@ -1,0 +1,10 @@
+{
+  "id": "mobitolp",
+  "creature": "stock-gameplay:wolf",
+  "at": [19381.6, null, 15463.3],
+  "yaw": 217,
+  "levels": [8, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild054"
+}

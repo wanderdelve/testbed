@@ -1,0 +1,10 @@
+{
+  "id": "mobljcgl",
+  "creature": "stock-gameplay:boar",
+  "at": [15110, null, 18930],
+  "yaw": 133,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "splowbor"
+}

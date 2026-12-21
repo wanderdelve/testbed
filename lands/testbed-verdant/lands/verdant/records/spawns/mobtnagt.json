@@ -1,0 +1,10 @@
+{
+  "id": "mobtnagt",
+  "creature": "stock-gameplay:black-bear",
+  "at": [13576.5, null, 19107.5],
+  "yaw": 0,
+  "levels": [7, 9],
+  "respawn": 240,
+  "wander": 30,
+  "spawnArea": "swild149"
+}

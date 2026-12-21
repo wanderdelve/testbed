@@ -1,0 +1,9 @@
+{
+  "id": "hub00001",
+  "name": "Ashby farm",
+  "type": "dwelling",
+  "at": [13600, 15000],
+  "goal": 0.8,
+  "levels": [5, 6],
+  "shown": true
+}

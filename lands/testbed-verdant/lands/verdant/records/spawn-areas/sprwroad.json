@@ -1,0 +1,28 @@
+{
+  "id": "sprwroad",
+  "area": "arwroad0",
+  "notes": "Autumn wood bandits preying on the Riverwatch road.",
+  "spawns": [
+    {
+      "density": 18,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-raider",
+      "levels": [7, 8],
+      "wander": 20
+    },
+    {
+      "density": 12,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-archer",
+      "levels": [7, 8],
+      "wander": 20
+    },
+    {
+      "density": 8,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-thief",
+      "levels": [7, 8],
+      "wander": 20
+    }
+  ]
+}

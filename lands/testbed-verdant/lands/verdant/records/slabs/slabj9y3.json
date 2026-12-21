@@ -1,0 +1,17 @@
+{
+  "id": "slabj9y3",
+  "at": [16542.28, 15, 20527.23],
+  "turn": [175, -90, 0],
+  "outline": [
+    [0, 0],
+    [5.8, 0],
+    [5.8, 7],
+    [0, 7]
+  ],
+  "thickness": 0.8,
+  "surface": {
+    "color": "#9a8a5a",
+    "preset": "thatch"
+  },
+  "template": "bstru089"
+}

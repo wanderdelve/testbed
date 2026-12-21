@@ -1,0 +1,35 @@
+{
+  "id": "glring01",
+  "name": "The One Who Followed",
+  "level": 4,
+  "zone": "brackenv",
+  "giver": "abbvalek",
+  "text": {
+    "offer": "I was coming back up from the vale and, sorry, I'm still shaking. A man followed me. A dead man. He's wandering at the glen's mouth now. I couldn't, I didn't... Would you put him to rest? He had a ring. I'd like to know whose.",
+    "summary": "Put down the dead man at the glen's mouth and bring back his ring.",
+    "waiting": "Is he still... sorry. Is he still there?",
+    "done": "Barrow bronze. He came up from the old barrow fields. Sorry. Thank you. Sorry."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "burring1",
+      "count": 1,
+      "text": "Tarnished Burial Ring",
+      "drops": [
+        {
+          "creature": "stock-gameplay:zombie",
+          "area": "agmouth0",
+          "chance": 1
+        }
+      ],
+      "mapAreas": ["agmouth0"]
+    }
+  ],
+  "after": ["glsupl01"],
+  "requiredLevel": 3,
+  "hub": "hub00000",
+  "rewards": {
+    "xpScale": 1.34
+  }
+}

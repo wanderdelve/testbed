@@ -1,0 +1,25 @@
+{
+  "id": "frsalt01",
+  "name": "Saltwick Needs Help",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "lkmessgr",
+  "text": {
+    "offer": "Saltwick's on the coast, south down the road past the woods. Agna, our harbourmaster, she sent me for fighters. Please go. Tell her Lise sent you, and that I'm coming back as soon as I've stopped shaking.",
+    "summary": "Go to Saltwick and speak with Harbourmaster Agna Stroud.",
+    "done": "Lise found someone. Good. I'll take you."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "swharbor"
+    }
+  ],
+  "requiredLevel": 6,
+  "turnIn": "swharbor",
+  "next": "frvill01",
+  "hub": "hub00002",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

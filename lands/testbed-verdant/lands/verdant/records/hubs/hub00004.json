@@ -1,0 +1,9 @@
+{
+  "id": "hub00004",
+  "name": "Riverwatch",
+  "type": "front",
+  "at": [20266, 16405],
+  "goal": 0.5,
+  "levels": [9, 10],
+  "shown": true
+}

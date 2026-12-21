@@ -1,0 +1,10 @@
+{
+  "id": "mobmrzpb",
+  "creature": "stock-gameplay:amphen-tidecaller",
+  "at": [17008, 7.2, 20689.7],
+  "yaw": 351,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfrsieg"
+}

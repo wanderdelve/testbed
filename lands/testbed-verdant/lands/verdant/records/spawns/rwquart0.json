@@ -1,0 +1,15 @@
+{
+  "id": "rwquart0",
+  "npc": "soldier0",
+  "wander": 0,
+  "vendor": {
+    "sells": ["stock-gameplay:chainmail-coif", "stock-gameplay:chainmail-spaulders", "stock-gameplay:chainmail-hauberk", "stock-gameplay:chainmail-bracers", "stock-gameplay:chainmail-gloves", "stock-gameplay:chainmail-belt", "stock-gameplay:chainmail-leggings", "stock-gameplay:chainmail-boots", "stock-gameplay:militia-helm", "stock-gameplay:militia-pauldrons", "stock-gameplay:militia-breastplate", "stock-gameplay:militia-vambraces", "stock-gameplay:militia-gauntlets", "stock-gameplay:militia-girdle", "stock-gameplay:militia-legplates", "stock-gameplay:militia-sabatons", "stock-gameplay:militia-shield", "stock-gameplay:broadsword", "stock-gameplay:flanged-mace", "stock-gameplay:claymore", "stock-gameplay:battle-axe", "stock-gameplay:war-maul", "stock-gameplay:boar-spear", "stock-gameplay:cloth-pouch", "stock-gameplay:canvas-satchel", "stock-gameplay:travelers-haversack"]
+  },
+  "name": "Quartermaster Ilsa Brook",
+  "title": "Quartermaster",
+  "dialogue": "rwquart0",
+  "at": [20272, 69.47, 16295],
+  "yaw": 270,
+  "levels": 10,
+  "respawn": 300
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobdvqi7",
+  "creature": "stock-gameplay:boar",
+  "at": [14970, null, 18790],
+  "yaw": 268,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "splowbor"
+}

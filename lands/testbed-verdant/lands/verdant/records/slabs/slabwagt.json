@@ -1,0 +1,15 @@
+{
+  "id": "slabwagt",
+  "at": [13778, 35.5, 14998],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [0, 0],
+    [16, 0],
+    [16, 1],
+    [7.99, 7.71],
+    [0, 1]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "template": "bstru067"
+}

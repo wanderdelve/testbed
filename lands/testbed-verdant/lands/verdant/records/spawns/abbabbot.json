@@ -1,0 +1,11 @@
+{
+  "id": "abbabbot",
+  "npc": "keeper01",
+  "name": "Abbot Halden",
+  "levels": 10,
+  "at": [13277, 28, 12980],
+  "yaw": 270,
+  "wander": 0,
+  "title": "Abbot of Wakewell",
+  "dialogue": "abbabbot"
+}

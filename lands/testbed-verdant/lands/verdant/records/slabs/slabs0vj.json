@@ -1,0 +1,16 @@
+{
+  "id": "slabs0vj",
+  "at": [14174, 60.32, 16608],
+  "turn": [180, -30, 0],
+  "outline": [
+    [-26, 30.02],
+    [0, 0],
+    [-52, 0]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#5f7f45",
+    "pattern": "grass"
+  },
+  "template": "bstru065"
+}

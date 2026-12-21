@@ -1,0 +1,11 @@
+{
+  "id": "mob9dslk",
+  "creature": "stock-gameplay:wolf",
+  "at": [12470.7, null, 18436.7],
+  "yaw": 147,
+  "levels": [5, 7],
+  "respawn": 120,
+  "wander": 40,
+  "pack": "packohqf",
+  "spawnArea": "spwwolf0"
+}

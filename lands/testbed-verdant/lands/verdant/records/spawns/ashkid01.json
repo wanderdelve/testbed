@@ -1,0 +1,11 @@
+{
+  "id": "ashkid01",
+  "npc": "villkid0",
+  "wander": 15,
+  "name": "Bet Ashby",
+  "lean": "feminine",
+  "at": [13760, 25.2, 14975],
+  "yaw": 0,
+  "levels": 1,
+  "respawn": 300
+}

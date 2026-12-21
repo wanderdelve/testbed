@@ -1,0 +1,45 @@
+{
+  "id": "rwsilk01",
+  "name": "Silk for the Strings",
+  "level": 9,
+  "zone": "brackenv",
+  "giver": "rwfletch",
+  "text": {
+    "offer": "Spiders in the east wood. North-west of here, past the road. Big ones. Their silk makes bowstrings that hold in the rain. Six bundles? Please?",
+    "summary": "Bring 6 Spider Silk from the cave spiders in the east wood.",
+    "waiting": "Any silk?",
+    "done": "Oh, that's lovely. Look how it shines. Thank you. Thank you!"
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "spdslk01",
+      "count": 6,
+      "text": "Spider Silk",
+      "drops": [
+        {
+          "creature": "stock-gameplay:cave-spider",
+          "area": "aespidr0",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["aespidr0"]
+    }
+  ],
+  "requiredLevel": 7,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:longbow"
+      },
+      {
+        "item": "stock-gameplay:heavy-crossbow"
+      },
+      {
+        "item": "stock-gameplay:fowling-piece"
+      }
+    ],
+    "xpScale": 0.55
+  },
+  "hub": "hub00004"
+}

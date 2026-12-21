@@ -1,0 +1,28 @@
+{
+  "id": "sprivbar",
+  "area": "arivbar0",
+  "notes": "Risen dead at the river barrow, nearest the tower.",
+  "spawns": [
+    {
+      "density": 22,
+      "respawn": 120,
+      "creature": "stock-gameplay:zombie",
+      "levels": [8, 10],
+      "wander": 20
+    },
+    {
+      "density": 16,
+      "respawn": 120,
+      "creature": "stock-gameplay:skeleton-warrior",
+      "levels": [8, 10],
+      "wander": 20
+    },
+    {
+      "density": 6,
+      "respawn": 120,
+      "creature": "stock-gameplay:skeleton-mage",
+      "levels": [8, 9],
+      "wander": 20
+    }
+  ]
+}

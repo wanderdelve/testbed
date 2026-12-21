@@ -1,0 +1,14 @@
+{
+  "id": "slab56h0",
+  "at": [11488, 24.08, 14564],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [24, 0],
+    [24, 18],
+    [0, 18]
+  ],
+  "thickness": 1.5,
+  "surface": "floorboards",
+  "template": "bstru055"
+}

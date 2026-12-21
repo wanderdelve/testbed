@@ -1,0 +1,9 @@
+{
+  "id": "hub00000",
+  "name": "Wakewell Abbey",
+  "type": "outpost",
+  "at": [13232, 12980],
+  "goal": 4.1,
+  "levels": [1, 5],
+  "shown": true
+}

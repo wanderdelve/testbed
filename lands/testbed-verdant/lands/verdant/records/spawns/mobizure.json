@@ -1,0 +1,10 @@
+{
+  "id": "mobizure",
+  "creature": "stock-gameplay:stag",
+  "at": [10886.7, null, 14342.5],
+  "yaw": 229,
+  "levels": [5, 6],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild059"
+}

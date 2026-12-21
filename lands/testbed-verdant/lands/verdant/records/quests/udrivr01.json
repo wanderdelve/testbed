@@ -1,0 +1,56 @@
+{
+  "id": "udrivr01",
+  "name": "The River Barrow",
+  "level": 8,
+  "zone": "brackenv",
+  "giver": "rwranger",
+  "text": {
+    "offer": "River barrow's north of here, up the river. Dead coming out of it for weeks. Some of them wear charms. New ones. Bring me one and let's see who made it.",
+    "summary": "Bring a Ritual Charm from the dead at the river barrow north of Riverwatch.",
+    "waiting": "Charm?",
+    "done": "New wire, old bone. Someone made this last month. It points at the broken tower. Of course it does."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "ritchrm1",
+      "count": 1,
+      "text": "Ritual Charm",
+      "drops": [
+        {
+          "creature": "stock-gameplay:zombie",
+          "area": "arivbar0",
+          "chance": 0.35
+        },
+        {
+          "creature": "stock-gameplay:skeleton-warrior",
+          "area": "arivbar0",
+          "chance": 0.35
+        },
+        {
+          "creature": "stock-gameplay:skeleton-mage",
+          "area": "arivbar0",
+          "chance": 0.35
+        }
+      ],
+      "mapAreas": ["arivbar0"]
+    }
+  ],
+  "requiredLevel": 7,
+  "after": ["udlite01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:tanned-boots"
+      },
+      {
+        "item": "stock-gameplay:chainmail-spaulders"
+      },
+      {
+        "item": "stock-gameplay:militia-vambraces"
+      }
+    ],
+    "xpScale": 0.55
+  },
+  "hub": "hub00004"
+}

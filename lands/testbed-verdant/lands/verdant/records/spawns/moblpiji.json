@@ -1,0 +1,10 @@
+{
+  "id": "moblpiji",
+  "creature": "stock-gameplay:wolf",
+  "at": [14349.9, null, 19975.8],
+  "yaw": 9,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild179"
+}

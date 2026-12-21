@@ -1,0 +1,16 @@
+{
+  "id": "slab9pak",
+  "at": [15552, 54.64, 13412],
+  "turn": [270, -35, 0],
+  "outline": [
+    [-12, 14.65],
+    [0, 0],
+    [-24, 0]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#77736c",
+    "pattern": "rock"
+  },
+  "template": "bstru043"
+}

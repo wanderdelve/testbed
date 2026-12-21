@@ -1,0 +1,10 @@
+{
+  "id": "mob24cie",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "at": [18302.8, null, 15370.9],
+  "yaw": 161,
+  "levels": [9, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sptowrhl"
+}

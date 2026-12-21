@@ -1,0 +1,10 @@
+{
+  "id": "mobndm3v",
+  "creature": "stock-gameplay:kobold-slinger",
+  "at": [14052.5, 79.5, 13512.7],
+  "yaw": 112,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spmouth0"
+}

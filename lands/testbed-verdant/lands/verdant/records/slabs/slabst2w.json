@@ -1,0 +1,14 @@
+{
+  "id": "slabst2w",
+  "at": [16042, 37.64, 16716],
+  "turn": [90, -45, 0],
+  "outline": [
+    [0, 0],
+    [-48, 0],
+    [-48, 25.46],
+    [0, 25.46]
+  ],
+  "thickness": 0.6,
+  "surface": "clayTiles",
+  "template": "bstru047"
+}

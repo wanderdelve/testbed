@@ -1,0 +1,10 @@
+{
+  "id": "mob2pepp",
+  "creature": "stock-gameplay:kobold-slinger",
+  "at": [13898.9, 72.2, 13414.9],
+  "yaw": 94,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spmouth0"
+}

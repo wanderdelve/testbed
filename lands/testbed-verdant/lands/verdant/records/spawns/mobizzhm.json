@@ -1,0 +1,10 @@
+{
+  "id": "mobizzhm",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [16916.2, null, 16150.3],
+  "yaw": 257,
+  "levels": [5, 7],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "splkshor"
+}

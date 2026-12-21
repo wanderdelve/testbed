@@ -1,0 +1,24 @@
+{
+  "id": "lkgate01",
+  "name": "Up to the Gate",
+  "level": 8,
+  "zone": "brackenv",
+  "giver": "lkscout0",
+  "text": {
+    "offer": "Going north? Take the road up past the lake, all the way. Greyspur Gate. Tell Warden Stell that Benno says he's resting very hard. He'll know what that means. It means I'm not.",
+    "summary": "Go north to Greyspur Gate and speak with Warden Stell.",
+    "done": "Benno. Resting. Hm."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "pgwarden"
+    }
+  ],
+  "requiredLevel": 7,
+  "turnIn": "pgwarden",
+  "hub": "hub00002",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

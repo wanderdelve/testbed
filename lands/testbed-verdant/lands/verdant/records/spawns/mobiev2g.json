@@ -1,0 +1,10 @@
+{
+  "id": "mobiev2g",
+  "creature": "stock-gameplay:bandit-archer",
+  "at": [11370.5, 26.9, 14580.1],
+  "yaw": 149,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sphillgp"
+}

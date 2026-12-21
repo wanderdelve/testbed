@@ -1,0 +1,14 @@
+{
+  "id": "slabfql3",
+  "at": [15863, 22.29, 16828.1],
+  "turn": [90, -40, 0],
+  "outline": [
+    [0, 0],
+    [-8, 0],
+    [-8, 9.14],
+    [0, 9.14]
+  ],
+  "thickness": 0.5,
+  "surface": "shingles",
+  "template": "bstru066"
+}

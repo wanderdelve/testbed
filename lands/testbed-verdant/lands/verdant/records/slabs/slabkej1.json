@@ -1,0 +1,17 @@
+{
+  "id": "slabkej1",
+  "at": [14222, 49.78, 16588],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [0, 0],
+    [14, 0],
+    [14, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#6a665e",
+    "preset": "stoneBlocks"
+  },
+  "template": "bstru065"
+}

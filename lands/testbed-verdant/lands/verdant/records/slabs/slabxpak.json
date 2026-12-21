@@ -1,0 +1,14 @@
+{
+  "id": "slabxpak",
+  "at": [12399, 22.55, 16944],
+  "turn": [90, -90, 0],
+  "outline": [
+    [0, 0],
+    [1, 0],
+    [1, 9],
+    [0, 9]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "template": "bstru069"
+}

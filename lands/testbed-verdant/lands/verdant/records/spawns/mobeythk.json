@@ -1,0 +1,9 @@
+{
+  "id": "mobeythk",
+  "creature": "stock-gameplay:kobold-geomancer",
+  "wander": 4,
+  "at": [14004, 82.2, 13058],
+  "yaw": 0,
+  "levels": [6, 7],
+  "respawn": 240
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabo6ws",
+  "at": [17574.5, 25.71, 20386],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 3],
+    [0, 3]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru047"
+}

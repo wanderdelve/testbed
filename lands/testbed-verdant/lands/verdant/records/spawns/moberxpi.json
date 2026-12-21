@@ -1,0 +1,10 @@
+{
+  "id": "moberxpi",
+  "creature": "stock-gameplay:stag",
+  "at": [19381.6, null, 16531.9],
+  "yaw": 231,
+  "levels": [8, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild054"
+}

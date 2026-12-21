@@ -1,0 +1,9 @@
+{
+  "id": "mobrbrve",
+  "creature": "stock-gameplay:skeleton-mage",
+  "wander": 4,
+  "at": [14158, 78.2, 13052],
+  "yaw": 180,
+  "levels": [7, 8],
+  "respawn": 240
+}

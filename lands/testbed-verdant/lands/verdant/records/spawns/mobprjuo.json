@@ -1,0 +1,10 @@
+{
+  "id": "mobprjuo",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "at": [19792.9, 77.2, 14139.8],
+  "yaw": 174,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprivbar"
+}

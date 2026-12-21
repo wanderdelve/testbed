@@ -1,0 +1,21 @@
+{
+  "id": "swild077",
+  "area": "awild077",
+  "notes": "Wild plains (5-7)",
+  "spawns": [
+    {
+      "density": 3.728,
+      "respawn": 180,
+      "creature": "stock-gameplay:boar",
+      "levels": [5, 7],
+      "wander": 40
+    },
+    {
+      "density": 3.262,
+      "respawn": 180,
+      "creature": "stock-gameplay:stag",
+      "levels": [5, 7],
+      "wander": 50
+    }
+  ]
+}

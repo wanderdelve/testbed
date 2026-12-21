@@ -1,0 +1,53 @@
+{
+  "id": "bdseed01",
+  "name": "Seed for Spring",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "whwidow0",
+  "text": {
+    "offer": "They took the seed corn. No seed, no spring. They hold it at their huts in the woods north of here, on the hill. Bring back five sacks.",
+    "summary": "Bring back 5 Sacks of Seed Corn from the bandits north of Westhill.",
+    "waiting": "Five.",
+    "done": "Five. Good. There was a letter in one of these. Read it."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "seedsack",
+      "count": 5,
+      "text": "Sack of Seed Corn",
+      "drops": [
+        {
+          "creature": "stock-gameplay:bandit-raider",
+          "area": "awbandt0",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock-gameplay:bandit-thief",
+          "area": "awbandt0",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock-gameplay:bandit-archer",
+          "area": "awbandt0",
+          "chance": 0.5
+        }
+      ],
+      "mapAreas": ["awbandt0"]
+    }
+  ],
+  "requiredLevel": 5,
+  "after": ["bdfenc01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:battered-vambraces"
+      },
+      {
+        "item": "stock-gameplay:linen-mantle"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hubwestf"
+}

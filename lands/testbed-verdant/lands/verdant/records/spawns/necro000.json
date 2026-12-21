@@ -1,0 +1,9 @@
+{
+  "id": "necro000",
+  "creature": "necroman",
+  "wander": 0,
+  "at": [18200, 221.7, 15300],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

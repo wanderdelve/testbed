@@ -1,0 +1,21 @@
+{
+  "id": "splkshor",
+  "area": "alkshor0",
+  "notes": "Frogmen scouts on the lakeshore, far inland.",
+  "spawns": [
+    {
+      "density": 18,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-hunter",
+      "levels": [5, 7],
+      "wander": 20
+    },
+    {
+      "density": 12,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-spearthrower",
+      "levels": [5, 7],
+      "wander": 20
+    }
+  ]
+}

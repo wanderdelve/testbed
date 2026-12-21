@@ -1,0 +1,6 @@
+{
+  "name": "The Two Rooms",
+  "levels": [1, 2],
+  "players": 1,
+  "sight": 300.0
+}

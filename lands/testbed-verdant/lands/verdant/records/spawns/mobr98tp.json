@@ -1,0 +1,10 @@
+{
+  "id": "mobr98tp",
+  "creature": "stock-gameplay:boar",
+  "at": [12683.7, null, 15659.8],
+  "yaw": 285,
+  "levels": [3, 5],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spboars0"
+}

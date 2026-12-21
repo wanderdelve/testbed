@@ -1,0 +1,17 @@
+{
+  "id": "slabkagr",
+  "at": [20115.5, 60.02, 16295.5],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [57.5, 0],
+    [57.5, 18.5],
+    [0, 18.5]
+  ],
+  "thickness": 0.3,
+  "surface": {
+    "color": "#c8b060",
+    "preset": "thatch"
+  },
+  "template": "bstru050"
+}

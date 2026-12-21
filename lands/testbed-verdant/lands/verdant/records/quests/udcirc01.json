@@ -1,0 +1,42 @@
+{
+  "id": "udcirc01",
+  "name": "Break the Circle",
+  "level": 9,
+  "zone": "brackenv",
+  "giver": "rwcaptn0",
+  "text": {
+    "offer": "Marsh says there are stones in the hills round the tower, with fires by them. A circle. Break it. Topple the stones. Five of them. Whatever he's doing up there, he can't do it without them.",
+    "summary": "Topple 5 ritual stones on the hills round the broken tower.",
+    "waiting": "The stones?",
+    "done": "Lights are fainter tonight. Good. Now he'll know we're coming."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "kind:stock-objects:b1v52vzp",
+      "count": 5,
+      "area": "atowrhl0",
+      "text": "Ritual stones toppled",
+      "time": 4,
+      "mapAreas": ["atowrhl0"]
+    }
+  ],
+  "requiredLevel": 8,
+  "objectsReturn": 120,
+  "after": ["udrivr01"],
+  "hub": "hub00004",
+  "rewards": {
+    "xpScale": 0.55,
+    "choice": [
+      {
+        "item": "stock-gameplay:homespun-sash"
+      },
+      {
+        "item": "stock-gameplay:chainmail-hauberk"
+      },
+      {
+        "item": "stock-gameplay:militia-gauntlets"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "slabripy",
+  "at": [19922.38, 91.28, 14085.47],
+  "turn": [290, -31.43, 0],
+  "outline": [
+    [0, 0],
+    [58, 0],
+    [58, -21.09],
+    [0, -21.09]
+  ],
+  "thickness": 1,
+  "surface": {
+    "color": "#5f7f45",
+    "pattern": "grass"
+  },
+  "template": "bstru065"
+}

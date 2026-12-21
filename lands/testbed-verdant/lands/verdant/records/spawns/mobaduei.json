@@ -1,0 +1,10 @@
+{
+  "id": "mobaduei",
+  "creature": "stock-gameplay:snake",
+  "at": [12982.9, null, 17049.2],
+  "yaw": 284,
+  "levels": [5, 6],
+  "respawn": 150,
+  "wander": 60,
+  "spawnArea": "spsnkwst"
+}

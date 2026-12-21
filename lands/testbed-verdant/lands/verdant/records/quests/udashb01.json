@@ -1,0 +1,29 @@
+{
+  "id": "udashb01",
+  "name": "Restless Fields",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "asheldst",
+  "text": {
+    "offer": "Da won't go near the barrow in the south fields. Dead men walking round it, I've seen them. Go and knock six down, and then tell the priest in Lakeford, Father Wren. Somebody ought to know who'll do something.",
+    "summary": "Destroy 6 zombies round the Ashby barrow, then tell Father Wren in Lakeford.",
+    "done": "Rowan Ashby sent you? Then it's true. Sit a moment. Let me find the right book."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:zombie",
+      "count": 6,
+      "area": "abarrw00",
+      "text": "Zombies destroyed",
+      "mapAreas": ["abarrw00"]
+    }
+  ],
+  "requiredLevel": 5,
+  "turnIn": "lkpriest",
+  "next": "udopen01",
+  "hub": "hub00001",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

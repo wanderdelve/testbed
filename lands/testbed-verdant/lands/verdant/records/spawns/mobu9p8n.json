@@ -1,0 +1,10 @@
+{
+  "id": "mobu9p8n",
+  "creature": "stock-gameplay:snake",
+  "at": [18709.5, null, 16715.8],
+  "yaw": 223,
+  "levels": [7, 8],
+  "respawn": 150,
+  "wander": 60,
+  "spawnArea": "spsnkeas"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "slabxkec",
+  "at": [15902.5, 57.79, 13249.5],
+  "turn": [180, -45, 0],
+  "outline": [
+    [0, 0],
+    [-9.5, 13.44],
+    [-19, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru086"
+}

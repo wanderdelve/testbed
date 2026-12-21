@@ -1,0 +1,9 @@
+{
+  "id": "hubwestf",
+  "name": "Westhill farmstead",
+  "type": "dwelling",
+  "at": [12300, 16900],
+  "goal": 0.4,
+  "levels": [6, 7],
+  "shown": true
+}

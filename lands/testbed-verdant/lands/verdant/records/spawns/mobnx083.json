@@ -1,0 +1,10 @@
+{
+  "id": "mobnx083",
+  "creature": "stock-gameplay:zombie",
+  "at": [19780.6, 65.4, 13980.6],
+  "yaw": 239,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprivbar"
+}

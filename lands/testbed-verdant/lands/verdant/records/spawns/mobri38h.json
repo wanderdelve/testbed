@@ -1,0 +1,10 @@
+{
+  "id": "mobri38h",
+  "creature": "stock-gameplay:bandit-archer",
+  "at": [11617, null, 14593.8],
+  "yaw": 154,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sphillgp"
+}

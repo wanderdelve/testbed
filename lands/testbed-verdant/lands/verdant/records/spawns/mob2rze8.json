@@ -1,0 +1,10 @@
+{
+  "id": "mob2rze8",
+  "creature": "stock-gameplay:black-bear",
+  "at": [15357.2, null, 20173.8],
+  "yaw": 2,
+  "levels": [7, 9],
+  "respawn": 240,
+  "wander": 30,
+  "spawnArea": "swild186"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabksbq",
+  "at": [13911.72, 54.89, 14740],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [16.56, 0],
+    [16.56, 14],
+    [0, 14]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru036"
+}

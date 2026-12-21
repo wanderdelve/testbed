@@ -1,0 +1,21 @@
+{
+  "id": "sptidec0",
+  "area": "atidec00",
+  "notes": "The tidecaller's guard.",
+  "spawns": [
+    {
+      "density": 18,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-hunter",
+      "levels": [9, 9],
+      "wander": 20
+    },
+    {
+      "density": 10,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-tidecaller",
+      "levels": [9, 9],
+      "wander": 20
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "abblampl",
+  "npc": "keeper01",
+  "name": "Keeper Ilan",
+  "levels": 10,
+  "at": [12997, null, 12783.4],
+  "yaw": 200,
+  "wander": 0,
+  "title": "Lamplighter",
+  "dialogue": "abblampl"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "moboxjvq",
+  "creature": "stock-gameplay:stag",
+  "at": [12826.5, null, 17959.4],
+  "yaw": 133,
+  "levels": [5, 7],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild131"
+}

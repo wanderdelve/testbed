@@ -1,0 +1,10 @@
+{
+  "id": "abbvalek",
+  "npc": "keeper01",
+  "name": "Keeper Tam Ridley",
+  "levels": 10,
+  "at": [13192, 28, 12956],
+  "yaw": 0,
+  "wander": 0,
+  "dialogue": "abbvalek"
+}

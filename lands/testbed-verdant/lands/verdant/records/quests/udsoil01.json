@@ -1,0 +1,47 @@
+{
+  "id": "udsoil01",
+  "name": "Barrow Earth",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "lkpriest",
+  "text": {
+    "offer": "Earth remembers what passes through it. If I have earth from another barrow, I can read which way the calling comes from. The Southwood barrow lies south-west, in the woods past the boar fields. Bring me five pouches of its earth, from the mounds round its door.",
+    "summary": "Gather 5 Pouches of Barrow Earth at the Southwood barrow.",
+    "waiting": "The earth, if you please.",
+    "done": "Cold. Feel it. ... It pulls. North-east, toward the hills past the river."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "barrowe1",
+      "count": 5,
+      "text": "Pouch of Barrow Earth",
+      "drops": [
+        {
+          "objectKind": "stock-objects:b01i0d6z",
+          "area": "aswbarw0",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["aswbarw0"]
+    }
+  ],
+  "requiredLevel": 6,
+  "after": ["udopen01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:hunting-bow"
+      },
+      {
+        "item": "stock-gameplay:light-crossbow"
+      },
+      {
+        "item": "stock-gameplay:old-blunderbuss"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00002"
+}

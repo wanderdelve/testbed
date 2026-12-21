@@ -1,0 +1,7 @@
+{
+  "id": "gathcxys",
+  "profession": "mining",
+  "at": [18306.5, 12353.8],
+  "nodes": ["copper-vein", "tin-vein"],
+  "filled": true
+}

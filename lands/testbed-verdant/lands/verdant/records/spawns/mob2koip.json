@@ -1,0 +1,10 @@
+{
+  "id": "mob2koip",
+  "creature": "stock-gameplay:stag",
+  "at": [15645.2, null, 12774.3],
+  "yaw": 2,
+  "levels": [9, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild024"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mob32shi",
+  "creature": "stock-gameplay:black-bear",
+  "at": [11795.9, null, 17576.9],
+  "yaw": 76,
+  "levels": [5, 7],
+  "respawn": 240,
+  "wander": 30,
+  "spawnArea": "swild113"
+}

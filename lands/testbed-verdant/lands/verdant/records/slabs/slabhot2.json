@@ -1,0 +1,14 @@
+{
+  "id": "slabhot2",
+  "at": [15862, 32.97, 17219.5],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [1.5, 0],
+    [1.5, 12],
+    [0, 12]
+  ],
+  "thickness": 1.5,
+  "surface": "woodgrain",
+  "template": "bstru050"
+}

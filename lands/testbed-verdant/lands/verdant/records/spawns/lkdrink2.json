@@ -1,0 +1,11 @@
+{
+  "id": "lkdrink2",
+  "npc": "villager",
+  "wander": 0,
+  "name": "Drinker",
+  "dialogue": "lkdrink0",
+  "at": [16030, 23.6, 17058],
+  "yaw": 220,
+  "levels": 10,
+  "respawn": 300
+}

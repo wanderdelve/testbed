@@ -1,0 +1,50 @@
+{
+  "id": "gldrem01",
+  "name": "The First Dream",
+  "level": 5,
+  "zone": "brackenv",
+  "giver": "abblampl",
+  "text": {
+    "offer": "The lanterns are lit. Now you can go back, a little way. ... Sit by the stone at the pool. Close your eyes. Don't be afraid of what looks back.",
+    "summary": "Rest by the stone at the falls pool.",
+    "waiting": "... Not yet. The stone is waiting.",
+    "done": "You saw it, then. Don't tell me. It's yours. ... It will make sense, later."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "pool:dream",
+      "count": 1,
+      "text": "Dreamed by the falls pool",
+      "time": 6,
+      "mapAreas": ["pool:dream"]
+    }
+  ],
+  "after": ["gllamp01"],
+  "requiredLevel": 4,
+  "objectPools": [
+    {
+      "id": "dream",
+      "type": "stock-objects:bcave002",
+      "spots": [
+        {
+          "at": [12983, 12773.4],
+          "yaw": 5.15,
+          "scale": 1.4
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:ringmail-coif"
+      },
+      {
+        "item": "stock-gameplay:battered-helm"
+      }
+    ],
+    "xpScale": 1.34
+  },
+  "hub": "hub00000"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spstrand",
+  "area": "astrand0",
+  "spawns": [
+    {
+      "density": 24,
+      "respawn": 120,
+      "creature": "stock-gameplay:sand-crab",
+      "levels": [6, 7],
+      "wander": 30
+    }
+  ]
+}

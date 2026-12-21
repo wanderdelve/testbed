@@ -1,0 +1,11 @@
+{
+  "id": "mobvc3ly",
+  "creature": "stock-gameplay:wolf",
+  "at": [12274.6, null, 18371.6],
+  "yaw": 339,
+  "levels": [5, 7],
+  "respawn": 120,
+  "wander": 40,
+  "pack": "packdmxi",
+  "spawnArea": "spwwolf0"
+}

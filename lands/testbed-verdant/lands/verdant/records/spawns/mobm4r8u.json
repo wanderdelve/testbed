@@ -1,0 +1,10 @@
+{
+  "id": "mobm4r8u",
+  "creature": "stock-gameplay:skeleton-mage",
+  "at": [20013.3, null, 14127.6],
+  "yaw": 38,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprivbar"
+}

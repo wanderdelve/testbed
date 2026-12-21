@@ -1,0 +1,8 @@
+{
+  "name": "Finch",
+  "traits": ["meticulous", "shy", "proud of the craft"],
+  "voice": "Quiet. Lights up only about arrows.",
+  "questRelevance": "The spider silk.",
+  "zone": "brackenv",
+  "role": "Riverwatch's fletcher"
+}

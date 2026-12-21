@@ -1,0 +1,37 @@
+{
+  "id": "pgbeac01",
+  "name": "The Signal Beacon",
+  "level": 10,
+  "zone": "brackenv",
+  "giver": "pgwarden",
+  "text": {
+    "offer": "Beacon on the west ridge. Out since the storm. Light it. Greyspur watches for it.",
+    "summary": "Light the signal beacon on the ridge west of the gate.",
+    "waiting": "Still dark.",
+    "done": "Greyspur will see it. Good. Go up when you're ready. They'll know you're coming."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "objrj4zx",
+      "text": "Signal beacon lit",
+      "time": 5
+    }
+  ],
+  "requiredLevel": 9,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:homespun-shoes"
+      },
+      {
+        "item": "stock-gameplay:tanned-shoulderpads"
+      },
+      {
+        "item": "stock-gameplay:chainmail-bracers"
+      }
+    ],
+    "xpScale": 0.97
+  },
+  "hub": "hub00003"
+}

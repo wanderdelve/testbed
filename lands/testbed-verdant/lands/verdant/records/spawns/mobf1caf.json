@@ -1,0 +1,10 @@
+{
+  "id": "mobf1caf",
+  "creature": "stock-gameplay:zombie",
+  "at": [14674.5, null, 18816.8],
+  "yaw": 75,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spswbarw"
+}

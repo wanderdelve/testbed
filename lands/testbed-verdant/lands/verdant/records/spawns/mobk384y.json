@@ -1,0 +1,10 @@
+{
+  "id": "mobk384y",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [17843.1, 48.2, 18748.4],
+  "yaw": 66,
+  "levels": [9, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spbdhide"
+}

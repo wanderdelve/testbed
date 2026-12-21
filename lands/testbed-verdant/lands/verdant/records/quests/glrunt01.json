@@ -1,0 +1,29 @@
+{
+  "id": "glrunt01",
+  "name": "Runts Above the Falls",
+  "level": 3,
+  "zone": "brackenv",
+  "giver": "abbwardn",
+  "text": {
+    "offer": "Kobolds. Runts, up by the falls, west of the path. Kobolds live under the hills, not up here. Something's chased them out, and I don't like it. Thin them out. Eight should send a message.",
+    "summary": "Kill 8 kobold runts west of the falls path.",
+    "waiting": "Eight, sleeper. Count them as you go.",
+    "done": "Good. Now I want to know what they were running from."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:kobold-runt",
+      "count": 8,
+      "area": "agrunts0",
+      "text": "Kobold runts slain",
+      "mapAreas": ["agrunts0"]
+    }
+  ],
+  "after": ["glooze01"],
+  "requiredLevel": 2,
+  "hub": "hub00000",
+  "rewards": {
+    "xpScale": 1.34
+  }
+}

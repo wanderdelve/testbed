@@ -1,0 +1,19 @@
+{
+  "id": "lkenchnt",
+  "npc": "townfolk",
+  "wander": 0,
+  "vendor": {
+    "sells": ["stock-gameplay:enchanting-vellum", "stock-gameplay:copper-rod"]
+  },
+  "trains": {
+    "profession": "enchanting",
+    "upTo": "Journeyman"
+  },
+  "name": "Ysolde Varn",
+  "title": "Enchanter",
+  "dialogue": "lkenchnt",
+  "at": [16054, 11.8, 16740],
+  "yaw": 90,
+  "levels": 10,
+  "respawn": 300
+}

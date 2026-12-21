@@ -1,0 +1,42 @@
+{
+  "id": "glrngd01",
+  "name": "A Ring for Father Wren",
+  "level": 5,
+  "zone": "brackenv",
+  "giver": "abbabbot",
+  "text": {
+    "offer": "Tam tells me you brought back a ring from the barrow fields, and that a dead man wore it. I'd rather it were neither. Father Wren in Lakeford reads old marks better than I do, and worries more usefully. Take it to him, if you would.",
+    "summary": "Take the burial ring to Father Aldous Wren in Lakeford.",
+    "done": "A barrow mark, and a wearer who walked. Let me see. ... No. Sit a moment. I will need to look this up properly."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "burring1",
+      "count": 1,
+      "text": "Tarnished Burial Ring"
+    }
+  ],
+  "turnIn": "lkpriest",
+  "given": [
+    {
+      "item": "burring1",
+      "count": 1
+    }
+  ],
+  "after": ["glring01"],
+  "requiredLevel": 4,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:hide-cap"
+      },
+      {
+        "item": "stock-gameplay:ringmail-belt"
+      }
+    ],
+    "xpScale": 1.34
+  },
+  "next": "udopen01",
+  "hub": "hub00000"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slab5wvw",
+  "at": [13571.5, 18.67, 14786.5],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [57, 0],
+    [57, 87],
+    [0, 87]
+  ],
+  "thickness": 0.5,
+  "surface": "packedEarth",
+  "template": "bstru034"
+}

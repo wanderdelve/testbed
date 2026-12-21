@@ -1,0 +1,13 @@
+{
+  "id": "lkscout0",
+  "npc": "watchmn0",
+  "wander": 0,
+  "name": "Benno Crake",
+  "title": "Gate Scout",
+  "dialogue": "lkscout0",
+  "lean": "masculine",
+  "at": [16112, 24.3, 17048],
+  "yaw": 300,
+  "levels": 10,
+  "respawn": 300
+}

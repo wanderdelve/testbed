@@ -1,0 +1,13 @@
+{
+  "id": "slabiw83",
+  "at": [17851.5, 79.83, 18640.5],
+  "turn": [0, -30, 0],
+  "outline": [
+    [0, 0],
+    [8.5, 9.81],
+    [17, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru057"
+}

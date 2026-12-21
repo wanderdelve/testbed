@@ -1,0 +1,42 @@
+{
+  "id": "bdroad01",
+  "name": "The Riverwatch Road",
+  "level": 8,
+  "zone": "brackenv",
+  "giver": "rwranger",
+  "text": {
+    "offer": "Bandits on the road south-west of here, in the autumn wood. They hit a cart yesterday. In daylight. Insulting. Clear twelve off the road and I'll stop being insulted.",
+    "summary": "Kill 12 bandits on the Riverwatch road in the autumn wood.",
+    "waiting": "Still insulted.",
+    "done": "Better. Much better. Now, where do they sleep?"
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:bandit-raider",
+      "count": 12,
+      "area": "arwroad0",
+      "text": "Bandit raiders killed",
+      "mapAreas": ["arwroad0"]
+    }
+  ],
+  "requiredLevel": 7,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:homespun-gloves"
+      },
+      {
+        "item": "stock-gameplay:tanned-leggings"
+      },
+      {
+        "item": "stock-gameplay:chainmail-coif"
+      },
+      {
+        "item": "stock-gameplay:militia-breastplate"
+      }
+    ],
+    "xpScale": 0.55
+  },
+  "hub": "hub00004"
+}

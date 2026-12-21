@@ -1,0 +1,14 @@
+{
+  "id": "slabflwk",
+  "at": [16014, 22.76, 16960],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [92, 0],
+    [92, 60],
+    [0, 60]
+  ],
+  "thickness": 0.5,
+  "surface": "floorboards",
+  "template": "bstru021"
+}

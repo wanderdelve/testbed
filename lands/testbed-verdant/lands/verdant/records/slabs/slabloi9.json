@@ -1,0 +1,13 @@
+{
+  "id": "slabloi9",
+  "at": [13297.5, 95.15, 13010.5],
+  "turn": [-90, -50, 0],
+  "outline": [
+    [0, 0],
+    [35, 0],
+    [17.5, 27.23]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru024"
+}

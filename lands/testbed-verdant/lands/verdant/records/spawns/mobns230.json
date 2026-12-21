@@ -1,0 +1,10 @@
+{
+  "id": "mobns230",
+  "creature": "stock-gameplay:boar",
+  "at": [14870, null, 19030],
+  "yaw": 145,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "splowbor"
+}

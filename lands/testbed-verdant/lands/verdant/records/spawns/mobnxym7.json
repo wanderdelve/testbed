@@ -1,0 +1,9 @@
+{
+  "id": "mobnxym7",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "wander": 4,
+  "at": [14028, 80.2, 13004],
+  "yaw": 180,
+  "levels": [6, 7],
+  "respawn": 240
+}

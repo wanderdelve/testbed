@@ -1,0 +1,15 @@
+{
+  "id": "abbnovic",
+  "npc": "keeper01",
+  "name": "Novice Perrin",
+  "levels": 10,
+  "at": [13065, 25, 12815],
+  "yaw": 300,
+  "wander": 0,
+  "title": "Novice",
+  "dialogue": "abbnovic",
+  "trains": {
+    "profession": "first-aid",
+    "upTo": "Apprentice"
+  }
+}

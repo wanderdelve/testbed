@@ -1,0 +1,9 @@
+{
+  "id": "rwsoldr1",
+  "npc": "soldier0",
+  "wander": 0,
+  "at": [20705, null, 16385],
+  "yaw": 90,
+  "levels": 13,
+  "respawn": 300
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Sergeant Holt Draycott",
+  "traits": ["gruff", "dutiful", "overworked"],
+  "voice": "Clipped. Speaks in reports. Too few men, and says so.",
+  "questRelevance": "The dead chain's way in (bones); the frogmen scouts at the lake.",
+  "zone": "brackenv",
+  "role": "The watch sergeant"
+}

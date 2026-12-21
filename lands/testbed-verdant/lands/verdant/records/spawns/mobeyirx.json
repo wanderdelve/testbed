@@ -1,0 +1,10 @@
+{
+  "id": "mobeyirx",
+  "creature": "stock-gameplay:boar",
+  "at": [16847.8, null, 16347.8],
+  "yaw": 30,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild123"
+}

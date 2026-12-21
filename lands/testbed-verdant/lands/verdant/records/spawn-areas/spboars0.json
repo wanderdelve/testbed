@@ -1,0 +1,13 @@
+{
+  "id": "spboars0",
+  "area": "aboars00",
+  "spawns": [
+    {
+      "density": 12,
+      "respawn": 120,
+      "creature": "stock-gameplay:boar",
+      "levels": [3, 5],
+      "wander": 40
+    }
+  ]
+}

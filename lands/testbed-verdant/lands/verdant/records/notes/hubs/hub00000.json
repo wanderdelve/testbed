@@ -1,0 +1,7 @@
+{
+  "name": "Wakewell Abbey",
+  "purpose": "The spawn. The abbey stands in the glen because it is a place where the dream realm touches the world; its people help the new-wakened and get them on their feet. See lore:sleepers in conventions.",
+  "people": "the abbey's few keepers",
+  "mood": "quiet, kind, a little otherworldly",
+  "givers": ["the abbot: greets the new-wakened; gives the two level 5 send-offs (Ashby farm, the ring to Lakeford)", "the warden: oozes, hornets, kobold runts, the runts' leader", "the herbalist: waking herbs, ooze vials (potion choice)", "the lamplighter: the falls lanterns, the dead kobold, the first dream", "the quartermaster: the stolen supplies", "a keeper back from the vale: the burial ring"]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "kbcons01",
+  "name": "Consecrate the Barrow",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "ashgranm",
+  "text": {
+    "offer": "My gran's rite. Salt, ash and a word. Take this to the altar stone in the barrow's room, scatter it, and say the word. It closes a grave so it stays closed. ... It shouldn't have opened in the first place, child. Something's been calling to the dead round here. This one, I can shut.",
+    "summary": "Consecrate the altar stone in the barrow beyond the old mine.",
+    "waiting": "Is it done? You'd know if it was done.",
+    "done": "It's shut. I felt it go. But there's more of them, child, all over the vale, and they're not waking on their own. Something's calling them. Go to Lakeford, to the priest. Tell him an old woman says so."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "objc6ho0",
+      "text": "Barrow altar consecrated",
+      "time": 5
+    }
+  ],
+  "requiredLevel": 6,
+  "after": ["kblord01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:hide-boots"
+      },
+      {
+        "item": "stock-gameplay:ringmail-leggings"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00001"
+}

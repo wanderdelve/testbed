@@ -1,0 +1,10 @@
+{
+  "id": "mobnmmrg",
+  "creature": "stock-gameplay:coral-snake",
+  "at": [14236.7, null, 15476],
+  "yaw": 204,
+  "levels": [3, 4],
+  "respawn": 120,
+  "wander": 60,
+  "spawnArea": "spsnkfld"
+}

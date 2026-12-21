@@ -1,0 +1,8 @@
+{
+  "name": "Abbot Halden",
+  "traits": ["serene", "wry", "patient"],
+  "voice": "Long, unhurried sentences. Teases gently. Never raises his voice.",
+  "questRelevance": "Greets the new-wakened; gives the level 5 send-offs to Ashby farm and Lakeford.",
+  "zone": "brackenv",
+  "role": "The abbot"
+}

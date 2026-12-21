@@ -1,0 +1,33 @@
+{
+  "id": "watchmn0",
+  "name": "Lakeford Watch",
+  "creatureType": "humanoid",
+  "reaction": "friendly",
+  "levels": [12, 14],
+  "says": ["Move along.", "Quiet night. Too quiet.", "Report anything odd to the sergeant."],
+  "look": {
+    "body": "humanoid",
+    "height": [5.8, 6.3],
+    "build": [0.5, 0.8],
+    "hair": ["short", "bald"],
+    "beard": ["none", "full"],
+    "colors": {
+      "primary": ["#2e4a6b"],
+      "secondary": ["#4a4038"]
+    },
+    "armor": {
+      "chest": {
+        "type": "chain",
+        "style": "plain"
+      },
+      "legs": {
+        "type": "chain",
+        "style": "plain"
+      },
+      "head": {
+        "type": "chain",
+        "style": "plain"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobzg947",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [18871.8, 3.3, 20319.6],
+  "yaw": 280,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfreast"
+}

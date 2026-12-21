@@ -1,0 +1,10 @@
+{
+  "id": "mobgs278",
+  "creature": "stock-gameplay:stag",
+  "at": [20166, null, 14769.9],
+  "yaw": 323,
+  "levels": [9, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild071"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabbrt5",
+  "at": [16525.91, 15, 20518.77],
+  "turn": [40, 0, 0],
+  "outline": [
+    [0, 0],
+    [20, 0],
+    [20, 20],
+    [0, 20]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "template": "bstru089"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobgq7wb",
+  "creature": "stock-gameplay:boar",
+  "at": [12946.6, null, 15683.7],
+  "yaw": 187,
+  "levels": [3, 5],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spboars0"
+}

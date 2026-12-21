@@ -1,0 +1,10 @@
+{
+  "id": "pgsentr1",
+  "npc": "gatesol0",
+  "wander": 0,
+  "name": "Sentry",
+  "at": [15608, 32.4, 13262],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300
+}

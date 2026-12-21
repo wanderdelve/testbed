@@ -1,0 +1,11 @@
+{
+  "id": "mobs5n8i",
+  "creature": "stock-gameplay:wolf",
+  "at": [18699, null, 14499],
+  "yaw": 229,
+  "levels": [7, 8],
+  "respawn": 120,
+  "wander": 40,
+  "pack": "packjpz8",
+  "spawnArea": "spewolf0"
+}

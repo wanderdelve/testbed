@@ -1,0 +1,10 @@
+{
+  "id": "mobdzyx9",
+  "creature": "stock-gameplay:trog-rockthrower",
+  "at": [17480.8, null, 13096.8],
+  "yaw": 330,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfthtrg"
+}

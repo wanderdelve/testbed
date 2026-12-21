@@ -1,0 +1,10 @@
+{
+  "id": "moby6q5q",
+  "creature": "stock-gameplay:coral-snake",
+  "at": [11227.4, null, 13348.6],
+  "yaw": 296,
+  "levels": [4, 6],
+  "respawn": 150,
+  "wander": 30,
+  "spawnArea": "swild041"
+}

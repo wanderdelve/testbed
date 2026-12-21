@@ -1,0 +1,14 @@
+{
+  "id": "spsnkfld",
+  "area": "asnkfld0",
+  "notes": "Brackenfield coral snakes (3-4)",
+  "spawns": [
+    {
+      "density": 7,
+      "respawn": 120,
+      "creature": "stock-gameplay:coral-snake",
+      "levels": [3, 4],
+      "wander": 60
+    }
+  ]
+}

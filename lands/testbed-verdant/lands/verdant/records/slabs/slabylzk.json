@@ -1,0 +1,16 @@
+{
+  "id": "slabylzk",
+  "kind": "stairs",
+  "at": [13913, 55.89, 14747],
+  "turn": [90, -45, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 19.8],
+    [0, 19.8]
+  ],
+  "thickness": 1,
+  "surface": "floorboards",
+  "steps": 23,
+  "template": "bstru036"
+}

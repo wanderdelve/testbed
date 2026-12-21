@@ -1,0 +1,14 @@
+{
+  "id": "slab6snf",
+  "at": [12398, 25.26, 16892],
+  "turn": [90, -90, 0],
+  "outline": [
+    [0, 0],
+    [26, 0],
+    [26, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": "stone",
+  "template": "bstru039"
+}

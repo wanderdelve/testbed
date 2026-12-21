@@ -1,0 +1,10 @@
+{
+  "id": "mobkuvgp",
+  "creature": "stock-gameplay:zombie",
+  "at": [14805, 13.2, 18603.4],
+  "yaw": 29,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spswbarw"
+}

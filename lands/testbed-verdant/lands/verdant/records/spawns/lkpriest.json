@@ -1,0 +1,16 @@
+{
+  "id": "lkpriest",
+  "npc": "townfolk",
+  "name": "Father Aldous Wren",
+  "levels": 10,
+  "at": [15953, 16.52, 16804],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Priest of Lakeford",
+  "dialogue": "lkpriest",
+  "lean": "masculine",
+  "trains": {
+    "profession": "first-aid",
+    "upTo": "Journeyman"
+  }
+}

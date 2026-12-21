@@ -1,0 +1,16 @@
+{
+  "id": "slabkt7n",
+  "at": [14174, 60.32, 16548],
+  "turn": [0, -30, 0],
+  "outline": [
+    [0, 0],
+    [26, 30.02],
+    [52, 0]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#5f7f45",
+    "pattern": "grass"
+  },
+  "template": "bstru065"
+}

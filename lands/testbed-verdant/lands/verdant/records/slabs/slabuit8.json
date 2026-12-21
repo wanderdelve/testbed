@@ -1,0 +1,14 @@
+{
+  "id": "slabuit8",
+  "at": [17560, 55.56, 20346],
+  "turn": [-90, -45, 0],
+  "outline": [
+    [0, 0],
+    [48, 0],
+    [48, -25.46],
+    [0, -25.46]
+  ],
+  "thickness": 0.6,
+  "surface": "clayTiles",
+  "template": "bstru047"
+}

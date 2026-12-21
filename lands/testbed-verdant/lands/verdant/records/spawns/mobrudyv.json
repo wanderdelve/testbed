@@ -1,0 +1,10 @@
+{
+  "id": "mobrudyv",
+  "creature": "stock-gameplay:boar",
+  "at": [13895.2, null, 15830.7],
+  "yaw": 83,
+  "levels": [5, 6],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild105"
+}

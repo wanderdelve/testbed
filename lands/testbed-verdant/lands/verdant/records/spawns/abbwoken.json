@@ -1,0 +1,9 @@
+{
+  "id": "abbwoken",
+  "npc": "villager",
+  "name": "Dazed Stranger",
+  "levels": 10,
+  "at": [13060, 25, 12895],
+  "yaw": 200,
+  "wander": 25
+}

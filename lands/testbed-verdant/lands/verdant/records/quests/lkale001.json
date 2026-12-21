@@ -1,0 +1,32 @@
+{
+  "id": "lkale001",
+  "name": "The Ale Order",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "lkinnkpr",
+  "text": {
+    "offer": "Edric Ashby ordered a keg a week ago and hasn't been in for it, because Edric Ashby won't come within a mile of anyone who might mention his sister. Take it up to him, would you? North-west up the road. Tell him it's paid for. It isn't.",
+    "summary": "Take the Keg of Merriweather Ale to Edric Ashby at Ashby farm.",
+    "done": "Bess's ale? Finally. Paid for? ... It isn't, is it."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "alekeg01",
+      "count": 1,
+      "text": "Keg of Merriweather Ale"
+    }
+  ],
+  "requiredLevel": 5,
+  "given": [
+    {
+      "item": "alekeg01",
+      "count": 1
+    }
+  ],
+  "turnIn": "ashfarmr",
+  "hub": "hub00002",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

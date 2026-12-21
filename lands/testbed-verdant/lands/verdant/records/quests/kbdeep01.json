@@ -1,0 +1,27 @@
+{
+  "id": "kbdeep01",
+  "name": "What Drove Them Out",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "ashfarmr",
+  "text": {
+    "offer": "Kobolds don't leave a mine they've dug. Something drove them out. Go in, past the work rooms, down the deep tunnel at the end of the gallery, and see what. Then come and tell me so I can stop guessing.",
+    "summary": "Go into the old mine and reach the deep tunnel at the end of the gallery.",
+    "waiting": "Well? What's down there?",
+    "done": "Skeletons. Fighting the kobolds. In my hill. ... Go and tell Mother. No, really. She'll want to say she told me so, and she might as well get it over with."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "reach": "amdeep00",
+      "text": "The deep tunnel reached",
+      "mapAreas": ["amdeep00"]
+    }
+  ],
+  "requiredLevel": 5,
+  "after": ["kbstor01"],
+  "hub": "hub00001",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

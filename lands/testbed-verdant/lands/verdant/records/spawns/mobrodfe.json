@@ -1,0 +1,10 @@
+{
+  "id": "mobrodfe",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "at": [18013.3, null, 15153.8],
+  "yaw": 21,
+  "levels": [9, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sptowrhl"
+}

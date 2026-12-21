@@ -1,0 +1,11 @@
+{
+  "id": "mob154n7",
+  "creature": "stock-gameplay:wolf",
+  "at": [18897, null, 14725.3],
+  "yaw": 254,
+  "levels": [7, 8],
+  "respawn": 120,
+  "wander": 40,
+  "pack": "packbmta",
+  "spawnArea": "spewolf0"
+}

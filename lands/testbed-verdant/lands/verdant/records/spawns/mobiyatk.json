@@ -1,0 +1,10 @@
+{
+  "id": "mobiyatk",
+  "creature": "stock-gameplay:wolf",
+  "at": [21107.2, null, 19597.4],
+  "yaw": 100,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild156"
+}

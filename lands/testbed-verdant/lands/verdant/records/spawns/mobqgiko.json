@@ -1,0 +1,10 @@
+{
+  "id": "mobqgiko",
+  "creature": "stock-gameplay:stag",
+  "at": [18290.9, null, 17816.4],
+  "yaw": 343,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild146"
+}

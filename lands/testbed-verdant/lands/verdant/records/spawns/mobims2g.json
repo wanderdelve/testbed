@@ -1,0 +1,10 @@
+{
+  "id": "mobims2g",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "at": [14816.8, null, 18698.2],
+  "yaw": 280,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spswbarw"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabmt21",
+  "at": [13296, 28, 13012],
+  "turn": [-90, 0, 0],
+  "outline": [
+    [0, 0],
+    [32, 0],
+    [32, 32],
+    [0, 32]
+  ],
+  "thickness": 1.5,
+  "surface": "stone",
+  "template": "bstru024"
+}

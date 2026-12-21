@@ -1,0 +1,47 @@
+{
+  "id": "udnecr01",
+  "name": "The Necromancer",
+  "level": 10,
+  "zone": "brackenv",
+  "giver": "rwcaptn0",
+  "text": {
+    "offer": "He's in the tower. Go up there and end it. And bring back whatever he's written. Men like that always write it down.",
+    "summary": "Kill the necromancer in the broken tower and bring back his journal.",
+    "waiting": "Is he dead?",
+    "done": "Dead. Good. That journal, though. That's Father Wren's to read, not mine."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "necroman",
+      "text": "Severin Crale slain",
+      "mapAreas": ["atower00"]
+    },
+    {
+      "id": "b",
+      "bring": "necjrnl1",
+      "count": 1,
+      "text": "Crale's Journal",
+      "drops": [
+        {
+          "creature": "necroman",
+          "chance": 1
+        }
+      ]
+    }
+  ],
+  "requiredLevel": 8,
+  "after": ["udcirc01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:yew-wand"
+      },
+      {
+        "item": "stock-gameplay:polished-orb"
+      }
+    ],
+    "xpScale": 0.55
+  },
+  "hub": "hub00004"
+}

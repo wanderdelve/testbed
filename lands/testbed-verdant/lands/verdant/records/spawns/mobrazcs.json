@@ -1,0 +1,10 @@
+{
+  "id": "mobrazcs",
+  "creature": "stock-gameplay:stag",
+  "at": [19153.7, null, 18181.7],
+  "yaw": 326,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild171"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobtvtv6",
+  "creature": "stock-gameplay:wolf",
+  "at": [21325.8, null, 17947.1],
+  "yaw": 209,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild160"
+}

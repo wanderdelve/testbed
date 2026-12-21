@@ -1,0 +1,19 @@
+{
+  "id": "lkminer0",
+  "npc": "townfolk",
+  "wander": 2,
+  "vendor": {
+    "sells": ["stock-gameplay:mining-pick"]
+  },
+  "trains": {
+    "profession": "mining",
+    "upTo": "Journeyman"
+  },
+  "name": "Agnes Cobb",
+  "title": "Miner",
+  "dialogue": "lkminer0",
+  "at": [16125, 18.3, 16900],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

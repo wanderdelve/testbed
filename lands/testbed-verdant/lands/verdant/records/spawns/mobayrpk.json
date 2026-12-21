@@ -1,0 +1,9 @@
+{
+  "id": "mobayrpk",
+  "creature": "stock-gameplay:zombie",
+  "wander": 4,
+  "at": [14058, 80.2, 12982],
+  "yaw": 230,
+  "levels": [6, 7],
+  "respawn": 240
+}

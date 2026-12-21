@@ -1,0 +1,13 @@
+{
+  "id": "whhand00",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Joss Harrow",
+  "title": "Hired Hand",
+  "dialogue": "whhand00",
+  "lean": "masculine",
+  "at": [12318, 26, 16850],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabpj8h",
+  "at": [16526.62, 3, 20518.83],
+  "turn": [40, -90, 0],
+  "outline": [
+    [0, 0],
+    [1, 0],
+    [1, 11],
+    [0, 11]
+  ],
+  "thickness": 1,
+  "surface": "logs",
+  "template": "bstru089"
+}

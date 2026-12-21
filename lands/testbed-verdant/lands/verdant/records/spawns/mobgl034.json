@@ -1,0 +1,9 @@
+{
+  "id": "mobgl034",
+  "creature": "stock-gameplay:kobold-runt",
+  "at": [12718.1, null, 12620.3],
+  "yaw": 325,
+  "levels": [3, 4],
+  "respawn": 60,
+  "wander": 12
+}

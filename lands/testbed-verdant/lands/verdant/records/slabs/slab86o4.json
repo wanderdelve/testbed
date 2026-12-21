@@ -1,0 +1,14 @@
+{
+  "id": "slab86o4",
+  "at": [15498, 42.31, 13392],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [52, 0],
+    [52, 12],
+    [0, 12]
+  ],
+  "thickness": 2,
+  "surface": "roughRock",
+  "template": "bstru043"
+}

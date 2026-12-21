@@ -1,0 +1,9 @@
+{
+  "id": "frtotem1",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "name": "Frogman Totem",
+  "icon": "totem-head",
+  "description": "Shell and bone, tied with kelp. It smells of deep water."
+}

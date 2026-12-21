@@ -1,0 +1,51 @@
+{
+  "id": "glsupl01",
+  "name": "Light-Fingered",
+  "level": 3,
+  "zone": "brackenv",
+  "giver": "abbquart",
+  "text": {
+    "offer": "Four bundles. Candles, bread, bandages. Gone from the stores in the night, and I counted them twice. Thieves are camped by a lean-to at the glen's mouth. Bring back four and I'll stop counting.",
+    "summary": "Bring back 4 bundles of Abbey Stores from the thieves at the glen's mouth.",
+    "waiting": "That's none, by my count.",
+    "done": "Four. Fine. I'll mark them back in."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "abbstore",
+      "count": 4,
+      "text": "Abbey Stores",
+      "drops": [
+        {
+          "creature": "stock-gameplay:bandit-thief",
+          "area": "agthief0",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["agthief0"]
+    }
+  ],
+  "after": ["glherb01"],
+  "requiredLevel": 2,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:battered-legplates"
+      },
+      {
+        "item": "stock-gameplay:ringmail-gloves"
+      },
+      {
+        "item": "stock-gameplay:linen-sash"
+      }
+    ],
+    "items": [
+      {
+        "item": "abbsatch"
+      }
+    ],
+    "xpScale": 1.34
+  },
+  "hub": "hub00000"
+}

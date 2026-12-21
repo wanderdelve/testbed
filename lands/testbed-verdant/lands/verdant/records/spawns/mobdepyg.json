@@ -1,0 +1,10 @@
+{
+  "id": "mobdepyg",
+  "creature": "stock-gameplay:amphen-tidecaller",
+  "at": [14608.2, null, 20651.5],
+  "yaw": 346,
+  "levels": [9, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sptidec0"
+}

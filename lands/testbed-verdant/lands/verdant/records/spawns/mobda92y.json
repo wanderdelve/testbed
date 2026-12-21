@@ -1,0 +1,10 @@
+{
+  "id": "mobda92y",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [18693.8, 3, 20333.3],
+  "yaw": 354,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfreast"
+}

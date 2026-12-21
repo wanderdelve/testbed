@@ -1,0 +1,33 @@
+{
+  "id": "lkvens01",
+  "name": "Venison for the Stew",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "lkinnkpr",
+  "text": {
+    "offer": "My stew's famous. My stew is also out of venison. The stags graze in the meadows north of Ashby's, under the hills. Six haunches, and you eat free tonight.",
+    "summary": "Bring 6 Haunches of Venison from the stags in the meadows north of Ashby farm.",
+    "waiting": "Smell that? That's stew without venison. Sad stew.",
+    "done": "Lovely. Sit down, you've earned a bowl. Two bowls."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "venison1",
+      "count": 6,
+      "text": "Haunch of Venison",
+      "drops": [
+        {
+          "creature": "stock-gameplay:stag",
+          "chance": 0.7
+        }
+      ],
+      "mapAreas": ["astags00"]
+    }
+  ],
+  "requiredLevel": 5,
+  "hub": "hub00002",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

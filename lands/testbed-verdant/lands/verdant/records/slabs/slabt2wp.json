@@ -1,0 +1,14 @@
+{
+  "id": "slabt2wp",
+  "at": [13911.72, 68.89, 14780],
+  "turn": [135, -90, 0],
+  "outline": [
+    [0, 0],
+    [16.57, 0],
+    [16.57, 14],
+    [0, 14]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru036"
+}

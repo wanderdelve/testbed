@@ -1,0 +1,10 @@
+{
+  "id": "mobeiv77",
+  "creature": "stock-gameplay:snake",
+  "at": [11324.7, null, 18783.9],
+  "yaw": 242,
+  "levels": [6, 7],
+  "respawn": 150,
+  "wander": 30,
+  "spawnArea": "swild177"
+}

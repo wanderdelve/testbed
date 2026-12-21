@@ -1,0 +1,11 @@
+{
+  "id": "whyoung0",
+  "npc": "villkid0",
+  "wander": 8,
+  "name": "Pip Coyle",
+  "dialogue": "whyoung0",
+  "at": [12262, 21, 17018],
+  "yaw": 200,
+  "levels": 1,
+  "respawn": 300
+}

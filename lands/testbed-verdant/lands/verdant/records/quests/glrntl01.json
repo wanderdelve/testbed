@@ -1,0 +1,49 @@
+{
+  "id": "glrntl01",
+  "name": "The Runts' Leader",
+  "level": 5,
+  "zone": "brackenv",
+  "giver": "abbwardn",
+  "text": {
+    "offer": "Mine dust and grave dirt. So they broke into something down there and ran. Fine. They've still got a leader up by the falls, a rock-caller. Take it down and the rest will scatter home.",
+    "summary": "Kill the kobold geomancer leading the runts above the falls.",
+    "waiting": "Leader's still standing. Go fix that.",
+    "done": "That's the glen clear. You've earned your legs, sleeper."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:kobold-geomancer",
+      "count": 1,
+      "area": "agrunts0",
+      "text": "Runts' leader slain",
+      "mapAreas": ["agrunts0"]
+    }
+  ],
+  "after": ["glkobd01"],
+  "requiredLevel": 4,
+  "rewards": {
+    "xpScale": 1.34,
+    "choice": [
+      {
+        "item": "stock-gameplay:iron-shortsword"
+      },
+      {
+        "item": "stock-gameplay:iron-hatchet"
+      },
+      {
+        "item": "stock-gameplay:iron-mace"
+      },
+      {
+        "item": "stock-gameplay:iron-dagger"
+      },
+      {
+        "item": "stock-gameplay:iron-knuckles"
+      },
+      {
+        "item": "stock-gameplay:birch-wand"
+      }
+    ]
+  },
+  "hub": "hub00000"
+}

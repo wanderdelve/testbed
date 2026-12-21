@@ -1,0 +1,13 @@
+{
+  "id": "pgwarden",
+  "npc": "gatesol0",
+  "wander": 0,
+  "name": "Warden Brannoc Stell",
+  "title": "Warden of the Gate",
+  "dialogue": "pgwarden",
+  "lean": "masculine",
+  "at": [15852, 26.28, 13404],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300
+}

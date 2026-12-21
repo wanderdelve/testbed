@@ -1,0 +1,10 @@
+{
+  "id": "mobgvgxt",
+  "creature": "stock-gameplay:wolf",
+  "at": [12359.4, null, 19640.6],
+  "yaw": 22,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild178"
+}

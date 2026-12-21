@@ -1,0 +1,16 @@
+{
+  "id": "slab8i27",
+  "at": [14560.88, 14.42, 20688.8],
+  "turn": [60, -46.64, 0],
+  "outline": [
+    [0, 0],
+    [7.04, 0],
+    [3.52, 12.38]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#9a8a5a",
+    "preset": "thatch"
+  },
+  "template": "bstru089"
+}

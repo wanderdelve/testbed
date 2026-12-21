@@ -1,0 +1,10 @@
+{
+  "id": "mobb2qml",
+  "creature": "stock-gameplay:stag",
+  "at": [11697.1, null, 16810.9],
+  "yaw": 338,
+  "levels": [5, 7],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild121"
+}

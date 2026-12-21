@@ -1,0 +1,20 @@
+{
+  "id": "swharpnr",
+  "npc": "saltfolk",
+  "wander": 0,
+  "name": "Kett Brine",
+  "title": "Harpooner",
+  "dialogue": "swharpnr",
+  "lean": "masculine",
+  "at": [17570, 3, 20600],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock-gameplay:fishing-pole", "stock-gameplay:pitchfork", "stock-gameplay:boar-spear"]
+  },
+  "trains": {
+    "profession": "fishing",
+    "upTo": "Journeyman"
+  }
+}

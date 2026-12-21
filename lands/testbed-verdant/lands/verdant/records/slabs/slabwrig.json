@@ -1,0 +1,14 @@
+{
+  "id": "slabwrig",
+  "at": [15889, 57.55, 16700],
+  "turn": [180, -40, 0],
+  "outline": [
+    [0, 0],
+    [-52, 0],
+    [-52, -28.72],
+    [0, -28.72]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru026"
+}

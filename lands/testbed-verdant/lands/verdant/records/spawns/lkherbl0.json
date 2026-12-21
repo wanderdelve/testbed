@@ -1,0 +1,16 @@
+{
+  "id": "lkherbl0",
+  "npc": "townfolk",
+  "wander": 2,
+  "trains": {
+    "profession": "herbalism",
+    "upTo": "Journeyman"
+  },
+  "name": "Rosalind Pike",
+  "title": "Herbalist",
+  "dialogue": "lkherbl0",
+  "at": [15935, 16.7, 16890],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

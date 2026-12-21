@@ -1,0 +1,13 @@
+{
+  "id": "rwranger",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Ranger Sela Marsh",
+  "title": "Ranger",
+  "dialogue": "rwranger",
+  "lean": "feminine",
+  "at": [20340, 71.5, 16362],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

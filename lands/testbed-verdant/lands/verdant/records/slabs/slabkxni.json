@@ -1,0 +1,17 @@
+{
+  "id": "slabkxni",
+  "at": [14651.48, 33.61, 18667.97],
+  "turn": [30, -31.43, 0],
+  "outline": [
+    [0, 0],
+    [52, 0],
+    [52, -21.09],
+    [0, -21.09]
+  ],
+  "thickness": 1,
+  "surface": {
+    "color": "#5f7f45",
+    "pattern": "grass"
+  },
+  "template": "bstru065"
+}

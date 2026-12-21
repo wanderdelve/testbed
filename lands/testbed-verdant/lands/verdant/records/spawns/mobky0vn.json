@@ -1,0 +1,10 @@
+{
+  "id": "mobky0vn",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [15697.8, 11, 20443.5],
+  "yaw": 151,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spruinv0"
+}

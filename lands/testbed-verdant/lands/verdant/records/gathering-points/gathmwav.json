@@ -1,0 +1,7 @@
+{
+  "id": "gathmwav",
+  "profession": "herbalism",
+  "at": [17159, 13315.8],
+  "nodes": ["sage", "burdock", "blackthorn"],
+  "filled": true
+}

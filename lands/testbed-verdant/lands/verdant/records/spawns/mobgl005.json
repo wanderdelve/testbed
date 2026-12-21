@@ -1,0 +1,9 @@
+{
+  "id": "mobgl005",
+  "creature": "stock-gameplay:amber-ooze",
+  "at": [12909.2, null, 12967.1],
+  "yaw": 251,
+  "levels": [1, 2],
+  "respawn": 45,
+  "wander": 10
+}

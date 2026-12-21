@@ -1,0 +1,10 @@
+{
+  "id": "mobbhnq7",
+  "creature": "stock-gameplay:bandit-archer",
+  "at": [11562.2, 21.8, 14497.9],
+  "yaw": 352,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sphillgp"
+}

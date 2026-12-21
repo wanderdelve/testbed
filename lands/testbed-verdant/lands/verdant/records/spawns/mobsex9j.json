@@ -1,0 +1,10 @@
+{
+  "id": "mobsex9j",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [16944.5, 11, 20524.5],
+  "yaw": 314,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfrsieg"
+}

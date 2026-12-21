@@ -1,0 +1,10 @@
+{
+  "id": "mob453gv",
+  "creature": "stock-gameplay:zombie",
+  "at": [15261.6, null, 17284.2],
+  "yaw": 194,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "splkedge"
+}

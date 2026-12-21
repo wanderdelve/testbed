@@ -1,0 +1,16 @@
+{
+  "id": "slaboxcc",
+  "at": [12396, 34.37, 16862],
+  "turn": [0, -40, 0],
+  "outline": [
+    [0, 0],
+    [14, 18.28],
+    [28, 0]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#5f7f45",
+    "pattern": "grass"
+  },
+  "template": "bstru039"
+}

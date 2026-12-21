@@ -1,0 +1,28 @@
+{
+  "id": "swild115",
+  "area": "awild115",
+  "notes": "Wild woods (5-7)",
+  "spawns": [
+    {
+      "density": 2.097,
+      "respawn": 180,
+      "creature": "stock-gameplay:wolf",
+      "levels": [5, 7],
+      "wander": 40
+    },
+    {
+      "density": 1.573,
+      "respawn": 240,
+      "creature": "stock-gameplay:black-bear",
+      "levels": [5, 7],
+      "wander": 30
+    },
+    {
+      "density": 3.146,
+      "respawn": 180,
+      "creature": "stock-gameplay:stag",
+      "levels": [5, 7],
+      "wander": 50
+    }
+  ]
+}

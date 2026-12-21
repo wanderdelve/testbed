@@ -1,0 +1,17 @@
+{
+  "id": "slabo1ku",
+  "at": [14669.07, 23.61, 18662.43],
+  "turn": [30, -90, 0],
+  "outline": [
+    [0, 0],
+    [16, 0],
+    [16, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#6a665e",
+    "preset": "stoneBlocks"
+  },
+  "template": "bstru065"
+}

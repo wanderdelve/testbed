@@ -1,0 +1,17 @@
+{
+  "id": "slabzg79",
+  "at": [19923.93, 81.28, 14142.37],
+  "turn": [200, -90, 0],
+  "outline": [
+    [0, 0],
+    [16, 0],
+    [16, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#6a665e",
+    "preset": "stoneBlocks"
+  },
+  "template": "bstru065"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lktailr0",
+  "npc": "townfolk",
+  "wander": 0,
+  "vendor": {
+    "sells": ["stock-gameplay:coarse-thread", "stock-gameplay:fine-thread", "stock-gameplay:linen-hood", "stock-gameplay:linen-mantle", "stock-gameplay:linen-cuffs", "stock-gameplay:homespun-hood", "stock-gameplay:homespun-mantle", "stock-gameplay:homespun-robe", "stock-gameplay:homespun-cuffs", "stock-gameplay:homespun-gloves", "stock-gameplay:homespun-sash", "stock-gameplay:homespun-trousers", "stock-gameplay:homespun-shoes", "stock-gameplay:travelers-cloak", "stock-gameplay:oak-wand", "stock-gameplay:yew-wand", "stock-gameplay:walking-staff", "stock-gameplay:quarterstaff", "stock-gameplay:polished-orb"]
+  },
+  "trains": {
+    "profession": "tailoring",
+    "upTo": "Journeyman"
+  },
+  "name": "Mercy Whitlock",
+  "title": "Tailor",
+  "dialogue": "lktailr0",
+  "at": [15992, 10.6, 16685],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

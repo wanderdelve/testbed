@@ -1,0 +1,14 @@
+{
+  "id": "slabax6i",
+  "at": [15746, 51.34, 13236],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [28, 0],
+    [28, 8],
+    [0, 8]
+  ],
+  "thickness": 1,
+  "surface": "flagstones",
+  "template": "bstru087"
+}

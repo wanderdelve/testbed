@@ -1,0 +1,10 @@
+{
+  "id": "moba8ocv",
+  "creature": "stock-gameplay:skeleton-mage",
+  "at": [18085.7, null, 15244.3],
+  "yaw": 202,
+  "levels": [9, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sptowrhl"
+}

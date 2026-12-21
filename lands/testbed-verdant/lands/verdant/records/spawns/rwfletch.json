@@ -1,0 +1,15 @@
+{
+  "id": "rwfletch",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Finch",
+  "title": "Fletcher",
+  "dialogue": "rwfletch",
+  "at": [20216, 64.91, 16484],
+  "yaw": 90,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock-gameplay:short-bow", "stock-gameplay:longbow", "stock-gameplay:small-crossbow", "stock-gameplay:heavy-crossbow"]
+  }
+}

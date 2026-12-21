@@ -1,0 +1,33 @@
+{
+  "id": "bdordr01",
+  "name": "Signed Orders",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "whwidow0",
+  "text": {
+    "offer": "There was a letter in the seed. Orders, signed. They mention Riverwatch. Take it to the captain there, east of Lakeford over the river. Bandits don't sign things. Somebody's leading them.",
+    "summary": "Take the bandits' signed orders to Captain Ravel at Riverwatch.",
+    "done": "Signed. 'D.M.' And a note of our patrol times. Someone's been watching us."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "bdorder1",
+      "count": 1,
+      "text": "Signed Orders"
+    }
+  ],
+  "requiredLevel": 6,
+  "given": [
+    {
+      "item": "bdorder1",
+      "count": 1
+    }
+  ],
+  "after": ["bdseed01"],
+  "turnIn": "rwcaptn0",
+  "hub": "hubwestf",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

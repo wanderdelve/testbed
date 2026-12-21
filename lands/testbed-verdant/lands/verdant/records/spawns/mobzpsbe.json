@@ -1,0 +1,10 @@
+{
+  "id": "mobzpsbe",
+  "creature": "stock-gameplay:hornet",
+  "at": [17304.1, null, 17638.8],
+  "yaw": 86,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 30,
+  "spawnArea": "sphornmd"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobcin40",
+  "creature": "stock-gameplay:snake",
+  "at": [13878.4, null, 17148.7],
+  "yaw": 194,
+  "levels": [5, 6],
+  "respawn": 150,
+  "wander": 60,
+  "spawnArea": "spsnkwst"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Kett Brine",
+  "traits": ["fierce", "wry", "salty"],
+  "voice": "Sea curses, dark jokes. Calls the frogmen 'the wet ones'.",
+  "questRelevance": "Who leads them (the totems).",
+  "zone": "brackenv",
+  "role": "The harpooner"
+}

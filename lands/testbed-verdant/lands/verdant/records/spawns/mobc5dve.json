@@ -1,0 +1,10 @@
+{
+  "id": "mobc5dve",
+  "creature": "stock-gameplay:leopard",
+  "at": [19426.8, null, 12952.7],
+  "yaw": 336,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spsplepd"
+}

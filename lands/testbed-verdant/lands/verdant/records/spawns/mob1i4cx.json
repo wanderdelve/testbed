@@ -1,0 +1,10 @@
+{
+  "id": "mob1i4cx",
+  "creature": "stock-gameplay:bandit-archer",
+  "at": [19406.5, null, 18219.7],
+  "yaw": 279,
+  "levels": [7, 8],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprwroad"
+}

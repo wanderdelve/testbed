@@ -1,0 +1,9 @@
+{
+  "id": "pgsoldr1",
+  "npc": "gatesol0",
+  "wander": 0,
+  "at": [15782, 26, 13275],
+  "yaw": 180,
+  "levels": 13,
+  "respawn": 300
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobxx3qu",
+  "creature": "stock-gameplay:boar",
+  "at": [13324.7, null, 15604.6],
+  "yaw": 225,
+  "levels": [4, 5],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild101"
+}

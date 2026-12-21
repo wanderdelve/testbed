@@ -1,0 +1,13 @@
+{
+  "id": "swharbor",
+  "npc": "saltfolk",
+  "wander": 0,
+  "name": "Harbourmaster Agna Stroud",
+  "title": "Harbourmaster",
+  "dialogue": "swharbor",
+  "lean": "feminine",
+  "at": [17647, 10.01, 20384],
+  "yaw": 90,
+  "levels": 10,
+  "respawn": 300
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mob8e9n7",
+  "creature": "stock-gameplay:snake",
+  "at": [11181.7, null, 14375.8],
+  "yaw": 71,
+  "levels": [5, 6],
+  "respawn": 150,
+  "wander": 30,
+  "spawnArea": "swild073"
+}

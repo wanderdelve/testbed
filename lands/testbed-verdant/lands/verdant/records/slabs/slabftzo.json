@@ -1,0 +1,14 @@
+{
+  "id": "slabftzo",
+  "at": [14192, 60.78, 16552],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [16, 0],
+    [16, 56],
+    [0, 56]
+  ],
+  "thickness": 1,
+  "surface": "stone",
+  "template": "bstru065"
+}

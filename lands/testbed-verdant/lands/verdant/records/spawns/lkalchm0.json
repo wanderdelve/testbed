@@ -1,0 +1,19 @@
+{
+  "id": "lkalchm0",
+  "npc": "townfolk",
+  "wander": 0,
+  "vendor": {
+    "sells": ["stock-gameplay:glass-vial", "stock-gameplay:leaded-vial"]
+  },
+  "trains": {
+    "profession": "alchemy",
+    "upTo": "Journeyman"
+  },
+  "name": "Ned Tansy",
+  "title": "Alchemist",
+  "dialogue": "lkalchm0",
+  "at": [15911, 10.99, 16690],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

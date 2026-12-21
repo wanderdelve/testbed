@@ -1,0 +1,10 @@
+{
+  "id": "mob4yavk",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [11493.8, 19.9, 14497.9],
+  "yaw": 49,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sphillgp"
+}

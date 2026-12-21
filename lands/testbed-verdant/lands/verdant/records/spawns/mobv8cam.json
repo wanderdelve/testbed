@@ -1,0 +1,10 @@
+{
+  "id": "mobv8cam",
+  "creature": "stock-gameplay:giant-rat",
+  "at": [13923.1, 43.5, 15444.6],
+  "yaw": 275,
+  "levels": [4, 5],
+  "respawn": 120,
+  "wander": 30,
+  "spawnArea": "spfield0"
+}

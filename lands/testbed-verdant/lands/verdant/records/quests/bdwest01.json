@@ -1,0 +1,25 @@
+{
+  "id": "bdwest01",
+  "name": "Westhill",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "ashfarmr",
+  "text": {
+    "offer": "Bandits off the hills hit my sister's place harder than mine. Westhill, under the hills, west down the trail and south. She won't ask me for help. She'll take yours. Don't tell her I sent you. ... Tell her I sent you.",
+    "summary": "Go to Westhill farmstead and speak with Marta Coyle.",
+    "done": "Edric sent you. Hm. Sit. Eat first."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "whwidow0"
+    }
+  ],
+  "requiredLevel": 5,
+  "breadcrumbFor": "bdfenc01",
+  "turnIn": "whwidow0",
+  "hub": "hub00001",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

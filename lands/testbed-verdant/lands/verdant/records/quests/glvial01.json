@@ -1,0 +1,43 @@
+{
+  "id": "glvial01",
+  "name": "Something to Bottle",
+  "level": 2,
+  "zone": "brackenv",
+  "giver": "abbherbl",
+  "text": {
+    "offer": "Those oozes Bryce is so cross about? Waste not, dear. A spoon of the stuff thickens a healing draught beautifully. Bottle five for me and you can have your pick of what I make with it.",
+    "summary": "Bring 5 vials of amber ooze from the oozes by the stream.",
+    "waiting": "Five vials, dear. Corked, if you can manage it.",
+    "done": "Oh, still warm. Take your pick, and mind you drink it before it drinks you. A joke, dear."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "oozevial",
+      "count": 5,
+      "text": "Vials of amber ooze",
+      "drops": [
+        {
+          "creature": "stock-gameplay:amber-ooze",
+          "area": "aglooze0",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["aglooze0"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:small-health-potion",
+        "count": 3
+      },
+      {
+        "item": "stock-gameplay:small-mana-potion",
+        "count": 3
+      }
+    ],
+    "xpScale": 1.34
+  },
+  "hub": "hub00000"
+}

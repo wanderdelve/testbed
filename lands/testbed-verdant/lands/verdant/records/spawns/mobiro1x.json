@@ -1,0 +1,10 @@
+{
+  "id": "mobiro1x",
+  "creature": "stock-gameplay:wolf",
+  "at": [18658.3, null, 19531.1],
+  "yaw": 338,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild146"
+}

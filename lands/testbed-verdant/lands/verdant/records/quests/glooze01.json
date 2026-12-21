@@ -1,0 +1,27 @@
+{
+  "id": "glooze01",
+  "name": "Seepage",
+  "level": 1,
+  "zone": "brackenv",
+  "giver": "abbwardn",
+  "text": {
+    "offer": "Morning, sleeper. Good, you're on your feet. Stuff's welling up out of the stream below the falls. Amber, slow, mean. Clear six of them off the banks before they get into the garden.",
+    "summary": "Kill 6 amber oozes along the stream below the falls.",
+    "waiting": "Still oozing? Then you're not done.",
+    "done": "Six down. Not bad for your first day awake."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:amber-ooze",
+      "count": 6,
+      "area": "aglooze0",
+      "text": "Amber oozes slain",
+      "mapAreas": ["aglooze0"]
+    }
+  ],
+  "hub": "hub00000",
+  "rewards": {
+    "xpScale": 1.34
+  }
+}

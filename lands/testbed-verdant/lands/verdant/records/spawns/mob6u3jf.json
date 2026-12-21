@@ -1,0 +1,10 @@
+{
+  "id": "mob6u3jf",
+  "creature": "stock-gameplay:leopard",
+  "at": [14759.5, null, 12137.4],
+  "yaw": 120,
+  "levels": [7, 10],
+  "respawn": 240,
+  "wander": 50,
+  "spawnArea": "swild004"
+}

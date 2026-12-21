@@ -1,0 +1,10 @@
+{
+  "id": "mobf5con",
+  "creature": "stock-gameplay:wolf",
+  "at": [14857.2, null, 18495.1],
+  "yaw": 132,
+  "levels": [7, 9],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild150"
+}

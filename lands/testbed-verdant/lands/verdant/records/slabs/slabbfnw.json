@@ -1,0 +1,17 @@
+{
+  "id": "slabbfnw",
+  "at": [18757.1, 7.63, 20253],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [5.8, 0],
+    [5.8, 7],
+    [0, 7]
+  ],
+  "thickness": 0.8,
+  "surface": {
+    "color": "#9a8a5a",
+    "preset": "thatch"
+  },
+  "template": "bstru089"
+}

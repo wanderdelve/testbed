@@ -1,0 +1,10 @@
+{
+  "id": "mobhikfx",
+  "creature": "stock-gameplay:stag",
+  "at": [17135.9, null, 17093.5],
+  "yaw": 303,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild108"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobioxbn",
+  "creature": "stock-gameplay:boar",
+  "at": [14108.5, null, 15414.8],
+  "yaw": 22,
+  "levels": [4, 5],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild084"
+}

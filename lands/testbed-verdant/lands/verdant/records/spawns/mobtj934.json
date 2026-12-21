@@ -1,0 +1,10 @@
+{
+  "id": "mobtj934",
+  "creature": "stock-gameplay:leopard",
+  "at": [19447.9, null, 13079.2],
+  "yaw": 73,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spsplepd"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "moblolec",
+  "creature": "stock-gameplay:sand-crab",
+  "at": [12046.5, null, 20232.6],
+  "yaw": 20,
+  "levels": [7, 8],
+  "respawn": 150,
+  "wander": 30,
+  "spawnArea": "swild210"
+}

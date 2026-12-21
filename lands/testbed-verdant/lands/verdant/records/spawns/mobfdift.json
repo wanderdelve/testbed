@@ -1,0 +1,10 @@
+{
+  "id": "mobfdift",
+  "creature": "stock-gameplay:stag",
+  "at": [18721.6, null, 12697.8],
+  "yaw": 137,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild026"
+}

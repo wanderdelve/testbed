@@ -1,0 +1,10 @@
+{
+  "id": "mobmi73c",
+  "creature": "stock-gameplay:amphen-spearthrower",
+  "at": [18652.7, null, 20278.5],
+  "yaw": 55,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfreast"
+}

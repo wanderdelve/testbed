@@ -1,0 +1,10 @@
+{
+  "id": "mobi8zsb",
+  "creature": "stock-gameplay:zombie",
+  "at": [15453.3, null, 17489.6],
+  "yaw": 175,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "splkedge"
+}

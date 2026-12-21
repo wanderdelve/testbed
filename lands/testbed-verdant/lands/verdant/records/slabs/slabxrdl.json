@@ -1,0 +1,14 @@
+{
+  "id": "slabxrdl",
+  "at": [19944, 51.72, 18412],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [1, 0],
+    [1, 29],
+    [0, 29]
+  ],
+  "thickness": 1,
+  "surface": "logs",
+  "template": "bstru055"
+}

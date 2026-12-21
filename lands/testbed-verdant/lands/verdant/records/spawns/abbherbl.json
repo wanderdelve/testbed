@@ -1,0 +1,15 @@
+{
+  "id": "abbherbl",
+  "npc": "keeper01",
+  "name": "Keeper Maudie Fenn",
+  "levels": 10,
+  "at": [13196, 28, 12975],
+  "yaw": 270,
+  "wander": 0,
+  "title": "Herbalist",
+  "dialogue": "abbherbl",
+  "trains": {
+    "profession": "herbalism",
+    "upTo": "Journeyman"
+  }
+}

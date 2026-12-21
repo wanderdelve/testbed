@@ -1,0 +1,10 @@
+{
+  "id": "mobyoyuk",
+  "creature": "stock-gameplay:trog-earthcaller",
+  "at": [17248.5, null, 13187.2],
+  "yaw": 118,
+  "levels": [10, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfthtrg"
+}

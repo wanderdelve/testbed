@@ -1,0 +1,8 @@
+{
+  "id": "mobgl035",
+  "creature": "stock-gameplay:kobold-geomancer",
+  "at": [12756.4, null, 12556.4],
+  "yaw": 53,
+  "levels": 5,
+  "respawn": 180
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobi8sgr",
+  "creature": "stock-gameplay:sand-crab",
+  "at": [20668.6, null, 20046.5],
+  "yaw": 166,
+  "levels": [7, 8],
+  "respawn": 150,
+  "wander": 30,
+  "spawnArea": "swild216"
+}

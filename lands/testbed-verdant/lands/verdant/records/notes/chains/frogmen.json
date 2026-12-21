@@ -1,0 +1,7 @@
+{
+  "name": "The frogmen",
+  "zone": "brackenv",
+  "summary": "Starts with Saltwick needing help. You are sent to the ruined village, told what happened there, maybe as a rescue, but there are no survivors. Then it turns to saving Saltwick from the frogmen.",
+  "quests": ["frsalt01", "frvill01", "frkeep01", "frsieg01", "frtotm01", "frtide01"],
+  "steps": ["1. Saltwick needs help (talk): a messenger in Lakeford sends you to Saltwick.", "2. The silent village (reach): the village down the shore went quiet; go look for survivors. There are none, only the wreckage.", "3. What's left (gather): bring back keepsakes from the ruins for the families in Saltwick.", "4. The siege line (kill): drive back the frogmen pressing on Saltwick.", "5. Who leads them (bring): bring back their totems, which point to a tidecaller.", "6. The tidecaller (kill): kill the tidecaller at his huts on the shore west of the ruined village."]
+}

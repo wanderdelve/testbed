@@ -1,0 +1,14 @@
+{
+  "id": "slab70m6",
+  "at": [15706, 54.16, 17108],
+  "turn": [0, -35, 0],
+  "outline": [
+    [0, 0],
+    [68, 0],
+    [68, 21.97],
+    [0, 21.97]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru051"
+}

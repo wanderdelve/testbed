@@ -1,0 +1,9 @@
+{
+  "id": "keepsak1",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "name": "Fennick's Keepsake",
+  "icon": "locked-chest",
+  "description": "A small box of someone's things, salvaged from the ruins."
+}

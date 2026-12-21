@@ -1,0 +1,41 @@
+{
+  "id": "glhornt1",
+  "name": "Smoke Them Out",
+  "level": 2,
+  "zone": "brackenv",
+  "giver": "abbwardn",
+  "text": {
+    "offer": "Hornets have nested in the brush west of the stream, down the glen. Seven nests last I counted. Get a smudge going under four of them and they'll move on. Don't stand there admiring it.",
+    "summary": "Smoke out 4 hornet nests west of the stream.",
+    "waiting": "Four nests, sleeper. Smoke, not stares.",
+    "done": "That's the stuff. You'll get stung less tomorrow."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "kind:stock-objects:b09614oq",
+      "count": 4,
+      "text": "Hornet nests smoked out",
+      "time": 2,
+      "mapAreas": ["aghornt0"],
+      "area": "aghornt0"
+    }
+  ],
+  "after": ["glooze01"],
+  "requiredLevel": 2,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:ringmail-bracers"
+      },
+      {
+        "item": "stock-gameplay:hide-gloves"
+      },
+      {
+        "item": "stock-gameplay:linen-cuffs"
+      }
+    ],
+    "xpScale": 1.34
+  },
+  "hub": "hub00000"
+}

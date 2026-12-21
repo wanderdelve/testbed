@@ -1,0 +1,10 @@
+{
+  "id": "mobyoypk",
+  "creature": "stock-gameplay:stag",
+  "at": [14293.6, null, 14422.7],
+  "yaw": 351,
+  "levels": [3, 5],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spstags0"
+}

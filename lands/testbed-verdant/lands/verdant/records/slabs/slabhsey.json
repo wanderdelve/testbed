@@ -1,0 +1,14 @@
+{
+  "id": "slabhsey",
+  "at": [17634, 36.33, 20360],
+  "turn": [0, -35, 0],
+  "outline": [
+    [0, 0],
+    [52, 0],
+    [32, 24.42],
+    [20, 24.42]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru048"
+}

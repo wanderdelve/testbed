@@ -1,0 +1,11 @@
+{
+  "id": "abbsatch",
+  "name": "Quartermaster's Satchel",
+  "icon": "shoulder-bag",
+  "quality": "common",
+  "itemLevel": 25,
+  "slots": 6,
+  "price": 500,
+  "colors": ["#8a7a5a", "#4a3a2a"],
+  "description": "Patched twice, and stamped with the abbey's mark."
+}

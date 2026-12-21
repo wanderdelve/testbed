@@ -1,0 +1,9 @@
+{
+  "id": "hub00005",
+  "name": "Saltwick",
+  "type": "dwelling",
+  "at": [17600, 20300],
+  "goal": 0.4,
+  "levels": [8, 9],
+  "shown": true
+}

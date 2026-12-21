@@ -1,0 +1,10 @@
+{
+  "id": "mobc4253",
+  "creature": "stock-gameplay:cave-spider",
+  "at": [18434.8, null, 15851.1],
+  "yaw": 286,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 30,
+  "spawnArea": "spespidr"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ashfarmr",
+  "npc": "farmfolk",
+  "name": "Edric Ashby",
+  "levels": 10,
+  "at": [13716, 21, 14950],
+  "yaw": 180,
+  "wander": 0,
+  "title": "Farmer",
+  "dialogue": "ashfarmr"
+}

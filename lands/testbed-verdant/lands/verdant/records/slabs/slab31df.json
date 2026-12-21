@@ -1,0 +1,14 @@
+{
+  "id": "slab31df",
+  "at": [19902.06, 81.28, 14129.05],
+  "turn": [200, 0, 0],
+  "outline": [
+    [0, 0],
+    [14, 0],
+    [14, 16],
+    [0, 16]
+  ],
+  "thickness": 1.5,
+  "surface": "flagstones",
+  "template": "bstru065"
+}

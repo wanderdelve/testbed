@@ -1,0 +1,14 @@
+{
+  "id": "slabxgy0",
+  "at": [15840, 48.09, 13236],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [32, 0],
+    [32, 8],
+    [0, 8]
+  ],
+  "thickness": 1,
+  "surface": "flagstones",
+  "template": "bstru081"
+}

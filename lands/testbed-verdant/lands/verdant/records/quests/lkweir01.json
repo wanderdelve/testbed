@@ -1,0 +1,71 @@
+{
+  "id": "lkweir01",
+  "name": "The Fish Weir",
+  "level": 8,
+  "zone": "brackenv",
+  "giver": "lkfisher",
+  "text": {
+    "offer": "Weir's down. Where the river leaves the lake, east of the dock. Posts are knocked flat. Stand five back up. ... Lake gives what it gives. Weir helps.",
+    "summary": "Set 5 of the fish weir's posts upright where the river leaves the lake.",
+    "waiting": "Weir's still down.",
+    "done": "Hm. Good. Fish tonight."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "pool:weir",
+      "count": 5,
+      "text": "Weir posts set",
+      "time": 3,
+      "mapAreas": ["pool:weir"]
+    }
+  ],
+  "requiredLevel": 6,
+  "objectPools": [
+    {
+      "id": "weir",
+      "type": "stock-objects:bmill002",
+      "spots": [
+        {
+          "at": [16300, 16500],
+          "yaw": 1.4,
+          "scale": 0.6
+        },
+        {
+          "at": [16315, 16512],
+          "yaw": 0.2,
+          "scale": 0.6
+        },
+        {
+          "at": [16330, 16505],
+          "yaw": 2,
+          "scale": 0.6
+        },
+        {
+          "at": [16345, 16520],
+          "yaw": 1.1,
+          "scale": 0.6
+        },
+        {
+          "at": [16360, 16508],
+          "yaw": 0.6,
+          "scale": 0.6
+        },
+        {
+          "at": [16372, 16525],
+          "yaw": 2.6,
+          "scale": 0.6
+        },
+        {
+          "at": [16325, 16530],
+          "yaw": 1.8,
+          "scale": 0.6
+        }
+      ]
+    }
+  ],
+  "hub": "hub00002",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

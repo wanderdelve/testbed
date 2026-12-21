@@ -1,0 +1,17 @@
+{
+  "id": "slabnklx",
+  "at": [18753, 7.63, 20262.9],
+  "turn": [90, -90, 0],
+  "outline": [
+    [0, 0],
+    [5.8, 0],
+    [5.8, 7],
+    [0, 7]
+  ],
+  "thickness": 0.8,
+  "surface": {
+    "color": "#9a8a5a",
+    "preset": "thatch"
+  },
+  "template": "bstru089"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mob764tp",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [15971.1, null, 20552.8],
+  "yaw": 5,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spruinv0"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabbzfk",
+  "at": [15706, 66.77, 17126],
+  "turn": [180, -35, 0],
+  "outline": [
+    [0, 0],
+    [-68, 0],
+    [-68, -21.97],
+    [0, -21.97]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru051"
+}

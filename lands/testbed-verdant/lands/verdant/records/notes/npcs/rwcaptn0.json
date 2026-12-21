@@ -1,0 +1,8 @@
+{
+  "name": "Captain Edmund Ravel",
+  "traits": ["disciplined", "haunted", "fair"],
+  "voice": "Measured. Duty words. Watches the far bank while he talks.",
+  "questRelevance": "Takes in the dead chain's lights, the bandits' signed orders and the blessed salt; gives breaking the circle and the bandit chief.",
+  "zone": "brackenv",
+  "role": "Riverwatch's captain"
+}

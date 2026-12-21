@@ -1,0 +1,14 @@
+{
+  "id": "slabvxyg",
+  "at": [15864, 28.99, 13504],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [72, 0],
+    [72, 32],
+    [0, 32]
+  ],
+  "thickness": 1.5,
+  "surface": "packedEarth",
+  "template": "bstru050"
+}

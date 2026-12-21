@@ -1,0 +1,13 @@
+{
+  "id": "spswbear",
+  "area": "aswbear0",
+  "spawns": [
+    {
+      "density": 16,
+      "respawn": 120,
+      "creature": "stock-gameplay:black-bear",
+      "levels": [6, 8],
+      "wander": 40
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mob3ub77",
+  "creature": "stock-gameplay:kobold-runt",
+  "at": [14066.4, null, 13596.4],
+  "yaw": 162,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spmouth0"
+}

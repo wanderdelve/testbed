@@ -1,0 +1,10 @@
+{
+  "id": "mobfuxau",
+  "creature": "stock-gameplay:stag",
+  "at": [18762.1, null, 16307.4],
+  "yaw": 3,
+  "levels": [8, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild091"
+}

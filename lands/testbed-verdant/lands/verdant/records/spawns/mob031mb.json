@@ -1,0 +1,10 @@
+{
+  "id": "mob031mb",
+  "creature": "stock-gameplay:trog-basher",
+  "at": [17351.7, null, 13213],
+  "yaw": 246,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfthtrg"
+}

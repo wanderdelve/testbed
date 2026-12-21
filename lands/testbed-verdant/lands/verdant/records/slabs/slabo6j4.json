@@ -1,0 +1,14 @@
+{
+  "id": "slabo6j4",
+  "at": [11531, 24.08, 14562],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [14, 0],
+    [14, 16],
+    [0, 16]
+  ],
+  "thickness": 1.5,
+  "surface": "packedEarth",
+  "template": "bstru055"
+}

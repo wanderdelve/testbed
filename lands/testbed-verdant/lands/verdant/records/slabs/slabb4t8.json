@@ -1,0 +1,14 @@
+{
+  "id": "slabb4t8",
+  "at": [15828, 26.28, 13380],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [64, 0],
+    [64, 32],
+    [0, 32]
+  ],
+  "thickness": 1.5,
+  "surface": "flagstones",
+  "template": "bstru051"
+}

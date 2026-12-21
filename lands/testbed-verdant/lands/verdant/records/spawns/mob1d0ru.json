@@ -1,0 +1,10 @@
+{
+  "id": "mob1d0ru",
+  "creature": "stock-gameplay:sand-crab",
+  "at": [13140.3, null, 20701.6],
+  "yaw": 176,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 30,
+  "spawnArea": "spstrand"
+}

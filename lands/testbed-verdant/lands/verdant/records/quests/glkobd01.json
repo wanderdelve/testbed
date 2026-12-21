@@ -1,0 +1,50 @@
+{
+  "id": "glkobd01",
+  "name": "A Pick in the Ferns",
+  "level": 4,
+  "zone": "brackenv",
+  "giver": "abblampl",
+  "text": {
+    "offer": "Something lies under the cliff, west of the runts. A small body. A pick beside it. ... Bryce wants to know what drove them. The dead keep their reasons close. Go and look.",
+    "summary": "Search the dead kobold under the cliff west of the runts' camp.",
+    "waiting": "... You haven't looked yet. I can tell.",
+    "done": "Mine dust, and grave dirt under its claws. They dug into something old."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "pool:deadkob",
+      "count": 1,
+      "text": "Dead kobold searched",
+      "time": 3,
+      "mapAreas": ["pool:deadkob"]
+    }
+  ],
+  "after": ["glrunt01"],
+  "requiredLevel": 3,
+  "objectPools": [
+    {
+      "id": "deadkob",
+      "type": "stock-objects:b0nsuuc6",
+      "spots": [
+        {
+          "at": [12660.3, 12485.8],
+          "yaw": 4.47,
+          "scale": 0.6
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:battered-sabatons"
+      },
+      {
+        "item": "stock-gameplay:hide-jerkin"
+      }
+    ],
+    "xpScale": 1.34
+  },
+  "hub": "hub00000"
+}

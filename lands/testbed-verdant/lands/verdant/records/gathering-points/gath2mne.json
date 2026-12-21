@@ -1,0 +1,7 @@
+{
+  "id": "gath2mne",
+  "profession": "herbalism",
+  "at": [13973.7, 13731.4],
+  "nodes": ["chamomile", "yarrow"],
+  "filled": true
+}

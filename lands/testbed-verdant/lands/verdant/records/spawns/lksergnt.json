@@ -1,0 +1,13 @@
+{
+  "id": "lksergnt",
+  "npc": "watchmn0",
+  "wander": 0,
+  "name": "Sergeant Holt Draycott",
+  "title": "Lakeford Watch",
+  "dialogue": "lksergnt",
+  "lean": "masculine",
+  "at": [15742, 26.3, 17180],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

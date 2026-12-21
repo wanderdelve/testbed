@@ -1,0 +1,8 @@
+{
+  "name": "Keeper Osric Pell",
+  "traits": ["grumbling", "precise", "honest"],
+  "voice": "Counts things. Complains, but is fair. Never says thanks outright.",
+  "questRelevance": "The stolen supplies.",
+  "zone": "brackenv",
+  "role": "The quartermaster"
+}

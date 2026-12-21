@@ -1,0 +1,34 @@
+{
+  "id": "swcrab01",
+  "name": "Crab for the Pot",
+  "level": 8,
+  "zone": "brackenv",
+  "giver": "swcook00",
+  "text": {
+    "offer": "Crab, dearie. The strand west of the ruins, past the tidecaller's huts if you're brave and before them if you're sensible. Eight crabs' worth. I'll make a soup that'll put meat on Agna, if she'd ever sit down to eat it.",
+    "summary": "Bring 8 Strand Crab Meat from the sand crabs on the strand far west of Saltwick.",
+    "waiting": "Crab?",
+    "done": "Lovely. Lovely! Sit. Sit. Eat."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "crabmt01",
+      "count": 8,
+      "text": "Strand Crab Meat",
+      "drops": [
+        {
+          "creature": "stock-gameplay:sand-crab",
+          "area": "astrand0",
+          "chance": 0.7
+        }
+      ],
+      "mapAreas": ["astrand0"]
+    }
+  ],
+  "requiredLevel": 6,
+  "hub": "hub00005",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

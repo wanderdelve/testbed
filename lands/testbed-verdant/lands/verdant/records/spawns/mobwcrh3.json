@@ -1,0 +1,10 @@
+{
+  "id": "mobwcrh3",
+  "creature": "stock-gameplay:snapping-turtle",
+  "at": [19230.7, null, 20101.7],
+  "yaw": 62,
+  "levels": [10, 11],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "spturtle"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "slabuslb",
+  "at": [15492, 54.31, 13412],
+  "turn": [90, -39.09, 0],
+  "outline": [
+    [0, 0],
+    [24, 0],
+    [24, -20.62],
+    [0, -20.62]
+  ],
+  "thickness": 1,
+  "surface": {
+    "color": "#77736c",
+    "pattern": "rock"
+  },
+  "template": "bstru043"
+}

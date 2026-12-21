@@ -1,0 +1,12 @@
+{
+  "id": "swsister",
+  "npc": "townfolk",
+  "wander": 0,
+  "name": "Wenna Pollard",
+  "dialogue": "swsister",
+  "lean": "feminine",
+  "at": [17520, 11, 20275],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

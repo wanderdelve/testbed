@@ -1,0 +1,10 @@
+{
+  "id": "mobpv4fi",
+  "creature": "stock-gameplay:black-bear",
+  "at": [21325.8, null, 18159.3],
+  "yaw": 97,
+  "levels": [8, 9],
+  "respawn": 240,
+  "wander": 30,
+  "spawnArea": "swild160"
+}

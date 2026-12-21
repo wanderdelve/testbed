@@ -1,0 +1,10 @@
+{
+  "id": "mobf2g7s",
+  "creature": "stock-gameplay:amphen-spearthrower",
+  "at": [18844.4, 8.5, 20210.1],
+  "yaw": 183,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfreast"
+}

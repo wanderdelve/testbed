@@ -1,0 +1,7 @@
+{
+  "id": "gathisfb",
+  "profession": "herbalism",
+  "at": [17534.9, 15150.3],
+  "nodes": ["sage", "burdock", "blackthorn"],
+  "filled": true
+}

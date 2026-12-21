@@ -1,0 +1,21 @@
+{
+  "id": "spfreast",
+  "area": "afreast0",
+  "notes": "Frogmen raiding Saltwick from the east.",
+  "spawns": [
+    {
+      "density": 20,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-hunter",
+      "levels": [8, 9],
+      "wander": 20
+    },
+    {
+      "density": 14,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-spearthrower",
+      "levels": [8, 9],
+      "wander": 20
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "hub00003",
+  "name": "Greyspur Gate",
+  "type": "outpost",
+  "at": [15768, 13300],
+  "goal": 0.3,
+  "levels": [10, 10],
+  "shown": true
+}

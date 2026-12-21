@@ -1,0 +1,13 @@
+{
+  "id": "spespidr",
+  "area": "aespidr0",
+  "spawns": [
+    {
+      "density": 24,
+      "respawn": 120,
+      "creature": "stock-gameplay:cave-spider",
+      "levels": [8, 9],
+      "wander": 30
+    }
+  ]
+}

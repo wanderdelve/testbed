@@ -1,0 +1,10 @@
+{
+  "id": "moblhtxs",
+  "creature": "stock-gameplay:wolf",
+  "at": [17613, null, 18371.2],
+  "yaw": 194,
+  "levels": [7, 9],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild170"
+}

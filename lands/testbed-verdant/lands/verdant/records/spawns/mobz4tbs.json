@@ -1,0 +1,10 @@
+{
+  "id": "mobz4tbs",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [17211.4, null, 20689.7],
+  "yaw": 73,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfrsieg"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "slabr2cs",
+  "at": [19888.22, 81.28, 14131.96],
+  "turn": [110, -90, 0],
+  "outline": [
+    [0, 0],
+    [12, 0],
+    [12, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#6a665e",
+    "preset": "stoneBlocks"
+  },
+  "template": "bstru065"
+}

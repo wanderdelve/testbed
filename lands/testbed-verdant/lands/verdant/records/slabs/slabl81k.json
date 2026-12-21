@@ -1,0 +1,16 @@
+{
+  "id": "slabl81k",
+  "kind": "stairs",
+  "at": [17853, 61, 18644],
+  "turn": [0, -42.27, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 14.87],
+    [0, 14.87]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "steps": 17,
+  "template": "bstru057"
+}

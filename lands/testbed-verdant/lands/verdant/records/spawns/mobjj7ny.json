@@ -1,0 +1,10 @@
+{
+  "id": "mobjj7ny",
+  "creature": "stock-gameplay:zombie",
+  "at": [20025.6, null, 14005.1],
+  "yaw": 214,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprivbar"
+}

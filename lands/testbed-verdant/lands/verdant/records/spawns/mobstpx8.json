@@ -1,0 +1,10 @@
+{
+  "id": "mobstpx8",
+  "creature": "stock-gameplay:sand-crab",
+  "at": [13253.2, null, 20717.7],
+  "yaw": 128,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 30,
+  "spawnArea": "spstrand"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rwrecrt0",
+  "npc": "soldier0",
+  "wander": 0,
+  "name": "Recruit Pell",
+  "dialogue": "rwrecrt0",
+  "at": [20300, 68.3, 16392],
+  "yaw": 90,
+  "levels": 12,
+  "respawn": 300
+}

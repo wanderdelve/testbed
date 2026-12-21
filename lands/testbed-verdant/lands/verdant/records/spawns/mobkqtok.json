@@ -1,0 +1,10 @@
+{
+  "id": "mobkqtok",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [17071.6, 10.7, 20600.7],
+  "yaw": 293,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfrsieg"
+}

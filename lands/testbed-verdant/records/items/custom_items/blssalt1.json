@@ -1,0 +1,9 @@
+{
+  "id": "blssalt1",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 1,
+  "name": "Blessed Salt",
+  "icon": "powder",
+  "description": "A sealed jar of salt, blessed at Lakeford's chapel."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mob7n7p1",
+  "creature": "stock-gameplay:stag",
+  "at": [14164.5, null, 14396.9],
+  "yaw": 234,
+  "levels": [3, 5],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spstags0"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "swkid001",
+  "npc": "villkid0",
+  "wander": 0,
+  "name": "Lookout Tam",
+  "at": [17440, 11, 20350],
+  "yaw": 270,
+  "levels": 1,
+  "respawn": 300
+}

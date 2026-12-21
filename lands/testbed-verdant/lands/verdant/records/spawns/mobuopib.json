@@ -1,0 +1,10 @@
+{
+  "id": "mobuopib",
+  "creature": "stock-gameplay:trog-rockthrower",
+  "at": [17171, null, 13161.4],
+  "yaw": 183,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spfthtrg"
+}

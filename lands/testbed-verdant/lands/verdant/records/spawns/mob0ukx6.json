@@ -1,0 +1,10 @@
+{
+  "id": "mob0ukx6",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "at": [18103.8, null, 15370.9],
+  "yaw": 30,
+  "levels": [9, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sptowrhl"
+}

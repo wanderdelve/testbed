@@ -1,0 +1,48 @@
+{
+  "id": "lkbear01",
+  "name": "A Hunter's Wager",
+  "level": 9,
+  "zone": "brackenv",
+  "giver": "lkhunter",
+  "text": {
+    "offer": "Eight bear claws. South wood, south-west of town, past the boar fields. The black bears there are big as a cart. Bigger. You bring the claws, I win the bet, I buy you a drink with Bess's money. Everyone wins but Bess.",
+    "summary": "Bring 8 Bear Claws from the black bears in the south wood.",
+    "waiting": "Claws?",
+    "done": "Eight! Bess! BESS! Pay up!"
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "bearclw1",
+      "count": 8,
+      "text": "Bear Claw",
+      "drops": [
+        {
+          "creature": "stock-gameplay:black-bear",
+          "area": "aswbear0",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["aswbear0"]
+    }
+  ],
+  "requiredLevel": 7,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:homespun-hood"
+      },
+      {
+        "item": "stock-gameplay:tanned-jerkin"
+      },
+      {
+        "item": "stock-gameplay:chainmail-gloves"
+      },
+      {
+        "item": "stock-gameplay:militia-legplates"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00002"
+}

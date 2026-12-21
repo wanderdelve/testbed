@@ -1,0 +1,10 @@
+{
+  "id": "mob4hob7",
+  "creature": "stock-gameplay:bandit-thief",
+  "at": [11608.7, 64.9, 16014.2],
+  "yaw": 152,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spwbandt"
+}

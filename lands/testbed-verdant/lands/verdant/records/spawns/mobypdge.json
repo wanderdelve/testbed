@@ -1,0 +1,10 @@
+{
+  "id": "mobypdge",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "at": [18212.4, 221, 15280.5],
+  "yaw": 333,
+  "levels": [9, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sptowrhl"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bdchif01",
+  "name": "The Chief",
+  "level": 10,
+  "zone": "brackenv",
+  "giver": "rwcaptn0",
+  "text": {
+    "offer": "Dace Merrin. 'D.M.' The ledger names him. He hides west of the autumn wood, in a barn off the Saltwick road. End this. Then tell the farms in the west they can sleep.",
+    "summary": "Kill Dace Merrin, the bandit chief, at his hideout west of the autumn wood.",
+    "waiting": "Is it done?",
+    "done": "Then the road's ours again. Thank you. And tell the Westhill widow. She'll pretend not to care."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "bdchief1",
+      "text": "Dace Merrin slain",
+      "mapAreas": ["abdhide0"]
+    }
+  ],
+  "requiredLevel": 8,
+  "after": ["bdldgr01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:claymore"
+      },
+      {
+        "item": "stock-gameplay:battle-axe"
+      },
+      {
+        "item": "stock-gameplay:war-maul"
+      },
+      {
+        "item": "stock-gameplay:boar-spear"
+      },
+      {
+        "item": "stock-gameplay:quarterstaff"
+      }
+    ],
+    "xpScale": 0.55
+  },
+  "hub": "hub00004"
+}

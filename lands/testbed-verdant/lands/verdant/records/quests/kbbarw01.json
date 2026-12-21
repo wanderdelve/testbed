@@ -1,0 +1,26 @@
+{
+  "id": "kbbarw01",
+  "name": "The Old Barrow",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "ashfarmr",
+  "text": {
+    "offer": "Mother's in the house. She knows the old stories, and she'll make you sit through all of them. Ask her about the hill.",
+    "summary": "Speak with Gran Ashby at the farmhouse.",
+    "done": "So. The kobolds dug into the barrow. Course they did. Sit down, child, this'll take a while."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "ashgranm"
+    }
+  ],
+  "requiredLevel": 5,
+  "after": ["kbdeep01"],
+  "turnIn": "ashgranm",
+  "next": "kblord01",
+  "hub": "hub00001",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

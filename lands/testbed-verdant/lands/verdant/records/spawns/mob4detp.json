@@ -1,0 +1,10 @@
+{
+  "id": "mob4detp",
+  "creature": "stock-gameplay:wolf",
+  "at": [19198.4, null, 13662.1],
+  "yaw": 125,
+  "levels": [8, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild054"
+}

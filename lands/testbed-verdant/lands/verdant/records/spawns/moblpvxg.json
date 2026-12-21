@@ -1,0 +1,10 @@
+{
+  "id": "moblpvxg",
+  "creature": "stock-gameplay:zombie",
+  "at": [14102.5, 43.5, 16487.5],
+  "yaw": 180,
+  "levels": [5, 7],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spbarw00"
+}

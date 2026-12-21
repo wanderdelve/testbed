@@ -1,0 +1,13 @@
+{
+  "id": "splowbor",
+  "area": "alowbor0",
+  "spawns": [
+    {
+      "density": 16,
+      "respawn": 120,
+      "creature": "stock-gameplay:boar",
+      "levels": [6, 7],
+      "wander": 40
+    }
+  ]
+}

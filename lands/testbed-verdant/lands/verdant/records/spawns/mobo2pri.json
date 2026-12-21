@@ -1,0 +1,10 @@
+{
+  "id": "mobo2pri",
+  "creature": "stock-gameplay:stag",
+  "at": [20921.9, null, 18859.4],
+  "yaw": 278,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild176"
+}

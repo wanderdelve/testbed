@@ -1,0 +1,9 @@
+{
+  "id": "ashcat00",
+  "creature": "stock-gameplay:cat",
+  "wander": 4,
+  "at": [13728, 21, 14946],
+  "yaw": 0,
+  "levels": 1,
+  "respawn": 180
+}

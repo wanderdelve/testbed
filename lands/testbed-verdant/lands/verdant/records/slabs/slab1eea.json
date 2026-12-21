@@ -1,0 +1,17 @@
+{
+  "id": "slab1eea",
+  "at": [17900, 85.28, 18668],
+  "turn": [-90, -40, 0],
+  "outline": [
+    [0, 0],
+    [64, 0],
+    [64, -28.72],
+    [0, -28.72]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#4a4036",
+    "preset": "shingles"
+  },
+  "template": "bstru058"
+}

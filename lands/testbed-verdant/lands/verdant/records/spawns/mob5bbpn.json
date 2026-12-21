@@ -1,0 +1,10 @@
+{
+  "id": "mob5bbpn",
+  "creature": "stock-gameplay:zombie",
+  "at": [20001.1, null, 14201.1],
+  "yaw": 53,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprivbar"
+}

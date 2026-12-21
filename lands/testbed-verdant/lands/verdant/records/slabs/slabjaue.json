@@ -1,0 +1,14 @@
+{
+  "id": "slabjaue",
+  "at": [12395, 32.09, 17005],
+  "turn": [180, -15, 0],
+  "outline": [
+    [0, 0],
+    [-10, 0],
+    [-10, -10.35],
+    [0, -10.35]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru068"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabvvb6",
+  "at": [15550, 42.31, 13408],
+  "turn": [180, -90, 0],
+  "outline": [
+    [0, 0],
+    [52, 0],
+    [52, 12],
+    [0, 12]
+  ],
+  "thickness": 2,
+  "surface": "roughRock",
+  "template": "bstru043"
+}

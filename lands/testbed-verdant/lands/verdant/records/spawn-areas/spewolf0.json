@@ -1,0 +1,14 @@
+{
+  "id": "spewolf0",
+  "area": "aewolf00",
+  "spawns": [
+    {
+      "density": 18,
+      "respawn": 120,
+      "creature": "stock-gameplay:wolf",
+      "levels": [7, 8],
+      "wander": 40,
+      "pack": [2, 3]
+    }
+  ]
+}

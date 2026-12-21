@@ -1,0 +1,10 @@
+{
+  "id": "mob9kej9",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [19993.5, null, 18382.2],
+  "yaw": 260,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spbdcamp"
+}

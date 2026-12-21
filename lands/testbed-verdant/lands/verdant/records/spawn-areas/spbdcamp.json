@@ -1,0 +1,21 @@
+{
+  "id": "spbdcamp",
+  "area": "abdcamp0",
+  "notes": "The autumn wood bandit camp.",
+  "spawns": [
+    {
+      "density": 40,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-raider",
+      "levels": [8, 9],
+      "wander": 20
+    },
+    {
+      "density": 30,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-archer",
+      "levels": [8, 9],
+      "wander": 20
+    }
+  ]
+}

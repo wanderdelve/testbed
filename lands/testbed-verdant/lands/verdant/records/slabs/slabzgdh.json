@@ -1,0 +1,14 @@
+{
+  "id": "slabzgdh",
+  "at": [17880, 47.71, 18670],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [40, 0],
+    [40, 60],
+    [0, 60]
+  ],
+  "thickness": 1.5,
+  "surface": "stone",
+  "template": "bstru058"
+}

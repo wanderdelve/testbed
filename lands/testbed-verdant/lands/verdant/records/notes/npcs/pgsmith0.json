@@ -1,0 +1,8 @@
+{
+  "name": "Hilde Ironside",
+  "traits": ["hearty", "curious", "opinionated"],
+  "voice": "Loud. Judges every blade you carry. Wants to know what is up the mountain.",
+  "questRelevance": "The ore samples. Points on to Greyspur in dialogue.",
+  "zone": "brackenv",
+  "role": "Greyspur Gate's smith"
+}

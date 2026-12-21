@@ -1,0 +1,21 @@
+{
+  "id": "swild004",
+  "area": "awild004",
+  "notes": "Wild hills (7-10)",
+  "spawns": [
+    {
+      "density": 3.577,
+      "respawn": 240,
+      "creature": "stock-gameplay:leopard",
+      "levels": [7, 10],
+      "wander": 50
+    },
+    {
+      "density": 3.454,
+      "respawn": 180,
+      "creature": "stock-gameplay:vulture",
+      "levels": [7, 10],
+      "wander": 50
+    }
+  ]
+}

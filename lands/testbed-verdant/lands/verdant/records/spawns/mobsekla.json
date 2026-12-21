@@ -1,0 +1,10 @@
+{
+  "id": "mobsekla",
+  "creature": "stock-gameplay:stag",
+  "at": [20389.5, null, 13354.7],
+  "yaw": 121,
+  "levels": [8, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild037"
+}

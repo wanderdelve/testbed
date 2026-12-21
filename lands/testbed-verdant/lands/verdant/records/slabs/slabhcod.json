@@ -1,0 +1,14 @@
+{
+  "id": "slabhcod",
+  "at": [13862, 28.01, 14935],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [18, 0],
+    [18, 4],
+    [0, 4]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru037"
+}

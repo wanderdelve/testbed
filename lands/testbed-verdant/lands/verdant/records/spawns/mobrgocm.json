@@ -1,0 +1,10 @@
+{
+  "id": "mobrgocm",
+  "creature": "stock-gameplay:vulture",
+  "at": [15828, null, 12229],
+  "yaw": 8,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild004"
+}

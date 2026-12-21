@@ -1,0 +1,10 @@
+{
+  "id": "mobgza9b",
+  "creature": "stock-gameplay:skeleton-mage",
+  "at": [19780.6, 71.7, 14213.3],
+  "yaw": 343,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprivbar"
+}

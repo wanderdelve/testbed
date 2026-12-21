@@ -1,0 +1,14 @@
+{
+  "id": "spfield0",
+  "area": "afield00",
+  "notes": "Giant rats in the Ashbys' south field.",
+  "spawns": [
+    {
+      "density": 40,
+      "respawn": 120,
+      "creature": "stock-gameplay:giant-rat",
+      "levels": [4, 5],
+      "wander": 30
+    }
+  ]
+}

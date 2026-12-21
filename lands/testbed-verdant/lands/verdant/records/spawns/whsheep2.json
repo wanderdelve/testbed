@@ -1,0 +1,9 @@
+{
+  "id": "whsheep2",
+  "creature": "stock-gameplay:sheep",
+  "wander": 15,
+  "at": [12450, 19.1, 17120],
+  "yaw": 160,
+  "levels": 1,
+  "respawn": 180
+}

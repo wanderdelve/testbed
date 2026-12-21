@@ -1,0 +1,9 @@
+{
+  "id": "swdefnd3",
+  "npc": "saltfolk",
+  "wander": 2,
+  "at": [17405, 11, 20300],
+  "yaw": 270,
+  "levels": 10,
+  "respawn": 300
+}

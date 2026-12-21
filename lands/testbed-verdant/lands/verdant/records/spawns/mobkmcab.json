@@ -1,0 +1,9 @@
+{
+  "id": "mobkmcab",
+  "creature": "stock-gameplay:kobold-slinger",
+  "wander": 4,
+  "at": [13998, 82.1, 13048],
+  "yaw": 0,
+  "levels": [6, 7],
+  "respawn": 240
+}

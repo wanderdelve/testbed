@@ -1,0 +1,10 @@
+{
+  "id": "mobajoop",
+  "creature": "stock-gameplay:stag",
+  "at": [15637.8, null, 18714.5],
+  "yaw": 226,
+  "levels": [7, 9],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild157"
+}

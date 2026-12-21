@@ -1,0 +1,10 @@
+{
+  "id": "mob8ttaa",
+  "creature": "stock-gameplay:coral-snake",
+  "at": [14601.3, null, 15901.3],
+  "yaw": 228,
+  "levels": [3, 4],
+  "respawn": 120,
+  "wander": 60,
+  "spawnArea": "spsnkfld"
+}

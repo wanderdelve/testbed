@@ -1,0 +1,10 @@
+{
+  "id": "mobelups",
+  "creature": "stock-gameplay:boar",
+  "at": [16390.6, null, 13765.6],
+  "yaw": 115,
+  "levels": [9, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild046"
+}

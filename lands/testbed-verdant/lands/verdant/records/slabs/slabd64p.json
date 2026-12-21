@@ -1,0 +1,14 @@
+{
+  "id": "slabd64p",
+  "at": [12398, 25.26, 16864],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [24, 0],
+    [24, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": "stone",
+  "template": "bstru039"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spsplepd",
+  "area": "asplepd0",
+  "spawns": [
+    {
+      "density": 14,
+      "respawn": 120,
+      "creature": "stock-gameplay:leopard",
+      "levels": [7, 9],
+      "wander": 40
+    }
+  ]
+}

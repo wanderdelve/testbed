@@ -1,0 +1,14 @@
+{
+  "id": "slabx5gx",
+  "at": [14692.93, 34.61, 18671.75],
+  "turn": [30, 0, 0],
+  "outline": [
+    [0, 0],
+    [14, 0],
+    [14, 16],
+    [0, 16]
+  ],
+  "thickness": 1,
+  "surface": "stone",
+  "template": "bstru065"
+}

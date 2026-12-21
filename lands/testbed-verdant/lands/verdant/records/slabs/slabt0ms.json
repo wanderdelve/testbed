@@ -1,0 +1,14 @@
+{
+  "id": "slabt0ms",
+  "at": [11673, 60.98, 16077],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [1, 0],
+    [1, 29],
+    [0, 29]
+  ],
+  "thickness": 1,
+  "surface": "logs",
+  "template": "bstru057"
+}

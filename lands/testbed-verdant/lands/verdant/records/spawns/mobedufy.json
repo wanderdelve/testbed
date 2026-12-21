@@ -1,0 +1,10 @@
+{
+  "id": "mobedufy",
+  "creature": "stock-gameplay:wolf",
+  "at": [20387.8, null, 18959.4],
+  "yaw": 330,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild159"
+}

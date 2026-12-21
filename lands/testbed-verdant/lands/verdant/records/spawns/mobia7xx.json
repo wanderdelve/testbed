@@ -1,0 +1,10 @@
+{
+  "id": "mobia7xx",
+  "creature": "stock-gameplay:stag",
+  "at": [18796.3, null, 17132.2],
+  "yaw": 158,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild130"
+}

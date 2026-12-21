@@ -1,0 +1,21 @@
+{
+  "id": "swild042",
+  "area": "awild042",
+  "notes": "Wild swamp (3-4)",
+  "spawns": [
+    {
+      "density": 4.194,
+      "respawn": 180,
+      "creature": "stock-gameplay:amber-ooze",
+      "levels": [3, 4],
+      "wander": 30
+    },
+    {
+      "density": 4.194,
+      "respawn": 150,
+      "creature": "stock-gameplay:coral-snake",
+      "levels": [3, 4],
+      "wander": 30
+    }
+  ]
+}

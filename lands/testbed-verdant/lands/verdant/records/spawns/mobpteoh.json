@@ -1,0 +1,10 @@
+{
+  "id": "mobpteoh",
+  "creature": "stock-gameplay:stag",
+  "at": [14356.6, null, 14546.5],
+  "yaw": 315,
+  "levels": [4, 5],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild084"
+}

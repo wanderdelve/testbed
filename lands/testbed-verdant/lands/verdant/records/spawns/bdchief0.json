@@ -1,0 +1,9 @@
+{
+  "id": "bdchief0",
+  "creature": "bdchief1",
+  "wander": 0,
+  "at": [17900, 48, 18712],
+  "yaw": 0,
+  "levels": 10,
+  "respawn": 300
+}

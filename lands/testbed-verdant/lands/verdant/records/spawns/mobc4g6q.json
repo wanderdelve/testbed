@@ -1,0 +1,9 @@
+{
+  "id": "mobc4g6q",
+  "creature": "stock-gameplay:kobold-skulker",
+  "wander": 4,
+  "at": [13900, 80.2, 13118],
+  "yaw": 270,
+  "levels": [5, 6],
+  "respawn": 240
+}

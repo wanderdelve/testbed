@@ -1,0 +1,10 @@
+{
+  "id": "mob0ovli",
+  "creature": "stock-gameplay:amphen-spearthrower",
+  "at": [16856.5, null, 15911.8],
+  "yaw": 13,
+  "levels": [5, 7],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "splkshor"
+}

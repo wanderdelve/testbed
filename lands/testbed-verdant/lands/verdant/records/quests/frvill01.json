@@ -1,0 +1,37 @@
+{
+  "id": "frvill01",
+  "name": "The Silent Village",
+  "level": 7,
+  "zone": "brackenv",
+  "giver": "swharbor",
+  "text": {
+    "offer": "Fennick's Landing went quiet a month ago. West along the shore, past the river mouth. We've seen smoke, then nothing. Go and look for anyone left. I'm not hopeful. Go anyway.",
+    "summary": "Search the ruins of Fennick's Landing, west along the shore past the river mouth.",
+    "waiting": "Well?",
+    "done": "None. ... I'll tell them. No. You've done enough. I'll tell them."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "reach": "aruinv00",
+      "text": "Fennick's Landing searched",
+      "mapAreas": ["aruinv00"]
+    }
+  ],
+  "requiredLevel": 6,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:battered-girdle"
+      },
+      {
+        "item": "stock-gameplay:linen-robe"
+      },
+      {
+        "item": "stock-gameplay:patched-cloak"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00005"
+}

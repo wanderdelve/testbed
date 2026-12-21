@@ -1,0 +1,10 @@
+{
+  "id": "mobuzqtv",
+  "creature": "stock-gameplay:stag",
+  "at": [17229.6, null, 15199.3],
+  "yaw": 29,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild058"
+}

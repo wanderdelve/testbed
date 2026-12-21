@@ -1,0 +1,9 @@
+{
+  "id": "lkcat000",
+  "creature": "stock-gameplay:cat",
+  "wander": 6,
+  "at": [16070, 22.6, 17050],
+  "yaw": 0,
+  "levels": 1,
+  "respawn": 180
+}

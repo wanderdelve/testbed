@@ -1,0 +1,13 @@
+{
+  "id": "spstags0",
+  "area": "astags00",
+  "spawns": [
+    {
+      "density": 10,
+      "respawn": 120,
+      "creature": "stock-gameplay:stag",
+      "levels": [3, 5],
+      "wander": 40
+    }
+  ]
+}

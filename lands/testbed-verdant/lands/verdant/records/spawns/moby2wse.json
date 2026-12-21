@@ -1,0 +1,10 @@
+{
+  "id": "moby2wse",
+  "creature": "stock-gameplay:stag",
+  "at": [14267.8, null, 14293.6],
+  "yaw": 206,
+  "levels": [3, 5],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spstags0"
+}

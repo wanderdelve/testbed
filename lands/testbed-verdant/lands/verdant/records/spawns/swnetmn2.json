@@ -1,0 +1,11 @@
+{
+  "id": "swnetmn2",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Net Mender",
+  "lean": "feminine",
+  "at": [17645, 3, 20528],
+  "yaw": 160,
+  "levels": 10,
+  "respawn": 300
+}

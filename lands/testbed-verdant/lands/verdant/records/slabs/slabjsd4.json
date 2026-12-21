@@ -1,0 +1,13 @@
+{
+  "id": "slabjsd4",
+  "at": [19929.5, 80.55, 18429.5],
+  "turn": [180, -30, 0],
+  "outline": [
+    [-8.5, 9.81],
+    [0, 0],
+    [-17, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru055"
+}

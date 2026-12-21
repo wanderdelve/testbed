@@ -1,0 +1,10 @@
+{
+  "id": "mobxyj84",
+  "creature": "stock-gameplay:zombie",
+  "at": [18194.3, null, 15407.1],
+  "yaw": 165,
+  "levels": [9, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sptowrhl"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabppky",
+  "at": [12390, 22.55, 16967],
+  "turn": [90, 0, 0],
+  "outline": [
+    [0, 0],
+    [24, 0],
+    [24, 10],
+    [0, 10]
+  ],
+  "thickness": 1,
+  "surface": "packedEarth",
+  "template": "bstru069"
+}

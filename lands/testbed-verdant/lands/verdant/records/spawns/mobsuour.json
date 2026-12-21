@@ -1,0 +1,10 @@
+{
+  "id": "mobsuour",
+  "creature": "stock-gameplay:wolf",
+  "at": [16354.6, null, 15161.4],
+  "yaw": 272,
+  "levels": [7, 9],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild078"
+}

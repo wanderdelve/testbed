@@ -1,0 +1,10 @@
+{
+  "id": "mob2tvpp",
+  "creature": "stock-gameplay:boar",
+  "at": [15030, null, 19050],
+  "yaw": 314,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "splowbor"
+}

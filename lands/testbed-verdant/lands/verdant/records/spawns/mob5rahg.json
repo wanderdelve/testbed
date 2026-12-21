@@ -1,0 +1,10 @@
+{
+  "id": "mob5rahg",
+  "creature": "stock-gameplay:kobold-runt",
+  "at": [13954.7, 66.3, 13526.6],
+  "yaw": 50,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spmouth0"
+}

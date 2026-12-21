@@ -1,0 +1,11 @@
+{
+  "id": "mobyj3je",
+  "creature": "stock-gameplay:wolf",
+  "at": [18897, null, 14583.8],
+  "yaw": 316,
+  "levels": [7, 8],
+  "respawn": 120,
+  "wander": 40,
+  "pack": "packzmob",
+  "spawnArea": "spewolf0"
+}

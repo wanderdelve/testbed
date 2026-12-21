@@ -1,0 +1,10 @@
+{
+  "id": "mob1evxr",
+  "creature": "stock-gameplay:snake",
+  "at": [13380.9, null, 16982.9],
+  "yaw": 25,
+  "levels": [5, 6],
+  "respawn": 150,
+  "wander": 60,
+  "spawnArea": "spsnkwst"
+}

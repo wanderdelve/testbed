@@ -1,0 +1,40 @@
+{
+  "id": "udbone01",
+  "name": "Bones at the Edge",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "lksergnt",
+  "text": {
+    "offer": "Report. Dead men at the town's west edge, three nights running. My lads won't go near. Bring me six of their bones, and I'll take them to Father Wren, so he'll stop telling me it's my imagination. ... No. You take them to him. I've a town to watch.",
+    "summary": "Bring 6 Risen Bones from the dead at Lakeford's western edge to Father Wren.",
+    "done": "The sergeant sent you? Then it isn't only the Ashbys' fields. Let me see them. Ah."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "risenbn1",
+      "count": 6,
+      "text": "Risen Bone",
+      "drops": [
+        {
+          "creature": "stock-gameplay:zombie",
+          "area": "alkedge0",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:skeleton-warrior",
+          "area": "alkedge0",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["alkedge0"]
+    }
+  ],
+  "requiredLevel": 5,
+  "turnIn": "lkpriest",
+  "next": "udopen01",
+  "hub": "hub00002",
+  "rewards": {
+    "xpScale": 0.49
+  }
+}

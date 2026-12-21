@@ -1,0 +1,8 @@
+{
+  "name": "Mother Dorrit",
+  "traits": ["brisk", "motherly", "resourceful"],
+  "voice": "Feeds everyone. Scolds and fusses in the same breath.",
+  "questRelevance": "The crab meat.",
+  "zone": "brackenv",
+  "role": "Saltwick's cook"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobiugyr",
+  "creature": "stock-gameplay:stag",
+  "at": [16597.8, null, 15791.9],
+  "yaw": 25,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild107"
+}

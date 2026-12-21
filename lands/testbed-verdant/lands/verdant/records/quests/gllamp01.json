@@ -1,0 +1,31 @@
+{
+  "id": "gllamp01",
+  "name": "The Falls Lanterns",
+  "level": 4,
+  "zone": "brackenv",
+  "giver": "abblampl",
+  "text": {
+    "offer": "The lanterns round the falls have gone out. ... It is thin here, where you woke. Thin like ice in spring. The light keeps the next sleeper from waking in the dark. Light four of them for me.",
+    "summary": "Relight 4 lanterns around the foot of the falls.",
+    "waiting": "... Still dark by the water.",
+    "done": "There. Listen. The falls sound softer when they're lit."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "kind:stock-objects:broad007",
+      "count": 4,
+      "text": "Lanterns relit",
+      "time": 2,
+      "lights": true,
+      "mapAreas": ["aglamps0"],
+      "area": "aglamps0"
+    }
+  ],
+  "after": ["glrunt01"],
+  "requiredLevel": 3,
+  "hub": "hub00000",
+  "rewards": {
+    "xpScale": 1.34
+  }
+}

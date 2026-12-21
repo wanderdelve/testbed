@@ -1,0 +1,13 @@
+{
+  "id": "slab9lor",
+  "at": [20674, 152.05, 16284],
+  "turn": [90, -40, 0],
+  "outline": [
+    [0, 0],
+    [-16, 20.89],
+    [-32, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru041"
+}

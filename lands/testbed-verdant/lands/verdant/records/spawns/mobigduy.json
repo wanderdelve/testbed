@@ -1,0 +1,10 @@
+{
+  "id": "mobigduy",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "at": [19939.8, 70.9, 14201.1],
+  "yaw": 335,
+  "levels": [8, 10],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sprivbar"
+}

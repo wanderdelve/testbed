@@ -1,0 +1,13 @@
+{
+  "id": "slabgdbt",
+  "at": [13297.5, 95.15, 13045.5],
+  "turn": [-180, -50, 0],
+  "outline": [
+    [17.5, 27.23],
+    [0, 0],
+    [35, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru024"
+}

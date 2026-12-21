@@ -1,0 +1,15 @@
+{
+  "id": "ashgranm",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Gran Ashby",
+  "dialogue": "ashgranm",
+  "lean": "feminine",
+  "at": [13700, 21, 14948],
+  "yaw": 160,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:well-water", "stock-gameplay:flour"]
+  }
+}

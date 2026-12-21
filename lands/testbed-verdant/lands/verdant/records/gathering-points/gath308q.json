@@ -1,0 +1,7 @@
+{
+  "id": "gath308q",
+  "profession": "herbalism",
+  "at": [13379.1, 14398.5],
+  "nodes": ["chamomile", "sage", "burdock", "yarrow"],
+  "filled": true
+}

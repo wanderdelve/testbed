@@ -1,0 +1,9 @@
+{
+  "id": "mob0k2sa",
+  "creature": "barrowld",
+  "wander": 0,
+  "at": [14150, 78.2, 13014],
+  "yaw": 0,
+  "levels": 8,
+  "respawn": 300
+}

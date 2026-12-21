@@ -1,0 +1,7 @@
+{
+  "name": "The kobold mine",
+  "zone": "brackenv",
+  "summary": "The earliest chain. Given at Ashby farm; its first quest needs level 5. Wakewell Abbey sends you to Ashby farm for it before you head on to Lakeford. The kobolds' mine broke into a barrow, and they are fighting its dead.",
+  "quests": ["kbstor01", "kbdeep01", "kbbarw01", "kblord01", "kbcons01"],
+  "steps": ["1. Stolen stores (bring): kobolds driven out of the mine raid the Ashbys' stores; get back sacks of grain from the kobolds at the mine mouth.", "2. What drove them out (reach): go into the mine and reach the deep tunnel, where kobolds fight skeletons.", "3. The old barrow (talk): someone old in the Ashby family remembers a barrow under that hill.", "4. The barrow lord (kill): fight the barrow's lord to clear the barrow.", "5. Consecrate the barrow (use): consecrate the cleared barrow, warding it against the ritual. The hint at the necromancer comes in this quest's text, or in something the lord drops."]
+}

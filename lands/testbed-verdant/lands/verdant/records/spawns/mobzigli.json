@@ -1,0 +1,10 @@
+{
+  "id": "mobzigli",
+  "creature": "stock-gameplay:wolf",
+  "at": [20358.5, null, 13540.7],
+  "yaw": 352,
+  "levels": [8, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild037"
+}

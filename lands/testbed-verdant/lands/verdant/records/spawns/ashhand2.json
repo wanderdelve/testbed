@@ -1,0 +1,9 @@
+{
+  "id": "ashhand2",
+  "npc": "farmfolk",
+  "wander": 10,
+  "at": [13940, 33.9, 15030],
+  "yaw": 270,
+  "levels": 10,
+  "respawn": 300
+}

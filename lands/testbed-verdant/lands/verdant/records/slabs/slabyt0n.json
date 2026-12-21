@@ -1,0 +1,14 @@
+{
+  "id": "slabyt0n",
+  "at": [13577, 32.66, 14851],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [15, 0],
+    [15, 3],
+    [0, 3]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru034"
+}

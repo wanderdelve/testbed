@@ -1,0 +1,9 @@
+{
+  "id": "mobgl036",
+  "creature": "stock-gameplay:zombie",
+  "at": [13192.8, null, 13672.1],
+  "yaw": 325,
+  "levels": 5,
+  "respawn": 120,
+  "wander": 40
+}

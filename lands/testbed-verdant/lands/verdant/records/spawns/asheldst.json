@@ -1,0 +1,12 @@
+{
+  "id": "asheldst",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Rowan Ashby",
+  "dialogue": "asheldst",
+  "lean": "masculine",
+  "at": [13618, 18.3, 14884],
+  "yaw": 200,
+  "levels": 10,
+  "respawn": 300
+}

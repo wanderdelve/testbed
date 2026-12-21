@@ -1,0 +1,21 @@
+{
+  "id": "swild040",
+  "area": "awild040",
+  "notes": "Wild woods (4-5)",
+  "spawns": [
+    {
+      "density": 4.194,
+      "respawn": 180,
+      "creature": "stock-gameplay:wolf-pup",
+      "levels": [4, 5],
+      "wander": 40
+    },
+    {
+      "density": 4.194,
+      "respawn": 180,
+      "creature": "stock-gameplay:stag",
+      "levels": [4, 5],
+      "wander": 50
+    }
+  ]
+}

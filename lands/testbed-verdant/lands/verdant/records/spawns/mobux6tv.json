@@ -1,0 +1,10 @@
+{
+  "id": "mobux6tv",
+  "creature": "stock-gameplay:sand-crab",
+  "at": [13156.4, null, 20540.3],
+  "yaw": 279,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 30,
+  "spawnArea": "spstrand"
+}

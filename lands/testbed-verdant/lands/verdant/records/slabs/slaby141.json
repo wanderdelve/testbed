@@ -1,0 +1,14 @@
+{
+  "id": "slaby141",
+  "at": [13292, 28, 12948],
+  "turn": [-90, 0, 0],
+  "outline": [
+    [0, 0],
+    [64, 0],
+    [64, 120],
+    [0, 120]
+  ],
+  "thickness": 1.5,
+  "surface": "flagstones",
+  "template": "bstru024"
+}

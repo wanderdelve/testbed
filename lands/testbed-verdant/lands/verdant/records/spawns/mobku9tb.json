@@ -1,0 +1,10 @@
+{
+  "id": "mobku9tb",
+  "creature": "stock-gameplay:amphen-spearthrower",
+  "at": [16796.9, null, 15956.5],
+  "yaw": 359,
+  "levels": [5, 7],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "splkshor"
+}

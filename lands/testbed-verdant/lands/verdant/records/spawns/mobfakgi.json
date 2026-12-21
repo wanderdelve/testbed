@@ -1,0 +1,10 @@
+{
+  "id": "mobfakgi",
+  "creature": "stock-gameplay:sand-crab",
+  "at": [13317.7, null, 20653.2],
+  "yaw": 179,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 30,
+  "spawnArea": "spstrand"
+}

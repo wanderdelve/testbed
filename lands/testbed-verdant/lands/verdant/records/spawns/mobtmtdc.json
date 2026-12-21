@@ -1,0 +1,10 @@
+{
+  "id": "mobtmtdc",
+  "creature": "stock-gameplay:wolf",
+  "at": [11606.1, null, 16325.8],
+  "yaw": 220,
+  "levels": [5, 7],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild121"
+}

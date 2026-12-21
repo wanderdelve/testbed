@@ -1,0 +1,17 @@
+{
+  "id": "slabqxhl",
+  "at": [14706.05, 23.61, 18666.48],
+  "turn": [-60, -90, 0],
+  "outline": [
+    [0, 0],
+    [12, 0],
+    [12, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#6a665e",
+    "preset": "stoneBlocks"
+  },
+  "template": "bstru065"
+}

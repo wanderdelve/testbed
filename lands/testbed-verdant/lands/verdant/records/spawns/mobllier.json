@@ -1,0 +1,10 @@
+{
+  "id": "mobllier",
+  "creature": "stock-gameplay:wolf",
+  "at": [18658.3, null, 18490.1],
+  "yaw": 296,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild146"
+}

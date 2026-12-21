@@ -1,0 +1,21 @@
+{
+  "id": "spfrraid",
+  "area": "afrraid0",
+  "notes": "Frogmen raiders between the ruins and Saltwick.",
+  "spawns": [
+    {
+      "density": 20,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-hunter",
+      "levels": [7, 8],
+      "wander": 20
+    },
+    {
+      "density": 12,
+      "respawn": 120,
+      "creature": "stock-gameplay:amphen-spearthrower",
+      "levels": [7, 8],
+      "wander": 20
+    }
+  ]
+}

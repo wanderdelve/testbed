@@ -1,0 +1,14 @@
+{
+  "id": "slabpxat",
+  "at": [20112, 83.94, 16310],
+  "turn": [180, -35, 0],
+  "outline": [
+    [0, 0],
+    [-76, 0],
+    [-76, -21.97],
+    [0, -21.97]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru050"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "slabvyke",
+  "at": [17686, 36.33, 20360],
+  "turn": [-90, -35, 0],
+  "outline": [
+    [20, 24.42],
+    [0, 0],
+    [40, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru048"
+}

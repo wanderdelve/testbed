@@ -1,0 +1,16 @@
+{
+  "id": "slab9nkr",
+  "at": [14571.2, 14.42, 20680.88],
+  "turn": [-30, -46.64, 0],
+  "outline": [
+    [0, 0],
+    [7.04, 0],
+    [3.52, 12.38]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#9a8a5a",
+    "preset": "thatch"
+  },
+  "template": "bstru089"
+}

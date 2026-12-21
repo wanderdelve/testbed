@@ -1,0 +1,37 @@
+{
+  "id": "whfenc01",
+  "name": "Mend the Fences",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "whhand00",
+  "text": {
+    "offer": "Fence on the north side's down where they came through. Lumber's piled by it. Stand the panels back up. Five will do. I'd do it myself, but somebody has to watch the gap.",
+    "summary": "Mend 5 broken fence panels on Westhill's north side.",
+    "waiting": "Fence is still down.",
+    "done": "Good work. Square, too. You've done this before."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "kind:stock-objects:b0iphc2d",
+      "count": 5,
+      "area": "awfence0",
+      "text": "Fence panels mended",
+      "time": 3,
+      "mapAreas": ["awfence0"]
+    }
+  ],
+  "requiredLevel": 5,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:battered-gauntlets"
+      },
+      {
+        "item": "stock-gameplay:linen-gloves"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hubwestf"
+}

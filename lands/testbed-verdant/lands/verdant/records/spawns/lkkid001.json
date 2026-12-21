@@ -1,0 +1,11 @@
+{
+  "id": "lkkid001",
+  "npc": "villkid0",
+  "wander": 20,
+  "name": "Nell",
+  "lean": "feminine",
+  "at": [16000, 19, 16925],
+  "yaw": 0,
+  "levels": 1,
+  "respawn": 300
+}

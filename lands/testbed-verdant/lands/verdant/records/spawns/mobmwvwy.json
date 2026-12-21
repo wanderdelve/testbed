@@ -1,0 +1,10 @@
+{
+  "id": "mobmwvwy",
+  "creature": "stock-gameplay:leopard",
+  "at": [19152.7, null, 13163.5],
+  "yaw": 307,
+  "levels": [7, 9],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "spsplepd"
+}

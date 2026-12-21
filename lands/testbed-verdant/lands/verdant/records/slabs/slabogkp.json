@@ -1,0 +1,14 @@
+{
+  "id": "slabogkp",
+  "at": [15830, 25.38, 13412],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [60, 0],
+    [60, 34],
+    [0, 34]
+  ],
+  "thickness": 0.2,
+  "surface": "packedEarth",
+  "template": "bstru051"
+}

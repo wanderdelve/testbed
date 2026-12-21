@@ -1,0 +1,14 @@
+{
+  "id": "slabmtvo",
+  "at": [15972, 10.59, 16678],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [36, 0],
+    [36, 44],
+    [0, 44]
+  ],
+  "thickness": 1.5,
+  "surface": "stone",
+  "template": "bstru027"
+}

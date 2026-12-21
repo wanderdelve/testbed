@@ -1,0 +1,36 @@
+{
+  "id": "ashrats1",
+  "name": "Rats in the Fields",
+  "level": 5,
+  "zone": "brackenv",
+  "giver": "asheldst",
+  "text": {
+    "offer": "The rats in the south field are big as dogs. Bigger than Bet's dog was, anyway. Kill eight and I'll call you nearly as good as me. Over the stream, past the bridge.",
+    "summary": "Kill 8 giant rats in the Ashbys' south field.",
+    "waiting": "Eight. Not seven. I'm counting.",
+    "done": "Eight? Hm. That's fine. I'd have done nine."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:giant-rat",
+      "count": 8,
+      "area": "afield00",
+      "text": "Giant rats killed",
+      "mapAreas": ["afield00"]
+    }
+  ],
+  "requiredLevel": 4,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:battered-breastplate"
+      },
+      {
+        "item": "stock-gameplay:linen-trousers"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00001"
+}

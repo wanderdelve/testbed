@@ -1,0 +1,10 @@
+{
+  "id": "mobrfsks",
+  "creature": "stock-gameplay:wolf",
+  "at": [17363, null, 15992.1],
+  "yaw": 294,
+  "levels": [7, 8],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild109"
+}

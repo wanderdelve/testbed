@@ -1,0 +1,10 @@
+{
+  "id": "mobtmzeo",
+  "creature": "stock-gameplay:stag",
+  "at": [17671.9, null, 17421.9],
+  "yaw": 185,
+  "levels": [6, 7],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild134"
+}

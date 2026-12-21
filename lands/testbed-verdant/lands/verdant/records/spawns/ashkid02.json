@@ -1,0 +1,11 @@
+{
+  "id": "ashkid02",
+  "npc": "villkid0",
+  "wander": 15,
+  "name": "Tobin Ashby",
+  "lean": "masculine",
+  "at": [13775, 25.9, 14970],
+  "yaw": 0,
+  "levels": 1,
+  "respawn": 300
+}

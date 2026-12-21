@@ -1,0 +1,10 @@
+{
+  "id": "mobwwp3p",
+  "creature": "stock-gameplay:zombie",
+  "at": [15343.8, null, 17517],
+  "yaw": 111,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "splkedge"
+}

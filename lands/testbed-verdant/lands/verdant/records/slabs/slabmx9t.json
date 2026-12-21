@@ -1,0 +1,17 @@
+{
+  "id": "slabmx9t",
+  "at": [13756.5, 23.19, 14876.5],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [7, 0],
+    [7, 9.74],
+    [0, 9.74]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#6e604e",
+    "preset": "woodgrain"
+  },
+  "template": "bstru068"
+}

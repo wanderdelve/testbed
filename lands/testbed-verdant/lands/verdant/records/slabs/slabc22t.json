@@ -1,0 +1,14 @@
+{
+  "id": "slabc22t",
+  "at": [20324, 73.3, 16304],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [32, 0],
+    [32, 32],
+    [0, 32]
+  ],
+  "thickness": 1.5,
+  "surface": "stone",
+  "template": "bstru022"
+}

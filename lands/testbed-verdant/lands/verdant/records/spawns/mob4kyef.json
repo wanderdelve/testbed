@@ -1,0 +1,10 @@
+{
+  "id": "mob4kyef",
+  "creature": "stock-gameplay:black-bear",
+  "at": [12421.9, null, 18765.6],
+  "yaw": 224,
+  "levels": [6, 7],
+  "respawn": 240,
+  "wander": 30,
+  "spawnArea": "swild178"
+}

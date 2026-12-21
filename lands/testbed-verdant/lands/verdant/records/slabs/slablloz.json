@@ -1,0 +1,14 @@
+{
+  "id": "slablloz",
+  "at": [17867, 61, 18642.4],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [15.2, 0],
+    [15.2, 3.5],
+    [0, 3.5]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru057"
+}

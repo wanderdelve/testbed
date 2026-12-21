@@ -1,0 +1,14 @@
+{
+  "id": "slablze4",
+  "at": [13796.25, 28.94, 14827.25],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [3, 0],
+    [3, 3],
+    [0, 3]
+  ],
+  "thickness": 0.4,
+  "surface": "stone",
+  "template": "bstru035"
+}

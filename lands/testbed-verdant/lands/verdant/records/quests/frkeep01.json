@@ -1,0 +1,91 @@
+{
+  "id": "frkeep01",
+  "name": "What's Left",
+  "level": 8,
+  "zone": "brackenv",
+  "giver": "swsister",
+  "text": {
+    "offer": "There'll be things. In the houses, in the boats. Small things people kept. Bring what you can find. Six, if there are six. Someone should have them.",
+    "summary": "Bring back 6 of Fennick's Keepsakes from the ruins of Fennick's Landing.",
+    "waiting": "Did you find any?",
+    "done": "This was Morwen's. ... Thank you. I'll see the others get the rest."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "pool:keeps",
+      "count": 6,
+      "text": "Keepsakes recovered",
+      "time": 2,
+      "mapAreas": ["pool:keeps"]
+    }
+  ],
+  "requiredLevel": 7,
+  "objectPools": [
+    {
+      "id": "keeps",
+      "type": "stock-objects:b12n4nn4",
+      "spots": [
+        {
+          "at": [15745, 20428],
+          "yaw": 0.4,
+          "scale": 0.7
+        },
+        {
+          "at": [15862, 20470],
+          "yaw": 2.2,
+          "scale": 0.7
+        },
+        {
+          "at": [15800, 20368],
+          "yaw": 1.1,
+          "scale": 0.7
+        },
+        {
+          "at": [15925, 20395],
+          "yaw": 2.9,
+          "scale": 0.7
+        },
+        {
+          "at": [15720, 20540],
+          "yaw": 1.8,
+          "scale": 0.7
+        },
+        {
+          "at": [15830, 20590],
+          "yaw": 0.7,
+          "scale": 0.7
+        },
+        {
+          "at": [15950, 20555],
+          "yaw": 2.5,
+          "scale": 0.7
+        },
+        {
+          "at": [15780, 20450],
+          "yaw": 1.4,
+          "scale": 0.7
+        }
+      ]
+    }
+  ],
+  "after": ["frvill01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:tanned-bracers"
+      },
+      {
+        "item": "stock-gameplay:chainmail-belt"
+      },
+      {
+        "item": "stock-gameplay:militia-sabatons"
+      },
+      {
+        "item": "stock-gameplay:homespun-mantle"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00005"
+}

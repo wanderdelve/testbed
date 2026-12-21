@@ -1,0 +1,28 @@
+{
+  "id": "spfthtrg",
+  "area": "afthtrg0",
+  "notes": "Trogs coming down from the foothills.",
+  "spawns": [
+    {
+      "density": 22,
+      "respawn": 120,
+      "creature": "stock-gameplay:trog-basher",
+      "levels": [8, 10],
+      "wander": 20
+    },
+    {
+      "density": 14,
+      "respawn": 120,
+      "creature": "stock-gameplay:trog-rockthrower",
+      "levels": [8, 10],
+      "wander": 20
+    },
+    {
+      "density": 4,
+      "respawn": 120,
+      "creature": "stock-gameplay:trog-earthcaller",
+      "levels": [10, 10],
+      "wander": 20
+    }
+  ]
+}

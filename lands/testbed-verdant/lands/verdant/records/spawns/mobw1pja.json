@@ -1,0 +1,10 @@
+{
+  "id": "mobw1pja",
+  "creature": "stock-gameplay:cave-spider",
+  "at": [20384.5, null, 15661.4],
+  "yaw": 257,
+  "levels": [9, 10],
+  "respawn": 180,
+  "wander": 30,
+  "spawnArea": "swild092"
+}

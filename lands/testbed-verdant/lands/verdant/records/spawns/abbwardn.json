@@ -1,0 +1,11 @@
+{
+  "id": "abbwardn",
+  "npc": "keeper01",
+  "name": "Keeper Bryce Tallow",
+  "levels": 10,
+  "at": [13196, 28, 12984],
+  "yaw": 270,
+  "wander": 0,
+  "title": "Warden",
+  "dialogue": "abbwardn"
+}

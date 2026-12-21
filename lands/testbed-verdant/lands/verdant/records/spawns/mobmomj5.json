@@ -1,0 +1,10 @@
+{
+  "id": "mobmomj5",
+  "creature": "stock-gameplay:boar",
+  "at": [15150, null, 19030],
+  "yaw": 59,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "splowbor"
+}

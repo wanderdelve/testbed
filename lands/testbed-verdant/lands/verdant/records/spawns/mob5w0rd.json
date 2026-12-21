@@ -1,0 +1,10 @@
+{
+  "id": "mob5w0rd",
+  "creature": "stock-gameplay:kobold-spearman",
+  "at": [13884.9, null, 13596.4],
+  "yaw": 98,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spmouth0"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "lkmessgr",
+  "npc": "townfolk",
+  "wander": 0,
+  "name": "Lise Gannet",
+  "title": "Saltwick Messenger",
+  "dialogue": "lkmessgr",
+  "lean": "feminine",
+  "at": [15985, 19.4, 16938],
+  "yaw": 90,
+  "levels": 10,
+  "respawn": 300
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lksmith0",
+  "npc": "townfolk",
+  "wander": 0,
+  "vendor": {
+    "sells": ["stock-gameplay:smithing-hammer", "stock-gameplay:mining-pick", "stock-gameplay:ringmail-coif", "stock-gameplay:ringmail-spaulders", "stock-gameplay:ringmail-gloves", "stock-gameplay:ringmail-leggings", "stock-gameplay:battered-helm", "stock-gameplay:battered-pauldrons", "stock-gameplay:battered-breastplate", "stock-gameplay:battered-vambraces", "stock-gameplay:battered-gauntlets", "stock-gameplay:battered-girdle", "stock-gameplay:battered-legplates", "stock-gameplay:battered-sabatons", "stock-gameplay:plank-buckler", "stock-gameplay:militia-shield", "stock-gameplay:worn-shortsword", "stock-gameplay:worn-hatchet", "stock-gameplay:worn-cudgel", "stock-gameplay:worn-greatsword", "stock-gameplay:worn-sledge", "stock-gameplay:felling-axe", "stock-gameplay:broadsword", "stock-gameplay:bearded-axe", "stock-gameplay:flanged-mace"]
+  },
+  "trains": {
+    "profession": "blacksmithing",
+    "upTo": "Journeyman"
+  },
+  "name": "Garrick Hale",
+  "title": "Blacksmith",
+  "dialogue": "lksmith0",
+  "at": [16096, 17.21, 16859],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300
+}

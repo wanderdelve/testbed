@@ -1,0 +1,9 @@
+{
+  "id": "venison1",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "name": "Haunch of Venison",
+  "icon": "meat",
+  "description": "Good meat for Bess's stew."
+}

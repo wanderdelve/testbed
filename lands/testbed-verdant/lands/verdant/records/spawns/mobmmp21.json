@@ -1,0 +1,10 @@
+{
+  "id": "mobmmp21",
+  "creature": "stock-gameplay:boar",
+  "at": [14850, null, 18890],
+  "yaw": 289,
+  "levels": [6, 7],
+  "respawn": 120,
+  "wander": 40,
+  "spawnArea": "splowbor"
+}

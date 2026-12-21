@@ -1,0 +1,14 @@
+{
+  "id": "slab76jm",
+  "at": [20218, 68.47, 16346],
+  "turn": [90, -90, 0],
+  "outline": [
+    [0, 0],
+    [34, 0],
+    [34, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru051"
+}

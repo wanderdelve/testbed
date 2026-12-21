@@ -1,0 +1,14 @@
+{
+  "id": "slab6phq",
+  "at": [16538.19, 3, 20532.62],
+  "turn": [40, -90, 0],
+  "outline": [
+    [0, 0],
+    [1, 0],
+    [1, 11],
+    [0, 11]
+  ],
+  "thickness": 1,
+  "surface": "logs",
+  "template": "bstru089"
+}

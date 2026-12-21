@@ -1,0 +1,35 @@
+{
+  "id": "udopen01",
+  "name": "The Open Barrow",
+  "level": 6,
+  "zone": "brackenv",
+  "giver": "lkpriest",
+  "text": {
+    "offer": "The old barrows were sealed with a door stone, and the rites say the stone falls outward only when the dead push it. Go to the Ashby barrow, north-west of here in the fields, and look at its door stone. Tell me which way it fell.",
+    "summary": "Examine the door stone of the Ashby barrow.",
+    "waiting": "Which way did it fall?",
+    "done": "Outward. Then they were called, and they came out on their own feet. 'What is buried keeps, until it is called.' Someone is calling."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "obj0v5xu",
+      "text": "Door stone examined",
+      "time": 3,
+      "mapAreas": ["abarrw00"]
+    }
+  ],
+  "requiredLevel": 5,
+  "rewards": {
+    "choice": [
+      {
+        "item": "stock-gameplay:hide-belt"
+      },
+      {
+        "item": "stock-gameplay:ringmail-boots"
+      }
+    ],
+    "xpScale": 0.49
+  },
+  "hub": "hub00002"
+}

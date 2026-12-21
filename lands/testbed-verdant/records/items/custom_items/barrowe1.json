@@ -1,0 +1,9 @@
+{
+  "id": "barrowe1",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "name": "Pouch of Barrow Earth",
+  "icon": "powder",
+  "description": "Dark earth from the Southwood barrow. It is cold, and stays cold."
+}

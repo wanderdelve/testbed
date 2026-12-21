@@ -1,0 +1,11 @@
+{
+  "id": "whshep00",
+  "npc": "villkid0",
+  "wander": 10,
+  "name": "Wat",
+  "title": "Shepherd",
+  "at": [12440, 19.5, 17090],
+  "yaw": 270,
+  "levels": 1,
+  "respawn": 300
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mobsumyu",
+  "creature": "stock-gameplay:stag",
+  "at": [12944.2, null, 15082.7],
+  "yaw": 105,
+  "levels": [4, 5],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild082"
+}

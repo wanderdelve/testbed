@@ -1,0 +1,11 @@
+{
+  "id": "lkkid002",
+  "npc": "villkid0",
+  "wander": 20,
+  "name": "Hob",
+  "lean": "masculine",
+  "at": [16008, 19.5, 16930],
+  "yaw": 0,
+  "levels": 1,
+  "respawn": 300
+}

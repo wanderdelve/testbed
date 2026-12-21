@@ -1,0 +1,10 @@
+{
+  "id": "mobx6afx",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [11397.9, 23.6, 14484.2],
+  "yaw": 263,
+  "levels": [5, 6],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "sphillgp"
+}

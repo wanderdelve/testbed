@@ -1,0 +1,10 @@
+{
+  "id": "moboz4bf",
+  "creature": "stock-gameplay:amphen-hunter",
+  "at": [16871.4, null, 16031.1],
+  "yaw": 328,
+  "levels": [5, 7],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "splkshor"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "sphillgp",
+  "area": "ahillgp0",
+  "notes": "Hill gap bandits, raiding Ashby and Westhill.",
+  "spawns": [
+    {
+      "density": 18,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-raider",
+      "levels": [5, 6],
+      "wander": 20
+    },
+    {
+      "density": 8,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-thief",
+      "levels": [4, 5],
+      "wander": 20
+    },
+    {
+      "density": 8,
+      "respawn": 120,
+      "creature": "stock-gameplay:bandit-archer",
+      "levels": [5, 6],
+      "wander": 20
+    }
+  ]
+}

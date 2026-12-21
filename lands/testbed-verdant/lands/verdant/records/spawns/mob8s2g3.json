@@ -1,0 +1,10 @@
+{
+  "id": "mob8s2g3",
+  "creature": "stock-gameplay:wolf",
+  "at": [21416.7, null, 18310.9],
+  "yaw": 91,
+  "levels": [8, 9],
+  "respawn": 180,
+  "wander": 40,
+  "spawnArea": "swild160"
+}

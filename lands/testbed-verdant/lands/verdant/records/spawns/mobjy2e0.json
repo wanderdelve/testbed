@@ -1,0 +1,10 @@
+{
+  "id": "mobjy2e0",
+  "creature": "stock-gameplay:bandit-archer",
+  "at": [19898.6, 49.7, 18429.6],
+  "yaw": 232,
+  "levels": [8, 9],
+  "respawn": 120,
+  "wander": 20,
+  "spawnArea": "spbdcamp"
+}

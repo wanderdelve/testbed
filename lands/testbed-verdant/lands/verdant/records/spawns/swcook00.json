@@ -1,0 +1,20 @@
+{
+  "id": "swcook00",
+  "npc": "farmfolk",
+  "wander": 0,
+  "name": "Mother Dorrit",
+  "title": "Cook",
+  "dialogue": "swcook00",
+  "lean": "feminine",
+  "at": [17700, 12.01, 20220],
+  "yaw": 180,
+  "levels": 10,
+  "respawn": 300,
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:well-water", "stock-gameplay:smoked-sausage", "stock-gameplay:mint-tea", "stock-gameplay:mild-spices", "stock-gameplay:salt", "stock-gameplay:cooking-oil", "stock-gameplay:flour"]
+  },
+  "trains": {
+    "profession": "cooking",
+    "upTo": "Journeyman"
+  }
+}

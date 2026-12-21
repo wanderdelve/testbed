@@ -1,0 +1,19 @@
+{
+  "id": "abbskinr",
+  "npc": "keeper01",
+  "wander": 0,
+  "vendor": {
+    "sells": ["stock-gameplay:skinning-knife", "stock-gameplay:salt"]
+  },
+  "trains": {
+    "profession": "skinning",
+    "upTo": "Journeyman"
+  },
+  "name": "Keeper Edda Thorne",
+  "title": "Skinner",
+  "dialogue": "abbskinr",
+  "at": [13264, 28, 12940],
+  "yaw": 270,
+  "levels": 10,
+  "respawn": 300
+}

@@ -1,0 +1,194 @@
+{
+  "id": "bstk0049",
+  "version": 1,
+  "name": "Burned cottage",
+  "tags": ["ruin", "burned", "house"],
+  "theme": "stock-objects:burned",
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 14,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-16, -40, 16, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-16, 0],
+          "to": [-5, 0]
+        },
+        {
+          "from": [-5, 0],
+          "to": [5, 0]
+        },
+        {
+          "from": [5, 0],
+          "to": [16, 0]
+        },
+        {
+          "from": [16, 0],
+          "to": [16, -14]
+        },
+        {
+          "from": [16, -14],
+          "to": [16, -26]
+        },
+        {
+          "from": [16, -26],
+          "to": [16, -40]
+        },
+        {
+          "from": [16, -40],
+          "to": [6, -40]
+        },
+        {
+          "from": [6, -40],
+          "to": [-6, -40]
+        },
+        {
+          "from": [-6, -40],
+          "to": [-16, -40]
+        },
+        {
+          "from": [-16, -40],
+          "to": [-16, -28]
+        },
+        {
+          "from": [-16, -28],
+          "to": [-16, -14]
+        },
+        {
+          "from": [-16, -14],
+          "to": [-16, 0]
+        }
+      ],
+      "areas": [
+        [
+          [-16, -40],
+          [16, -40],
+          [16, 0],
+          [-16, 0]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-16, 0],
+          "to": [-5, 0],
+          "height": 6
+        },
+        {
+          "from": [-5, 0],
+          "to": [5, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 11,
+              "along": 1
+            }
+          ],
+          "height": 12
+        },
+        {
+          "from": [5, 0],
+          "to": [16, 0],
+          "height": 9
+        },
+        {
+          "from": [16, 0],
+          "to": [16, -14],
+          "height": 4
+        },
+        {
+          "from": [16, -14],
+          "to": [16, -26],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 4
+            }
+          ],
+          "height": 11
+        },
+        {
+          "from": [16, -26],
+          "to": [16, -40],
+          "height": 13
+        },
+        {
+          "from": [16, -40],
+          "to": [6, -40],
+          "height": 15
+        },
+        {
+          "from": [6, -40],
+          "to": [-6, -40],
+          "height": 22
+        },
+        {
+          "from": [-6, -40],
+          "to": [-16, -40],
+          "height": 16
+        },
+        {
+          "from": [-16, -40],
+          "to": [-16, -28],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 4
+            }
+          ],
+          "height": 12
+        },
+        {
+          "from": [-16, -28],
+          "to": [-16, -14],
+          "height": 8
+        },
+        {
+          "from": [-16, -14],
+          "to": [-16, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 5
+            }
+          ],
+          "height": 11
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:b1ojx1wn",
+          "at": [0, -37.6],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [6.8, 2.8]
+          },
+          "height": 14
+        }
+      ],
+      "lights": []
+    }
+  ],
+  "roofs": [],
+  "collection": "xjiqpk90"
+}

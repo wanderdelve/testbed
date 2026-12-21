@@ -1,0 +1,9 @@
+{
+  "id": "lkwatch2",
+  "npc": "watchmn0",
+  "wander": 0,
+  "at": [15880, 18.4, 16930],
+  "yaw": 300,
+  "levels": 13,
+  "respawn": 300
+}

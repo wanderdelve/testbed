@@ -1,0 +1,20 @@
+{
+  "style": "mine",
+  "width": 18,
+  "length": 64,
+  "slope": "down",
+  "id": "e1",
+  "net": "old-mine",
+  "yaw": 180,
+  "mouth": [14000, 99.5, 13330],
+  "carved": {
+    "style": "mine",
+    "width": 18,
+    "length": 64,
+    "slope": "down",
+    "id": "e1",
+    "net": "old-mine",
+    "yaw": 180,
+    "mouth": [14000, 99.5, 13330]
+  }
+}

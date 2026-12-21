@@ -1,0 +1,10 @@
+{
+  "id": "mobtlcrp",
+  "creature": "stock-gameplay:stag",
+  "at": [17158.3, null, 19102.1],
+  "yaw": 355,
+  "levels": [7, 10],
+  "respawn": 180,
+  "wander": 50,
+  "spawnArea": "swild187"
+}

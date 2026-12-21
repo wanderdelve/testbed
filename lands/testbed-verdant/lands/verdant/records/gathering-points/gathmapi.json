@@ -1,0 +1,7 @@
+{
+  "id": "gathmapi",
+  "profession": "mining",
+  "at": [11357.6, 12585.5],
+  "nodes": ["copper-vein", "tin-vein"],
+  "filled": true
+}

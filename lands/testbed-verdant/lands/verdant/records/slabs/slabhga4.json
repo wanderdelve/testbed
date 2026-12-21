@@ -1,0 +1,14 @@
+{
+  "id": "slabhga4",
+  "at": [15997, 19.11, 16902],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [1, 0],
+    [1, 8],
+    [0, 8]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "template": "bstru067"
+}
