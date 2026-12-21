@@ -1,0 +1,13 @@
+{
+  "id": "slabqbnz",
+  "at": [511, 63.96, 723],
+  "turn": [-90, -30, 0],
+  "outline": [
+    [21, 24.25],
+    [0, 0],
+    [42, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru054"
+}

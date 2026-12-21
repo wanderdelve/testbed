@@ -1,0 +1,14 @@
+{
+  "id": "slab36i1",
+  "at": [-171, 50.1, 1203],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [6, 0],
+    [6, 62.6],
+    [0, 62.6]
+  ],
+  "thickness": 0.2,
+  "surface": "flagstones",
+  "template": "bstru066"
+}

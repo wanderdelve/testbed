@@ -1,0 +1,14 @@
+{
+  "id": "slab11v1",
+  "at": [256, 50, 792],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [39, 0],
+    [64, 0],
+    [64, 10],
+    [39, 10]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru051"
+}

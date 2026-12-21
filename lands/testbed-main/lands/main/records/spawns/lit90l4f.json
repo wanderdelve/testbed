@@ -1,0 +1,17 @@
+{
+  "id": "lit90l4f",
+  "at": [251.9, 50, 92.8],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [251.9, 92.8],
+      [206.6, 146.5],
+      [185, 114.5],
+      [219.7, 76.6]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:cow",
+  "respawn": 30
+}

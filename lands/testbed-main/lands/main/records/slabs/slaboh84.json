@@ -1,0 +1,14 @@
+{
+  "id": "slaboh84",
+  "at": [-125.75, 55, 889.1],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [3, 0],
+    [3, 3],
+    [0, 3]
+  ],
+  "thickness": 0.4,
+  "surface": "stone",
+  "template": "bstru035"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "tbuse001",
+  "name": "Use: an object, instantly",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "text": {
+    "offer": "Use objective, instant. It glows only while you're on this, and is gone for you for 2 minutes once used.",
+    "summary": "Click the glowing stump just south-east of the spawn.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "tblever1",
+      "text": "Pull the stump to the east"
+    }
+  ],
+  "notes": "Use objective, instant. It glows only while you're on this, and is gone for you for 2 minutes once used."
+}

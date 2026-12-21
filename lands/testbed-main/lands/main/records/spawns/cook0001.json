@@ -1,0 +1,14 @@
+{
+  "id": "cook0001",
+  "npc": "villager",
+  "name": "Cook Hennet",
+  "levels": 10,
+  "at": [-157, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Cooking Trainer",
+  "trains": {
+    "profession": "cooking",
+    "upTo": "Journeyman"
+  }
+}

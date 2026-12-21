@@ -1,0 +1,16 @@
+{
+  "id": "slabqiyo",
+  "kind": "stairs",
+  "at": [-4, 64, 730],
+  "turn": [0, -42.88, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 19.11],
+    [0, 19.11]
+  ],
+  "thickness": 1,
+  "surface": "floorboards",
+  "steps": 22,
+  "template": "bstru049"
+}

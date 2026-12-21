@@ -1,0 +1,14 @@
+{
+  "id": "slab322e",
+  "at": [169, 71, 1024],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [14, 0],
+    [14, 3.5],
+    [0, 3.5]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru057"
+}

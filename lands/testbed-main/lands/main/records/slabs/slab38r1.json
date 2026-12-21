@@ -1,0 +1,17 @@
+{
+  "id": "slab38r1",
+  "at": [-409, 51, 1202],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [2, 0],
+    [2, 18],
+    [0, 18]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#b8b2a6",
+    "preset": "marble"
+  },
+  "template": "bstru064"
+}

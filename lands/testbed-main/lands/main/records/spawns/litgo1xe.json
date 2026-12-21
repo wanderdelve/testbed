@@ -1,0 +1,17 @@
+{
+  "id": "litgo1xe",
+  "at": [315.6, 50, 112.6],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [315.6, 112.6],
+      [296.0, 148.1],
+      [246.1, 100.7],
+      [293.8, 74.8]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:chicken",
+  "respawn": 30
+}

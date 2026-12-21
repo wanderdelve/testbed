@@ -1,0 +1,14 @@
+{
+  "id": "slabpvik",
+  "at": [-517.3, 49, 1519.7],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [0.6, 0],
+    [0.6, 5.4],
+    [0, 5.4]
+  ],
+  "thickness": 0.6,
+  "surface": "logs",
+  "template": "bstru095"
+}

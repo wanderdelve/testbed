@@ -1,0 +1,14 @@
+{
+  "id": "slabijtc",
+  "at": [-447, 51.01, 541],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [30, 0],
+    [30, 38],
+    [0, 38]
+  ],
+  "thickness": 0.5,
+  "surface": "floorboards",
+  "template": "bstru020"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "slabtf7r",
+  "at": [44, 51, 880],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [24, 0],
+    [24, 13],
+    [12, 20.5],
+    [0, 13]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "template": "bstru037"
+}

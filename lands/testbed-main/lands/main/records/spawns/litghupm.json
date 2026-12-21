@@ -1,0 +1,17 @@
+{
+  "id": "litghupm",
+  "at": [312.7, 50, 60.8],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [312.7, 60.8],
+      [255.1, 106.1],
+      [225.1, 67.7],
+      [260.4, 45]
+    ],
+    "loop": true
+  },
+  "npc": "villager",
+  "name": "Lamplighter"
+}

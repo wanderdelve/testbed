@@ -1,0 +1,22 @@
+{
+  "id": "tbcrumb1",
+  "name": "Breadcrumb to Bram",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "turnIn": "bram0001",
+  "breadcrumbFor": "tbbram01",
+  "text": {
+    "offer": "A breadcrumb. It stops being offered once you've taken the quest it leads to.",
+    "summary": "Go see Bram.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "bram0001"
+    }
+  ],
+  "notes": "A breadcrumb. It stops being offered once you've taken the quest it leads to."
+}

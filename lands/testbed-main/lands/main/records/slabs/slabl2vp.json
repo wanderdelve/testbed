@@ -1,0 +1,14 @@
+{
+  "id": "slabl2vp",
+  "at": [-303, 66, 581],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [25.5, 0],
+    [25.5, 14],
+    [0, 14]
+  ],
+  "thickness": 1,
+  "surface": "plaster",
+  "template": "bstru021"
+}

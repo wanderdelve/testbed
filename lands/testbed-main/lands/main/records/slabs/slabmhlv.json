@@ -1,0 +1,14 @@
+{
+  "id": "slabmhlv",
+  "at": [-328, 86, 1033.37],
+  "turn": [45, -90, 0],
+  "outline": [
+    [0, 0],
+    [13.25, 0],
+    [13.25, 12],
+    [0, 12]
+  ],
+  "thickness": 1.5,
+  "surface": "plaster",
+  "template": "bstru044"
+}

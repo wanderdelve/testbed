@@ -1,0 +1,17 @@
+{
+  "id": "slabo5fd",
+  "at": [137.2, 50.15, 898],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [45.6, 0],
+    [45.6, 22.8],
+    [0, 22.8]
+  ],
+  "thickness": 0.3,
+  "surface": {
+    "color": "#5a4430",
+    "pattern": "mud"
+  },
+  "template": "bstru038"
+}

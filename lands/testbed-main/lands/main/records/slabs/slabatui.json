@@ -1,0 +1,14 @@
+{
+  "id": "slabatui",
+  "at": [-385.2, 49, 1326.8],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [2.4, 0],
+    [2.4, 16],
+    [0, 16]
+  ],
+  "thickness": 2.4,
+  "surface": "logs",
+  "template": "bstru080"
+}

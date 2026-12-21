@@ -1,0 +1,354 @@
+{
+  "id": "bstk0050",
+  "version": 1,
+  "name": "Burned town house",
+  "tags": ["ruin", "burned", "house", "town"],
+  "theme": "stock-objects:burned-brick",
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 13,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-16, -44, 16, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-16, 0],
+          "to": [-8, 0]
+        },
+        {
+          "from": [-8, 0],
+          "to": [0, 0]
+        },
+        {
+          "from": [0, 0],
+          "to": [9, 0]
+        },
+        {
+          "from": [9, 0],
+          "to": [16, 0]
+        },
+        {
+          "from": [16, 0],
+          "to": [16, -12]
+        },
+        {
+          "from": [16, -12],
+          "to": [16, -24]
+        },
+        {
+          "from": [16, -24],
+          "to": [16, -44]
+        },
+        {
+          "from": [16, -44],
+          "to": [-16, -44]
+        },
+        {
+          "from": [-16, -44],
+          "to": [-16, -28]
+        },
+        {
+          "from": [-16, -28],
+          "to": [-16, 0]
+        }
+      ],
+      "areas": [
+        [
+          [-16, -44],
+          [16, -44],
+          [16, 0],
+          [-16, 0]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-16, 0],
+          "to": [-8, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 3
+            }
+          ],
+          "height": 12
+        },
+        {
+          "from": [-8, 0],
+          "to": [0, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 11,
+              "along": 0
+            }
+          ],
+          "height": 13
+        },
+        {
+          "from": [0, 0],
+          "to": [9, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 4
+            }
+          ],
+          "height": 11
+        },
+        {
+          "from": [9, 0],
+          "to": [16, 0],
+          "height": 8
+        },
+        {
+          "from": [16, 0],
+          "to": [16, -12],
+          "height": 9
+        },
+        {
+          "from": [16, -12],
+          "to": [16, -24],
+          "height": 12
+        },
+        {
+          "from": [16, -24],
+          "to": [16, -44],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 8
+            }
+          ],
+          "height": 13
+        },
+        {
+          "from": [16, -44],
+          "to": [-16, -44],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 6
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 22
+            }
+          ],
+          "height": 13
+        },
+        {
+          "from": [-16, -44],
+          "to": [-16, -28],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 8
+            }
+          ],
+          "height": 13
+        },
+        {
+          "from": [-16, -28],
+          "to": [-16, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 7,
+              "sill": 3,
+              "height": 8,
+              "glass": false,
+              "along": 4.5
+            },
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 16
+            }
+          ],
+          "height": 12
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:b1b2tcrz",
+          "at": [-6, -41.5],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [4, 3]
+          },
+          "height": 4.3
+        }
+      ],
+      "lights": []
+    },
+    {
+      "id": "upper",
+      "y": 14,
+      "thickness": 1,
+      "height": 14,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-16, -44, 16, -29]
+        },
+        {
+          "op": "cut",
+          "rect": [-16, -31, -9, -29]
+        },
+        {
+          "op": "cut",
+          "rect": [-3, -32, 4, -29]
+        }
+      ],
+      "lines": [
+        {
+          "from": [16, -44],
+          "to": [6, -44]
+        },
+        {
+          "from": [6, -44],
+          "to": [-6, -44]
+        },
+        {
+          "from": [-6, -44],
+          "to": [-16, -44]
+        },
+        {
+          "from": [16, -29],
+          "to": [16, -36]
+        },
+        {
+          "from": [16, -36],
+          "to": [16, -44]
+        },
+        {
+          "from": [-16, -44],
+          "to": [-16, -36]
+        },
+        {
+          "from": [-16, -36],
+          "to": [-16, -31]
+        }
+      ],
+      "areas": [
+        [
+          [-16, -44],
+          [16, -44],
+          [16, -29],
+          [4, -29],
+          [4, -32],
+          [-3, -32],
+          [-3, -29],
+          [-9, -29],
+          [-9, -31],
+          [-16, -31]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [16, -44],
+          "to": [6, -44],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 3
+            }
+          ],
+          "height": 14
+        },
+        {
+          "from": [6, -44],
+          "to": [-6, -44],
+          "height": 22
+        },
+        {
+          "from": [-6, -44],
+          "to": [-16, -44],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": false,
+              "along": 3
+            }
+          ],
+          "height": 10
+        },
+        {
+          "from": [16, -29],
+          "to": [16, -36],
+          "height": 5
+        },
+        {
+          "from": [16, -36],
+          "to": [16, -44],
+          "height": 12
+        },
+        {
+          "from": [-16, -44],
+          "to": [-16, -36],
+          "height": 11
+        },
+        {
+          "from": [-16, -36],
+          "to": [-16, -31],
+          "height": 4
+        }
+      ],
+      "lights": []
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "ground",
+      "upper": "upper",
+      "foot": [12, -11],
+      "head": [12, -29],
+      "width": 5
+    }
+  ],
+  "roofs": [],
+  "collection": "xjiqpk90"
+}

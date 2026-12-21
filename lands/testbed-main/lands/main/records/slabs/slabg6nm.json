@@ -1,0 +1,16 @@
+{
+  "id": "slabg6nm",
+  "kind": "stairs",
+  "at": [-584, 51, 1200],
+  "turn": [-180, -45, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 22.63],
+    [0, 22.63]
+  ],
+  "thickness": 1,
+  "surface": "stone",
+  "steps": 27,
+  "template": "bstru062"
+}

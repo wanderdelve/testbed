@@ -1,0 +1,14 @@
+{
+  "id": "slabeo0j",
+  "at": [-409, 68, 793],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [50, 0],
+    [50, 14],
+    [0, 14]
+  ],
+  "thickness": 1,
+  "surface": "stoneBlocks",
+  "template": "bstru030"
+}

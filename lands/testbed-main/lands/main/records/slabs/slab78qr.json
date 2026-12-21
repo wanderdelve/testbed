@@ -1,0 +1,14 @@
+{
+  "id": "slab78qr",
+  "at": [63.5, 51, 1188],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [1, 0],
+    [1, 9],
+    [0, 9]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "template": "bstru069"
+}

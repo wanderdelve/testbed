@@ -1,0 +1,14 @@
+{
+  "id": "engi0001",
+  "npc": "villager",
+  "name": "Tinker Wendle",
+  "levels": 10,
+  "at": [-133, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Engineering Trainer",
+  "trains": {
+    "profession": "engineering",
+    "upTo": "Journeyman"
+  }
+}

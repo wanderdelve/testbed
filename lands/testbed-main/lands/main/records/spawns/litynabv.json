@@ -1,0 +1,17 @@
+{
+  "id": "litynabv",
+  "at": [238.0, 50, 132.6],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [238.0, 132.6],
+      [212.6, 163.7],
+      [185, 120.3],
+      [207.1, 97.1]
+    ],
+    "loop": true
+  },
+  "npc": "villager",
+  "name": "Lamplighter"
+}

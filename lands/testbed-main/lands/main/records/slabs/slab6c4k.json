@@ -1,0 +1,13 @@
+{
+  "id": "slab6c4k",
+  "at": [464, 109.11, 904],
+  "turn": [180, -40, 0],
+  "outline": [
+    [0, 0],
+    [-16, 20.89],
+    [-32, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru041"
+}

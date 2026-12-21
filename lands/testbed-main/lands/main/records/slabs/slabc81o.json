@@ -1,0 +1,16 @@
+{
+  "id": "slabc81o",
+  "kind": "stairs",
+  "at": [-17, 65, 909],
+  "turn": [-90, -45, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 19.8],
+    [0, 19.8]
+  ],
+  "thickness": 1,
+  "surface": "floorboards",
+  "steps": 23,
+  "template": "bstru036"
+}

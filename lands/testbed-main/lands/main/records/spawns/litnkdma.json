@@ -1,0 +1,17 @@
+{
+  "id": "litnkdma",
+  "at": [255.3, 50, 103.4],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [255.3, 103.4],
+      [243.4, 158.4],
+      [185.8, 117.7],
+      [222.3, 71.9]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:chicken",
+  "respawn": 30
+}

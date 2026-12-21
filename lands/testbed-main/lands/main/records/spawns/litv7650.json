@@ -1,0 +1,17 @@
+{
+  "id": "litv7650",
+  "at": [316.6, 50, 62.2],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [316.6, 62.2],
+      [264.4, 123.9],
+      [211.8, 83.9],
+      [268.7, 45]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:cow",
+  "respawn": 30
+}

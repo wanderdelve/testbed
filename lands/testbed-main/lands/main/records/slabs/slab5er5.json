@@ -1,0 +1,14 @@
+{
+  "id": "slab5er5",
+  "at": [199.5, 66, 734],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [16, 0],
+    [16, 3],
+    [0, 3]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru051"
+}

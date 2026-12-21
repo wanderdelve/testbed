@@ -1,0 +1,21 @@
+{
+  "id": "tbtalk01",
+  "name": "Talk: another NPC",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "turnIn": "bram0001",
+  "text": {
+    "offer": "Talk objective, handed in to a different NPC.",
+    "summary": "Speak with Scout Bram.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "bram0001"
+    }
+  ],
+  "notes": "Talk objective, handed in to a different NPC."
+}

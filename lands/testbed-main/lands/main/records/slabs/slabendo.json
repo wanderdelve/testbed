@@ -1,0 +1,14 @@
+{
+  "id": "slabendo",
+  "at": [50.5, 64.37, 1177.5],
+  "turn": [180, -18, 0],
+  "outline": [
+    [0, 0],
+    [-27, 0],
+    [-27, -13.67],
+    [0, -13.67]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru069"
+}

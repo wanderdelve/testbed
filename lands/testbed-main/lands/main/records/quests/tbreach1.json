@@ -1,0 +1,20 @@
+{
+  "id": "tbreach1",
+  "name": "Reach: an area",
+  "level": 1,
+  "giver": "elsa0001",
+  "text": {
+    "offer": "Reach objective. It counts when you walk into the area 800 ft north.",
+    "summary": "Walk 800 ft north.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "reach": "areafar1",
+      "text": "Reach the far marker"
+    }
+  ],
+  "notes": "Reach objective. It counts when you walk into the area 800 ft north."
+}

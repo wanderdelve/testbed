@@ -1,0 +1,13 @@
+{
+  "id": "slabkogu",
+  "at": [-434, 88.46, 724],
+  "turn": [90, -32, 0],
+  "outline": [
+    [0, 0],
+    [-36, 42.45],
+    [-72, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru030"
+}

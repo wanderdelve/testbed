@@ -1,0 +1,15 @@
+{
+  "id": "slabyl0c",
+  "at": [16, 68, 648],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [0, 0],
+    [48, 0],
+    [48, 17],
+    [24, 37.14],
+    [0, 17]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru024"
+}

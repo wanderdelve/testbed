@@ -1,0 +1,22 @@
+{
+  "id": "slabie01",
+  "at": [-512, 51, 572],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [8, 0],
+    [8, 4],
+    [0, 4]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#8c8a84",
+    "tile": {
+      "image": "bistone0",
+      "every": 4,
+      "jitter": 0.15
+    },
+    "palette": ["#8c8a84", "#8a6a44"]
+  },
+  "template": "bstru018"
+}

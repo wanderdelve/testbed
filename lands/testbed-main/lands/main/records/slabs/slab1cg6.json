@@ -1,0 +1,14 @@
+{
+  "id": "slab1cg6",
+  "at": [134, 61.62, 876],
+  "turn": [0, -28, 0],
+  "outline": [
+    [0, 0],
+    [52, 0],
+    [52, 13.59],
+    [0, 13.59]
+  ],
+  "thickness": 0.6,
+  "surface": "thatch",
+  "template": "bstru038"
+}

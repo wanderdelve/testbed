@@ -1,0 +1,13 @@
+{
+  "id": "slabmak3",
+  "at": [147.5, 62, 1196.76],
+  "turn": [-135, -34.83, 0],
+  "outline": [
+    [0, 0],
+    [9.53, 0],
+    [4.77, 14.01]
+  ],
+  "thickness": 0.5,
+  "surface": "shingles",
+  "template": "bstru070"
+}

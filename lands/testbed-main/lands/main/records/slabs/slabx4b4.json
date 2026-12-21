@@ -1,0 +1,17 @@
+{
+  "id": "slabx4b4",
+  "at": [69.5, 51.02, 729.5],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [57.5, 0],
+    [57.5, 18.5],
+    [0, 18.5]
+  ],
+  "thickness": 0.3,
+  "surface": {
+    "color": "#c8b060",
+    "preset": "thatch"
+  },
+  "template": "bstru050"
+}

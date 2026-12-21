@@ -1,0 +1,13 @@
+{
+  "id": "slaba7p4",
+  "at": [78.5, 118.15, 577.5],
+  "turn": [180, -50, 0],
+  "outline": [
+    [0, 0],
+    [-17.5, 27.23],
+    [-35, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru024"
+}

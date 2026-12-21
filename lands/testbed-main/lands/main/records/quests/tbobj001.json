@@ -1,0 +1,31 @@
+{
+  "id": "tbobj001",
+  "name": "Bring: from objects",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "text": {
+    "offer": "Items from any boulder in an area, 2 seconds to search. A boulder comes back for you after 60 seconds, where the stumps stay gone until their quests are over.",
+    "summary": "Search the glowing boulders south of the spawn.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "stock-gameplay:junk-cracked-rune-stone",
+      "count": 2,
+      "text": "Rune stones",
+      "drops": [
+        {
+          "objectKind": "stock-objects:b10n40qu",
+          "area": "arearock",
+          "chance": 1,
+          "time": 2
+        }
+      ]
+    }
+  ],
+  "notes": "Items from any boulder in an area, 2 seconds to search. A boulder comes back for you after 60 seconds, where the stumps stay gone until their quests are over.",
+  "objectsReturn": 60
+}

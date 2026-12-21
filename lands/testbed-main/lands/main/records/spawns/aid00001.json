@@ -1,0 +1,14 @@
+{
+  "id": "aid00001",
+  "npc": "villager",
+  "name": "Medic Halloran",
+  "levels": 10,
+  "at": [-85, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "First Aid Trainer",
+  "trains": {
+    "profession": "first-aid",
+    "upTo": "Journeyman"
+  }
+}

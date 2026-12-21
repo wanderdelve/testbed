@@ -1,0 +1,13 @@
+{
+  "id": "slabiyya",
+  "at": [78.5, 118.15, 542.5],
+  "turn": [0, -50, 0],
+  "outline": [
+    [0, 0],
+    [35, 0],
+    [17.5, 27.23]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru024"
+}

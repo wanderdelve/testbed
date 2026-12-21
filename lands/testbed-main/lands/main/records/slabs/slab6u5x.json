@@ -1,0 +1,14 @@
+{
+  "id": "slab6u5x",
+  "at": [-318.63, 86, 1024],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [13.26, 0],
+    [13.26, 12],
+    [0, 12]
+  ],
+  "thickness": 1.5,
+  "surface": "plaster",
+  "template": "bstru044"
+}

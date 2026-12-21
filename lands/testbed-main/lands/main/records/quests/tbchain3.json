@@ -1,0 +1,20 @@
+{
+  "id": "tbchain3",
+  "name": "Chain 3 of 3",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "bram0001",
+  "text": {
+    "offer": "The end of the chain, given by Bram.",
+    "summary": "Kill one more wolf.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:wolf"
+    }
+  ],
+  "notes": "The end of the chain, given by Bram."
+}

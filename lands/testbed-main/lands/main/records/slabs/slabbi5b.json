@@ -1,0 +1,14 @@
+{
+  "id": "slabbi5b",
+  "at": [-44, 64, 887.72],
+  "turn": [45, -90, 0],
+  "outline": [
+    [0, 0],
+    [16.57, 0],
+    [16.57, 14],
+    [0, 14]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru036"
+}

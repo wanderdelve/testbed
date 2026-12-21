@@ -1,0 +1,17 @@
+{
+  "id": "litjc2w3",
+  "at": [345, 50, 167.3],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [345, 167.3],
+      [328.4, 203.7],
+      [284.6, 159.8],
+      [303.4, 137.2]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:sheep",
+  "respawn": 30
+}

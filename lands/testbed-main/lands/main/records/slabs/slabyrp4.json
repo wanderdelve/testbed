@@ -1,0 +1,14 @@
+{
+  "id": "slabyrp4",
+  "at": [145.6, 53, 1188.02],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [7.96, 0],
+    [7.96, 3],
+    [0, 3]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru070"
+}

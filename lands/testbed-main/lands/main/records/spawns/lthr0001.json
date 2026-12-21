@@ -1,0 +1,14 @@
+{
+  "id": "lthr0001",
+  "npc": "villager",
+  "name": "Tanner Ilse",
+  "levels": 10,
+  "at": [-109, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Leatherworking Trainer",
+  "trains": {
+    "profession": "leatherworking",
+    "upTo": "Journeyman"
+  }
+}

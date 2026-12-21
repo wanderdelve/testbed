@@ -1,0 +1,14 @@
+{
+  "id": "slabwpby",
+  "at": [256, 50, 792],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [0, 0],
+    [25, 0],
+    [25, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru051"
+}

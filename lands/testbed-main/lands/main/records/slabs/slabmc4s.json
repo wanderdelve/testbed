@@ -1,0 +1,14 @@
+{
+  "id": "slabmc4s",
+  "at": [-524, 64, 1026],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [20, 0],
+    [20, 20],
+    [0, 20]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "template": "bstru042"
+}

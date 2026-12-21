@@ -1,0 +1,17 @@
+{
+  "id": "litkcheu",
+  "at": [300.3, 50, 164.1],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [300.3, 164.1],
+      [281.5, 205],
+      [248.3, 175.7],
+      [262.0, 134.7]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:cow",
+  "respawn": 30
+}

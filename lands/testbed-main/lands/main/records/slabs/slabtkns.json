@@ -1,0 +1,17 @@
+{
+  "id": "slabtkns",
+  "at": [250, 60, 916],
+  "turn": [90, -39.81, 0],
+  "outline": [
+    [0, 0],
+    [30, 0],
+    [30, -15.62],
+    [0, -15.62]
+  ],
+  "thickness": 1,
+  "surface": {
+    "color": "#5f7f45",
+    "pattern": "grass"
+  },
+  "template": "bstru039"
+}

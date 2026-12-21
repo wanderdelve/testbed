@@ -1,0 +1,14 @@
+{
+  "id": "slabfgk0",
+  "at": [216.5, 42, 1344.5],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [1, 0],
+    [1, 11],
+    [0, 11]
+  ],
+  "thickness": 1,
+  "surface": "logs",
+  "template": "bstru089"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "slab3z1g",
+  "at": [-302.5, 135, 1043.94],
+  "turn": [-135, -40.09, 0],
+  "outline": [
+    [0, 0],
+    [7.86, 0],
+    [3.93, 12.42]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#a8423a",
+    "preset": "slateTiles"
+  },
+  "template": "bstru044"
+}

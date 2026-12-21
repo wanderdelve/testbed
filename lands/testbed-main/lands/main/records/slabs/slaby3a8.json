@@ -1,0 +1,14 @@
+{
+  "id": "slaby3a8",
+  "at": [-314, 63, 916.5],
+  "turn": [90, -90, 0],
+  "outline": [
+    [0, 0],
+    [41, 0],
+    [41, 7],
+    [0, 7]
+  ],
+  "thickness": 1.5,
+  "surface": "plaster",
+  "template": "bstru033"
+}

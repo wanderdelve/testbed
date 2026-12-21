@@ -1,0 +1,17 @@
+{
+  "id": "lit611cq",
+  "at": [340.6, 50, 191.8],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [340.6, 191.8],
+      [314.1, 205],
+      [265.5, 171.9],
+      [299.5, 135.3]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:cow",
+  "respawn": 30
+}

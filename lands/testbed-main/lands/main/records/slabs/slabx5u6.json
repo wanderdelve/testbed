@@ -1,0 +1,14 @@
+{
+  "id": "slabx5u6",
+  "at": [-3.5, 51, 1180.5],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [7, 0],
+    [7, 7],
+    [0, 7]
+  ],
+  "thickness": 1,
+  "surface": "floorboards",
+  "template": "bstru068"
+}

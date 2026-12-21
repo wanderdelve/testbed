@@ -1,0 +1,14 @@
+{
+  "id": "slabx3ah",
+  "at": [66, 74.94, 744],
+  "turn": [180, -35, 0],
+  "outline": [
+    [0, 0],
+    [-76, 0],
+    [-76, -21.97],
+    [0, -21.97]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru050"
+}

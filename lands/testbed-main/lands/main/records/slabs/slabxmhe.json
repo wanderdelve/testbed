@@ -1,0 +1,16 @@
+{
+  "id": "slabxmhe",
+  "kind": "stairs",
+  "at": [-109, 50, 922],
+  "turn": [-180, -36.87, 0],
+  "outline": [
+    [0, 0],
+    [6, 0],
+    [6, 10],
+    [0, 10]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "steps": 10,
+  "template": "bstru035"
+}

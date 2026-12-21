@@ -1,0 +1,17 @@
+{
+  "id": "slab4jpp",
+  "at": [250, 60.11, 886],
+  "turn": [90, -40, 0],
+  "outline": [
+    [0, 0],
+    [-31.5, 0],
+    [-17.5, 18.28],
+    [-14, 18.28]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#5f7f45",
+    "pattern": "grass"
+  },
+  "template": "bstru039"
+}

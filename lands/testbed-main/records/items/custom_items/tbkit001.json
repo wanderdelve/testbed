@@ -1,0 +1,8 @@
+{
+  "id": "tbkit001",
+  "name": "Sampling Kit",
+  "icon": "hammer-drop",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20
+}

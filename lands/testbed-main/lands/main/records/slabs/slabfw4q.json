@@ -1,0 +1,14 @@
+{
+  "id": "slabfw4q",
+  "at": [-423.5, 62, 1100],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [15, 0],
+    [15, 2],
+    [0, 2]
+  ],
+  "thickness": 1.5,
+  "surface": "woodgrain",
+  "template": "bstru043"
+}

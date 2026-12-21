@@ -1,0 +1,18 @@
+{
+  "id": "slab4emc",
+  "at": [-398, 67, 1234],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [0, 0],
+    [36, 0],
+    [36, 2],
+    [18, 10.4],
+    [0, 2]
+  ],
+  "thickness": 1.5,
+  "surface": {
+    "color": "#b8b2a6",
+    "preset": "marble"
+  },
+  "template": "bstru064"
+}

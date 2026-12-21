@@ -1,0 +1,17 @@
+{
+  "id": "litfpiq5",
+  "at": [235.0, 50, 128.8],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [235.0, 128.8],
+      [185, 172.3],
+      [185, 131.9],
+      [186.7, 88.1]
+    ],
+    "loop": true
+  },
+  "npc": "villager",
+  "name": "Lamplighter"
+}

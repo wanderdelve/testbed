@@ -1,0 +1,21 @@
+{
+  "id": "tbchain1",
+  "name": "Chain 1 of 3",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "next": "tbchain2",
+  "text": {
+    "offer": "A chain: finishing this offers the next one straight away.",
+    "summary": "Kill a wolf.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:wolf"
+    }
+  ],
+  "notes": "A chain: finishing this offers the next one straight away."
+}

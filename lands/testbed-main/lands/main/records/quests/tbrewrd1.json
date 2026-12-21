@@ -1,0 +1,38 @@
+{
+  "id": "tbrewrd1",
+  "name": "Rewards: fixed and a choice",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "rewards": {
+    "xp": 200,
+    "money": 500,
+    "items": [
+      {
+        "item": "stock-gameplay:oat-cake",
+        "count": 2
+      }
+    ],
+    "choice": [
+      {
+        "item": "stock-gameplay:health-potion"
+      },
+      {
+        "item": "stock-gameplay:mana-potion"
+      }
+    ]
+  },
+  "text": {
+    "offer": "Shows fixed rewards and a choice of one, paid as you hand it in.",
+    "summary": "Speak with Tove.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "tove0001"
+    }
+  ],
+  "notes": "Shows fixed rewards and a choice of one, paid as you hand it in."
+}

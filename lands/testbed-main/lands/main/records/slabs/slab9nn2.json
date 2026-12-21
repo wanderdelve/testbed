@@ -1,0 +1,14 @@
+{
+  "id": "slab9nn2",
+  "at": [169, 51, 1024],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [14, 0],
+    [14, 16],
+    [0, 16]
+  ],
+  "thickness": 1.5,
+  "surface": "packedEarth",
+  "template": "bstru057"
+}

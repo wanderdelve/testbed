@@ -1,0 +1,16 @@
+{
+  "id": "slabged3",
+  "kind": "stairs",
+  "at": [-191.5, 51, 1040],
+  "turn": [-180, -45, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 19.8],
+    [0, 19.8]
+  ],
+  "thickness": 1,
+  "surface": "floorboards",
+  "steps": 23,
+  "template": "bstru045"
+}

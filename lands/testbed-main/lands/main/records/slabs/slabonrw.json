@@ -1,0 +1,14 @@
+{
+  "id": "slabonrw",
+  "at": [-466.5, 66.76, 1325],
+  "turn": [0, -35, 0],
+  "outline": [
+    [0, 0],
+    [21, 0],
+    [21, 3.66],
+    [0, 3.66]
+  ],
+  "thickness": 0.5,
+  "surface": "shingles",
+  "template": "bstru079"
+}

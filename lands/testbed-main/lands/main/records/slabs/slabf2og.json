@@ -1,0 +1,14 @@
+{
+  "id": "slabf2og",
+  "at": [-408, 51, 794],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [48, 0],
+    [48, 12],
+    [0, 12]
+  ],
+  "thickness": 1.5,
+  "surface": "flagstones",
+  "template": "bstru030"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabek5c",
+  "at": [-460.6, 38, 1543.4],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [1.2, 0],
+    [1.2, 15],
+    [0, 15]
+  ],
+  "thickness": 1.2,
+  "surface": "logs",
+  "template": "bstru096"
+}

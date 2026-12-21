@@ -1,0 +1,14 @@
+{
+  "id": "slabuc6i",
+  "at": [458, 64.33, 900],
+  "turn": [0, -35, 0],
+  "outline": [
+    [0, 0],
+    [44, 0],
+    [44, 18.31],
+    [0, 18.31]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru041"
+}

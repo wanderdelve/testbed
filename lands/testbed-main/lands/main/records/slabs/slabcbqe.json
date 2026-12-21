@@ -1,0 +1,16 @@
+{
+  "id": "slabcbqe",
+  "at": [305, 116.52, 751],
+  "turn": [180, -62, 0],
+  "outline": [
+    [0, 0],
+    [-15, 31.95],
+    [-30, 0]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#4a3a6a",
+    "preset": "slateTiles"
+  },
+  "template": "bstru052"
+}

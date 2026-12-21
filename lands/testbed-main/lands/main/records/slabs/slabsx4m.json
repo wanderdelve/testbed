@@ -1,0 +1,14 @@
+{
+  "id": "slabsx4m",
+  "at": [192, 51, 540],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [96, 0],
+    [96, 72],
+    [0, 72]
+  ],
+  "thickness": 2,
+  "surface": "flagstones",
+  "template": "bstru025"
+}

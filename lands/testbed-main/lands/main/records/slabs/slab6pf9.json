@@ -1,0 +1,14 @@
+{
+  "id": "slab6pf9",
+  "at": [66, 62.33, 726],
+  "turn": [0, -35, 0],
+  "outline": [
+    [0, 0],
+    [76, 0],
+    [76, 21.97],
+    [0, 21.97]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru050"
+}

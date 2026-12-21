@@ -1,0 +1,14 @@
+{
+  "id": "slabnimr",
+  "at": [-73.5, 59.52, 1182.5],
+  "turn": [90, -40, 0],
+  "outline": [
+    [0, 0],
+    [-19, 0],
+    [-19, 12.4],
+    [0, 12.4]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru067"
+}

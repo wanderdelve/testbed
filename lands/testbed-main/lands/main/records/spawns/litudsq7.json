@@ -1,0 +1,17 @@
+{
+  "id": "litudsq7",
+  "at": [270.6, 50, 70.8],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [270.6, 70.8],
+      [245.7, 90.6],
+      [200.9, 58.9],
+      [225.8, 45]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:sheep",
+  "respawn": 30
+}

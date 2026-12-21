@@ -1,0 +1,14 @@
+{
+  "id": "smit0001",
+  "npc": "villager",
+  "name": "Smith Hadrik",
+  "levels": 10,
+  "at": [-13, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Blacksmithing Trainer",
+  "trains": {
+    "profession": "blacksmithing",
+    "upTo": "Journeyman"
+  }
+}

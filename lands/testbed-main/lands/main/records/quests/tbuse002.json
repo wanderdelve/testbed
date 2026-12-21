@@ -1,0 +1,22 @@
+{
+  "id": "tbuse002",
+  "name": "Use: an object, taking time",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "text": {
+    "offer": "Use objective that takes 3 seconds. Moving cancels it.",
+    "summary": "Click the glowing stump just south-west of the spawn and stand still.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "tbcrank1",
+      "text": "Search the stump to the west",
+      "time": 3
+    }
+  ],
+  "notes": "Use objective that takes 3 seconds. Moving cancels it."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "tbarea01",
+  "name": "Kill: only in the pen",
+  "level": 1,
+  "zone": "tbeast01",
+  "giver": "elsa0001",
+  "text": {
+    "offer": "Kill objective limited to an area. Kobolds in the pen, 400 ft east, count. The two south of it don't.",
+    "summary": "Kill 2 kobolds inside the pen to the east.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:kobold-spearman",
+      "count": 2,
+      "area": "areapen1",
+      "text": "Kobolds slain in the pen"
+    }
+  ],
+  "notes": "Kill objective limited to an area. Kobolds in the pen, 400 ft east, count. The two south of it don't."
+}

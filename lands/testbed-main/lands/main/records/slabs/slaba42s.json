@@ -1,0 +1,14 @@
+{
+  "id": "slaba42s",
+  "at": [476.5, 66, 558],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [18, 0],
+    [18, 3],
+    [0, 3]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru027"
+}

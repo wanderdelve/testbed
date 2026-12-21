@@ -1,0 +1,14 @@
+{
+  "id": "slabbjwq",
+  "at": [-465.5, 65, 1327],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [19, 0],
+    [19, 1.5],
+    [0, 1.5]
+  ],
+  "thickness": 2,
+  "surface": "logs",
+  "template": "bstru079"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "fish0001",
+  "npc": "villager",
+  "name": "Angler Rook",
+  "levels": 10,
+  "at": [-145, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Fishing Trainer",
+  "trains": {
+    "profession": "fishing",
+    "upTo": "Journeyman"
+  }
+}

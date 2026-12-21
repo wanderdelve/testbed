@@ -1,0 +1,21 @@
+{
+  "id": "tbclass1",
+  "name": "Adventurers only",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "classes": ["testbed-classes:adventur"],
+  "text": {
+    "offer": "Limited to one class.",
+    "summary": "Speak with Tove.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "tove0001"
+    }
+  ],
+  "notes": "Limited to one class."
+}

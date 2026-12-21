@@ -1,0 +1,61 @@
+{
+  "id": "tbpool01",
+  "name": "Use: a pool of quest-only objects",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "text": {
+    "offer": "Object pool: six shrines (stone piles) west of the spawn are the quest's own. Only you see them while on this, two at a time, a different two for each player; using one brings another.",
+    "summary": "Cleanse 3 of the shrines west of the spawn.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "use": "pool:shrines",
+      "count": 3,
+      "text": "Shrines cleansed"
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "shrines",
+      "type": "stock-objects:b1656z2d",
+      "show": 2,
+      "spots": [
+        {
+          "at": [-20, 6],
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "at": [-28, -6],
+          "yaw": 0.9,
+          "scale": 1
+        },
+        {
+          "at": [-36, 6],
+          "yaw": 1.8,
+          "scale": 1
+        },
+        {
+          "at": [-44, -6],
+          "yaw": 2.7,
+          "scale": 1
+        },
+        {
+          "at": [-52, 6],
+          "yaw": 3.6,
+          "scale": 1
+        },
+        {
+          "at": [-60, -6],
+          "yaw": 4.5,
+          "scale": 1
+        }
+      ]
+    }
+  ],
+  "notes": "Object pool: six shrines (stone piles) west of the spawn are the quest's own. Only you see them while on this, two at a time, a different two for each player; using one brings another."
+}

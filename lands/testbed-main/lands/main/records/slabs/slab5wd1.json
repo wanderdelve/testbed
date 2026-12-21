@@ -1,0 +1,14 @@
+{
+  "id": "slab5wd1",
+  "at": [-106, 77.33, 764],
+  "turn": [180, -35, 0],
+  "outline": [
+    [0, 0],
+    [-20, 24.42],
+    [-32, 24.42],
+    [-52, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru048"
+}

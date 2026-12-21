@@ -1,0 +1,13 @@
+{
+  "id": "slabrpu0",
+  "at": [-398.5, 70.21, 1342.5],
+  "turn": [180, -30, 0],
+  "outline": [
+    [0, 0],
+    [-7.5, 8.66],
+    [-15, 0]
+  ],
+  "thickness": 0.5,
+  "surface": "shingles",
+  "template": "bstru080"
+}

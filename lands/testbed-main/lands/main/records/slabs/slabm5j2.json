@@ -1,0 +1,18 @@
+{
+  "id": "slabm5j2",
+  "at": [-434, 51, 1178],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [36, 0],
+    [36, 18],
+    [18, 26.4],
+    [0, 18]
+  ],
+  "thickness": 2.5,
+  "surface": {
+    "color": "#b8b2a6",
+    "preset": "marble"
+  },
+  "template": "bstru064"
+}

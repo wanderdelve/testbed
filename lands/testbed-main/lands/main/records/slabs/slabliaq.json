@@ -1,0 +1,14 @@
+{
+  "id": "slabliaq",
+  "at": [190, 78.33, 722],
+  "turn": [0, -35, 0],
+  "outline": [
+    [0, 0],
+    [68, 0],
+    [68, 21.97],
+    [0, 21.97]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru051"
+}

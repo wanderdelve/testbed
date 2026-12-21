@@ -1,0 +1,14 @@
+{
+  "id": "slabp9pg",
+  "at": [-587, 87.01, 1056],
+  "turn": [180, -30, 0],
+  "outline": [
+    [0, 0],
+    [-86, 0],
+    [-86, -38.11],
+    [0, -38.11]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru042"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "wolf0002",
+  "creature": "stock-gameplay:wolf",
+  "at": [-300, 50, 60],
+  "yaw": 0,
+  "levels": 1,
+  "respawn": 30,
+  "wander": 0
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slab2eyg",
+  "at": [-306, 99, 1049.5],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 3],
+    [0, 3]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru044"
+}

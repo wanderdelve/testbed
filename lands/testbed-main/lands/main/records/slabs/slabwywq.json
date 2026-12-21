@@ -1,0 +1,14 @@
+{
+  "id": "slabwywq",
+  "at": [112, 111, 576],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [0, 0],
+    [4, 0],
+    [4, 8],
+    [0, 8]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru024"
+}

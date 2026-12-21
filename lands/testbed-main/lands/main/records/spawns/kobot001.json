@@ -1,0 +1,9 @@
+{
+  "id": "kobot001",
+  "creature": "stock-gameplay:kobold-spearman",
+  "at": [430, 50, 260],
+  "yaw": 0,
+  "levels": 2,
+  "respawn": 30,
+  "wander": 0
+}

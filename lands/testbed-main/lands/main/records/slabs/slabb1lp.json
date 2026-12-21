@@ -1,0 +1,17 @@
+{
+  "id": "slabb1lp",
+  "at": [-330, 61, 1196],
+  "turn": [0, -31.43, 0],
+  "outline": [
+    [0, 0],
+    [52, 0],
+    [52, -21.09],
+    [0, -21.09]
+  ],
+  "thickness": 1,
+  "surface": {
+    "color": "#5f7f45",
+    "pattern": "grass"
+  },
+  "template": "bstru065"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabkwpo",
+  "at": [-434, 88.46, 796],
+  "turn": [180, -32, 0],
+  "outline": [
+    [0, 0],
+    [-36, 42.45],
+    [-64, 42.45],
+    [-100, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru030"
+}

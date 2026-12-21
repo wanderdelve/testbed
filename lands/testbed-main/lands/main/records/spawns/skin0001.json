@@ -1,0 +1,14 @@
+{
+  "id": "skin0001",
+  "npc": "villager",
+  "name": "Skinner Dorn",
+  "levels": 10,
+  "at": [-97, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Skinning Trainer",
+  "trains": {
+    "profession": "skinning",
+    "upTo": "Journeyman"
+  }
+}

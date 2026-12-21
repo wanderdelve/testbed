@@ -1,0 +1,14 @@
+{
+  "id": "ench0001",
+  "npc": "villager",
+  "name": "Enchanter Sorel",
+  "levels": 10,
+  "at": [-121, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Enchanting Trainer",
+  "trains": {
+    "profession": "enchanting",
+    "upTo": "Journeyman"
+  }
+}

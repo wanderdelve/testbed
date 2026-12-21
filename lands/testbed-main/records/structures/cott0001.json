@@ -1,0 +1,147 @@
+{
+  "id": "cott0001",
+  "version": 1,
+  "name": "Cottage",
+  "ground": "ground",
+  "theme": "stock-objects:cottage",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 13,
+      "areas": [
+        [
+          [-16, -24],
+          [16, -24],
+          [16, 0],
+          [-16, 0]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-16, -24],
+          "to": [16, -24],
+          "openings": [
+            {
+              "kind": "window",
+              "along": 12,
+              "width": 4,
+              "sill": 4,
+              "height": 6,
+              "glass": true
+            }
+          ]
+        },
+        {
+          "from": [16, -24],
+          "to": [16, 0]
+        },
+        {
+          "from": [16, 0],
+          "to": [-16, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "along": 12,
+              "width": 8,
+              "height": 11
+            }
+          ]
+        },
+        {
+          "from": [-16, 0],
+          "to": [-16, -24]
+        }
+      ],
+      "lights": [
+        {
+          "kind": "candle",
+          "at": [-8, -18],
+          "up": 3
+        },
+        {
+          "kind": "lamp",
+          "at": [6, -12],
+          "up": 8
+        },
+        {
+          "kind": "sconce",
+          "at": [15.5, -6],
+          "up": 6,
+          "yaw": 270
+        }
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [8, -0.6],
+          "up": 0,
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [8, 0.2]
+          },
+          "height": 11,
+          "opening": [2, 0]
+        }
+      ]
+    },
+    {
+      "id": "loft",
+      "y": 14,
+      "thickness": 1,
+      "height": 8,
+      "areas": [
+        [
+          [-16, -24],
+          [0, -24],
+          [0, 0],
+          [-16, 0]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [0, -24],
+          "to": [0, 0],
+          "arc": 90
+        }
+      ],
+      "lights": []
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "ground",
+      "upper": "loft",
+      "foot": [-3, -4],
+      "head": [-3, -20],
+      "width": 4
+    },
+    {
+      "kind": "drop",
+      "floor": "loft",
+      "outline": [
+        [-14, -22],
+        [-10, -22],
+        [-10, -18],
+        [-14, -18]
+      ]
+    }
+  ],
+  "roofs": [
+    {
+      "outline": [
+        [-16, -24],
+        [16, -24],
+        [16, 0],
+        [-16, 0]
+      ],
+      "y": 13,
+      "style": "gable",
+      "pitch": 40,
+      "overhang": 2,
+      "ridge": 0
+    }
+  ]
+}

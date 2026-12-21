@@ -1,0 +1,21 @@
+{
+  "id": "tbbring1",
+  "name": "Bring: oat cakes",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "text": {
+    "offer": "Bring objective. It counts your backpack, and handing in takes them. Tove sells them.",
+    "summary": "Buy 3 oat cakes from Tove and bring them.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "oatcake1",
+      "count": 3
+    }
+  ],
+  "notes": "Bring objective. It counts your backpack, and handing in takes them. Tove sells them."
+}

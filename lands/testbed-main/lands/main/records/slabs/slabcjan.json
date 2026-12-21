@@ -1,0 +1,13 @@
+{
+  "id": "slabcjan",
+  "at": [140.76, 62, 1203.5],
+  "turn": [180, -34.82, 0],
+  "outline": [
+    [0, 0],
+    [9.52, 0],
+    [4.76, 14.01]
+  ],
+  "thickness": 0.5,
+  "surface": "shingles",
+  "template": "bstru070"
+}

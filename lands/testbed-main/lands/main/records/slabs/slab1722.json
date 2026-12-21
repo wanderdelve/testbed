@@ -1,0 +1,14 @@
+{
+  "id": "slab1722",
+  "at": [-408, 51, 1046],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [52, 0],
+    [52, 12],
+    [0, 12]
+  ],
+  "thickness": 2,
+  "surface": "roughRock",
+  "template": "bstru043"
+}

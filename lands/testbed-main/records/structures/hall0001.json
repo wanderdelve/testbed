@@ -1,0 +1,328 @@
+{
+  "id": "hall0001",
+  "version": 1,
+  "name": "Hall",
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 14,
+      "areas": [
+        [
+          [-24, -32],
+          [24, -32],
+          [24, 0],
+          [-24, 0]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-24, -32],
+          "to": [24, -32],
+          "openings": [
+            {
+              "kind": "window",
+              "along": 8,
+              "width": 4,
+              "sill": 4,
+              "height": 7,
+              "glass": true
+            },
+            {
+              "kind": "window",
+              "along": 30,
+              "width": 4,
+              "sill": 4,
+              "height": 7,
+              "glass": true
+            }
+          ]
+        },
+        {
+          "from": [24, -32],
+          "to": [24, 0],
+          "openings": [
+            {
+              "kind": "archway",
+              "along": 12,
+              "width": 8,
+              "height": 11
+            }
+          ]
+        },
+        {
+          "from": [24, 0],
+          "to": [-24, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "along": 20,
+              "width": 8,
+              "height": 11
+            },
+            {
+              "kind": "window",
+              "along": 4,
+              "width": 4,
+              "sill": 4,
+              "height": 6
+            }
+          ]
+        },
+        {
+          "from": [-24, 0],
+          "to": [-24, -32]
+        },
+        {
+          "from": [0, -32],
+          "to": [0, -12],
+          "thickness": 0.75,
+          "openings": [
+            {
+              "kind": "doorway",
+              "along": 8,
+              "width": 6,
+              "height": 9
+            }
+          ]
+        }
+      ],
+      "lights": [
+        {
+          "kind": "sconce",
+          "at": [-9.7, -31.6],
+          "up": 6,
+          "yaw": 32
+        },
+        {
+          "kind": "sconce",
+          "at": [3.8999999999999986, -31.5],
+          "up": 6,
+          "yaw": 346
+        },
+        {
+          "kind": "sconce",
+          "at": [23.6, -29.7],
+          "up": 6,
+          "yaw": 300
+        },
+        {
+          "kind": "sconce",
+          "at": [23.5, -10.1],
+          "up": 6,
+          "yaw": 256
+        },
+        {
+          "kind": "sconce",
+          "at": [13.700000000000005, -0.3999999999999986],
+          "up": 6,
+          "yaw": 221
+        },
+        {
+          "kind": "sconce",
+          "at": [-5.800000000000001, -0.5],
+          "up": 6,
+          "yaw": 159
+        },
+        {
+          "kind": "sconce",
+          "at": [-23.6, -2.3000000000000007],
+          "up": 6,
+          "yaw": 120
+        },
+        {
+          "kind": "sconce",
+          "at": [-23.5, -21.9],
+          "up": 6,
+          "yaw": 76
+        }
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [22.9, -24],
+          "up": 0,
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "rect": [8, 0.2]
+          },
+          "height": 11,
+          "opening": [1, 0]
+        },
+        {
+          "type": "door",
+          "at": [8, -1.1],
+          "up": 0,
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [8, 0.2]
+          },
+          "height": 11,
+          "opening": [2, 0]
+        },
+        {
+          "type": "door",
+          "at": [0.475, -27],
+          "up": 0,
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "rect": [6, 0.2]
+          },
+          "height": 9,
+          "opening": [4, 0]
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "y": 15,
+      "thickness": 1,
+      "height": 12,
+      "areas": [
+        [
+          [-24, -32],
+          [24, -32],
+          [24, 0],
+          [-24, 0]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-24, -32],
+          "to": [24, -32],
+          "openings": [
+            {
+              "kind": "window",
+              "along": 20,
+              "width": 6,
+              "sill": 3,
+              "height": 6,
+              "glass": true
+            }
+          ]
+        },
+        {
+          "from": [24, -32],
+          "to": [24, 0]
+        },
+        {
+          "from": [24, 0],
+          "to": [-24, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "along": 10,
+              "width": 4,
+              "sill": 3,
+              "height": 6,
+              "glass": true
+            }
+          ]
+        },
+        {
+          "from": [-24, 0],
+          "to": [-24, -32],
+          "openings": [
+            {
+              "kind": "slit",
+              "along": 14,
+              "width": 1,
+              "sill": 4,
+              "height": 5
+            }
+          ]
+        }
+      ],
+      "lights": [
+        {
+          "kind": "sconce",
+          "at": [-13.7, -31.6],
+          "up": 6,
+          "yaw": 41
+        },
+        {
+          "kind": "sconce",
+          "at": [5.800000000000001, -31.5],
+          "up": 6,
+          "yaw": 339
+        },
+        {
+          "kind": "sconce",
+          "at": [23.6, -29.7],
+          "up": 6,
+          "yaw": 300
+        },
+        {
+          "kind": "sconce",
+          "at": [23.5, -10.1],
+          "up": 6,
+          "yaw": 256
+        },
+        {
+          "kind": "sconce",
+          "at": [15.6, -0.3999999999999986],
+          "up": 6,
+          "yaw": 225
+        },
+        {
+          "kind": "sconce",
+          "at": [-5.800000000000001, -0.5],
+          "up": 6,
+          "yaw": 159
+        },
+        {
+          "kind": "sconce",
+          "at": [-23.6, -2.3000000000000007],
+          "up": 6,
+          "yaw": 120
+        },
+        {
+          "kind": "sconce",
+          "at": [-23.5, -21.9],
+          "up": 6,
+          "yaw": 76
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "ground",
+      "upper": "upper",
+      "foot": [16, -4],
+      "head": [16, -24],
+      "width": 5
+    }
+  ],
+  "roofs": [
+    {
+      "outline": [
+        [-24, -32],
+        [24, -32],
+        [24, 0],
+        [-24, 0]
+      ],
+      "y": 27,
+      "style": "hip",
+      "pitch": 35,
+      "overhang": 1.5
+    },
+    {
+      "outline": [
+        [-16, 0],
+        [16, 0],
+        [16, 6],
+        [-16, 6]
+      ],
+      "y": 14,
+      "style": "balcony",
+      "edge": "rail"
+    }
+  ],
+  "theme": "stock-objects:stone"
+}

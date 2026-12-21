@@ -1,0 +1,14 @@
+{
+  "id": "slab2exq",
+  "at": [-466.5, 68.86, 1328],
+  "turn": [180, -35, 0],
+  "outline": [
+    [0, 0],
+    [-21, 0],
+    [-21, -3.66],
+    [0, -3.66]
+  ],
+  "thickness": 0.5,
+  "surface": "shingles",
+  "template": "bstru079"
+}

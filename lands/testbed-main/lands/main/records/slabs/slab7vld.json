@@ -1,0 +1,14 @@
+{
+  "id": "slab7vld",
+  "at": [-240.5, 51.01, 1021.5],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [15, 0],
+    [15, 21],
+    [0, 21]
+  ],
+  "thickness": 0.5,
+  "surface": "floorboards",
+  "template": "bstru045"
+}

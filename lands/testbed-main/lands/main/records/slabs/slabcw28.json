@@ -1,0 +1,14 @@
+{
+  "id": "slabcw28",
+  "at": [449, 63.96, 723],
+  "turn": [0, -30, 0],
+  "outline": [
+    [0, 0],
+    [62, 0],
+    [41, 24.25],
+    [21, 24.25]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru054"
+}

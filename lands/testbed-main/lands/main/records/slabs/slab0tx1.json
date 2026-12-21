@@ -1,0 +1,17 @@
+{
+  "id": "slab0tx1",
+  "at": [-520, 49.2, 1496],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [48, 0],
+    [48, 2],
+    [0, 2]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#5e4430",
+    "preset": "logs"
+  },
+  "template": "bstru095"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "slab2nuz",
+  "kind": "stairs",
+  "at": [-94, 50, 1337],
+  "turn": [90, -41.76, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 37.54],
+    [0, 37.54]
+  ],
+  "thickness": 1,
+  "surface": "stone",
+  "steps": 42,
+  "template": "bstru085"
+}

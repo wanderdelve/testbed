@@ -1,0 +1,16 @@
+{
+  "id": "slaboryv",
+  "kind": "stairs",
+  "at": [85, 91, 551.5],
+  "turn": [90, -42.27, 0],
+  "outline": [
+    [0, 0],
+    [5, 0],
+    [5, 29.73],
+    [0, 29.73]
+  ],
+  "thickness": 1,
+  "surface": "floorboards",
+  "steps": 33,
+  "template": "bstru024"
+}

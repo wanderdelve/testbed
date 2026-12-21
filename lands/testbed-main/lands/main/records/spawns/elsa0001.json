@@ -1,0 +1,10 @@
+{
+  "id": "elsa0001",
+  "npc": "villager",
+  "name": "Warden Elsa",
+  "levels": 10,
+  "at": [0, 50, -25],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Quest giver"
+}

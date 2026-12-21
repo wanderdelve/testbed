@@ -1,0 +1,14 @@
+{
+  "id": "slabzi39",
+  "at": [86, 50, 886.4],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [23.2, 0],
+    [23.2, 4],
+    [0, 4]
+  ],
+  "thickness": 0.4,
+  "surface": "woodgrain",
+  "template": "bstru037"
+}

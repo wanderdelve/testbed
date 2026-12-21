@@ -1,0 +1,16 @@
+{
+  "id": "slabi4vx",
+  "kind": "stairs",
+  "at": [139, 50, 1206.5],
+  "turn": [-180, -33.69, 0],
+  "outline": [
+    [0, 0],
+    [6, 0],
+    [6, 5.41],
+    [0, 5.41]
+  ],
+  "thickness": 1,
+  "surface": "stone",
+  "steps": 5,
+  "template": "bstru070"
+}

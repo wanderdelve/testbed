@@ -1,0 +1,10 @@
+{
+  "id": "bram0001",
+  "npc": "villager",
+  "name": "Scout Bram",
+  "levels": 10,
+  "at": [25, 50, -25],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Turn-in"
+}

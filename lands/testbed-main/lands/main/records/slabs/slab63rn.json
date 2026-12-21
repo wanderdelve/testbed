@@ -1,0 +1,15 @@
+{
+  "id": "slab63rn",
+  "at": [-32, 68, 568],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [48, 0],
+    [48, 17],
+    [24, 37.14],
+    [0, 17]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru024"
+}

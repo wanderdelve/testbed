@@ -1,0 +1,375 @@
+{
+  "id": "bstk0053",
+  "version": 1,
+  "name": "Long reed hut",
+  "tags": ["home", "fishing", "water", "hut"],
+  "theme": "stock-objects:reed",
+  "ground": "ground",
+  "foundation": "stilts",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 10,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-2, -8, 2, 0]
+        },
+        {
+          "op": "add",
+          "rect": [-8, -14, 8, -8]
+        },
+        {
+          "op": "add",
+          "rect": [-7, -38, 7, -14]
+        },
+        {
+          "op": "add",
+          "rect": [-9, -50, 9, -38]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-7, -38],
+          "to": [7, -38]
+        },
+        {
+          "from": [7, -38],
+          "to": [7, -14]
+        },
+        {
+          "from": [7, -14],
+          "to": [-7, -14]
+        },
+        {
+          "from": [-7, -14],
+          "to": [-7, -38]
+        },
+        {
+          "from": [-7, -14],
+          "to": [-8, -14],
+          "rail": true
+        },
+        {
+          "from": [-8, -14],
+          "to": [-8, -8],
+          "rail": true
+        },
+        {
+          "from": [-8, -8],
+          "to": [-2, -8],
+          "rail": true
+        },
+        {
+          "from": [-2, -8],
+          "to": [-2, 0],
+          "rail": true
+        },
+        {
+          "from": [2, 0],
+          "to": [2, -8],
+          "rail": true
+        },
+        {
+          "from": [2, -8],
+          "to": [8, -8],
+          "rail": true
+        },
+        {
+          "from": [8, -8],
+          "to": [8, -14],
+          "rail": true
+        },
+        {
+          "from": [8, -14],
+          "to": [7, -14],
+          "rail": true
+        },
+        {
+          "from": [7, -38],
+          "to": [9, -38],
+          "rail": true
+        },
+        {
+          "from": [9, -38],
+          "to": [9, -50],
+          "rail": true
+        },
+        {
+          "from": [9, -50],
+          "to": [-9, -50],
+          "rail": true
+        },
+        {
+          "from": [-9, -50],
+          "to": [-9, -38],
+          "rail": true
+        },
+        {
+          "from": [-9, -38],
+          "to": [-7, -38],
+          "rail": true
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-7, -38],
+            [7, -38],
+            [7, -14],
+            [-7, -14]
+          ],
+          "name": "Hut"
+        },
+        {
+          "outline": [
+            [-8, -14],
+            [8, -14],
+            [8, -8],
+            [2, -8],
+            [2, 0],
+            [-2, 0],
+            [-2, -8],
+            [-8, -8]
+          ],
+          "name": "Porch",
+          "theme": "stock-objects:deck"
+        },
+        {
+          "outline": [
+            [-9, -50],
+            [9, -50],
+            [9, -38],
+            [-9, -38]
+          ],
+          "name": "Drying deck",
+          "theme": "stock-objects:deck"
+        }
+      ],
+      "areas": [
+        [
+          [-9, -50],
+          [9, -50],
+          [9, -38],
+          [7, -38],
+          [7, -14],
+          [8, -14],
+          [8, -8],
+          [2, -8],
+          [2, 0],
+          [-2, 0],
+          [-2, -8],
+          [-8, -8],
+          [-8, -14],
+          [-7, -14],
+          [-7, -38],
+          [-9, -38]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-7, -38],
+          "to": [7, -38],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 4,
+              "height": 7.5,
+              "along": 5
+            }
+          ],
+          "paint": {
+            "left": {
+              "color": "#b0a066",
+              "preset": "thatch"
+            },
+            "right": {
+              "color": "#b0a066",
+              "preset": "thatch"
+            }
+          }
+        },
+        {
+          "from": [7, -38],
+          "to": [7, -14],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "sill": 4,
+              "height": 2.5,
+              "glass": false,
+              "along": 4.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "sill": 4,
+              "height": 2.5,
+              "glass": false,
+              "along": 16.5
+            }
+          ],
+          "paint": {
+            "left": {
+              "color": "#b0a066",
+              "preset": "thatch"
+            },
+            "right": {
+              "color": "#b0a066",
+              "preset": "thatch"
+            }
+          }
+        },
+        {
+          "from": [7, -14],
+          "to": [-7, -14],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 4,
+              "height": 7.5,
+              "along": 5
+            }
+          ],
+          "paint": {
+            "left": {
+              "color": "#b0a066",
+              "preset": "thatch"
+            },
+            "right": {
+              "color": "#b0a066",
+              "preset": "thatch"
+            }
+          }
+        },
+        {
+          "from": [-7, -14],
+          "to": [-7, -38],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "sill": 4,
+              "height": 2.5,
+              "glass": false,
+              "along": 4.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "sill": 4,
+              "height": 2.5,
+              "glass": false,
+              "along": 16.5
+            }
+          ],
+          "paint": {
+            "left": {
+              "color": "#b0a066",
+              "preset": "thatch"
+            },
+            "right": {
+              "color": "#b0a066",
+              "preset": "thatch"
+            }
+          }
+        },
+        {
+          "from": [-7, -14],
+          "to": [-8, -14],
+          "rail": true
+        },
+        {
+          "from": [-8, -14],
+          "to": [-8, -8],
+          "rail": true
+        },
+        {
+          "from": [-8, -8],
+          "to": [-2, -8],
+          "rail": true
+        },
+        {
+          "from": [-2, -8],
+          "to": [-2, 0],
+          "rail": true
+        },
+        {
+          "from": [2, 0],
+          "to": [2, -8],
+          "rail": true
+        },
+        {
+          "from": [2, -8],
+          "to": [8, -8],
+          "rail": true
+        },
+        {
+          "from": [8, -8],
+          "to": [8, -14],
+          "rail": true
+        },
+        {
+          "from": [8, -14],
+          "to": [7, -14],
+          "rail": true
+        },
+        {
+          "from": [7, -38],
+          "to": [9, -38],
+          "rail": true
+        },
+        {
+          "from": [9, -38],
+          "to": [9, -50],
+          "rail": true
+        },
+        {
+          "from": [9, -50],
+          "to": [-9, -50],
+          "rail": true
+        },
+        {
+          "from": [-9, -50],
+          "to": [-9, -38],
+          "rail": true
+        },
+        {
+          "from": [-9, -38],
+          "to": [-7, -38],
+          "rail": true
+        }
+      ],
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [0, -32],
+          "up": 8
+        },
+        {
+          "kind": "lamp",
+          "at": [0, -20],
+          "up": 8
+        }
+      ]
+    }
+  ],
+  "roofs": [
+    {
+      "outline": [
+        [-7, -38],
+        [7, -38],
+        [7, -14],
+        [-7, -14]
+      ],
+      "y": 10,
+      "style": "gable",
+      "pitch": 55,
+      "overhang": 1.5,
+      "ridge": 90
+    }
+  ],
+  "collection": "6x4ru2gv"
+}

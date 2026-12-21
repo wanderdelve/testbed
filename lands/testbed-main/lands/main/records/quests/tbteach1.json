@@ -1,0 +1,24 @@
+{
+  "id": "tbteach1",
+  "name": "Teach: an ability",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "classes": ["testbed-classes:adventur"],
+  "rewards": {
+    "teach": "wallpadv"
+  },
+  "text": {
+    "offer": "Teaches Wallop, which Adventurers only know once a quest teaches it, and from level 2.",
+    "summary": "Speak with Scout Bram.",
+    "waiting": "Not yet.",
+    "done": "Well done. You know Wallop now."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "bram0001"
+    }
+  ],
+  "notes": "Teaches Wallop, which Adventurers only know once a quest teaches it, and from level 2."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slaby1cc",
+  "at": [284.5, 65.76, 1182],
+  "turn": [0, -35, 0],
+  "outline": [
+    [0, 0],
+    [23, 0],
+    [23, 2.44],
+    [0, 2.44]
+  ],
+  "thickness": 0.5,
+  "surface": "shingles",
+  "template": "bstru072"
+}

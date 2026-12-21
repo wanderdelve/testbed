@@ -1,0 +1,17 @@
+{
+  "id": "lith1vaq",
+  "at": [345, 50, 149.9],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [345, 149.9],
+      [322.6, 191.2],
+      [271.8, 160.3],
+      [328.4, 122.2]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:sheep",
+  "respawn": 30
+}

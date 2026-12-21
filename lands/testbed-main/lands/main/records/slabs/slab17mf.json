@@ -1,0 +1,17 @@
+{
+  "id": "slab17mf",
+  "at": [-403.5, 62, 1180.5],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [3, 0],
+    [3, 39],
+    [0, 39]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#6a665e",
+    "preset": "stoneBlocks"
+  },
+  "template": "bstru064"
+}

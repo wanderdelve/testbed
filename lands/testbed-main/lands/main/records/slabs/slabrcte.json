@@ -1,0 +1,14 @@
+{
+  "id": "slabrcte",
+  "at": [-120, 94.57, 1022],
+  "turn": [-90, -40, 0],
+  "outline": [
+    [0, 0],
+    [52, 0],
+    [52, -28.72],
+    [0, -28.72]
+  ],
+  "thickness": 0.6,
+  "surface": "shingles",
+  "template": "bstru046"
+}

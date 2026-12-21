@@ -1,0 +1,21 @@
+{
+  "id": "tbafter1",
+  "name": "After two others",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "after": ["tbkill01", "tbtalk01"],
+  "text": {
+    "offer": "Only offered once Kill: wolves and Talk: another NPC are both finished.",
+    "summary": "Speak with Tove.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "tove0001"
+    }
+  ],
+  "notes": "Only offered once Kill: wolves and Talk: another NPC are both finished."
+}

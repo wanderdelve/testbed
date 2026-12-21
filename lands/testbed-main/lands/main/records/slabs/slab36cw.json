@@ -1,0 +1,14 @@
+{
+  "id": "slab36cw",
+  "at": [254, 60.9, 890],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [20, 0],
+    [20, 26],
+    [0, 26]
+  ],
+  "thickness": 0.6,
+  "surface": "stone",
+  "template": "bstru039"
+}

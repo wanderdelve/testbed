@@ -1,0 +1,20 @@
+{
+  "id": "tbbram01",
+  "name": "Bram's own quest",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "bram0001",
+  "text": {
+    "offer": "What the breadcrumb leads to, given by Bram.",
+    "summary": "Kill a wolf for Bram.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:wolf"
+    }
+  ],
+  "notes": "What the breadcrumb leads to, given by Bram."
+}

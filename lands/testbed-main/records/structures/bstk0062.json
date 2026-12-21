@@ -1,0 +1,651 @@
+{
+  "id": "bstk0062",
+  "version": 1,
+  "name": "Carrack",
+  "tags": ["ship", "boat", "water", "large", "multi-story"],
+  "kind": "ship",
+  "hull": {
+    "shape": "stock-objects:carrack",
+    "scale": 1
+  },
+  "theme": "stock-objects:ship",
+  "ground": "deck",
+  "floors": [
+    {
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-111, -33, 123, 33]
+        }
+      ],
+      "id": "hold",
+      "name": "hold",
+      "y": -11,
+      "height": 13,
+      "areas": [
+        [
+          [-60, -2.05],
+          [-48, -11.55],
+          [-36, -12.43],
+          [0, -12.43],
+          [18, -12.14],
+          [30, -11.55],
+          [31, -11.55],
+          [44, -8.08],
+          [48, -1.95],
+          [48, 1.95],
+          [44, 8.08],
+          [31, 11.55],
+          [30, 11.55],
+          [18, 12.14],
+          [0, 12.43],
+          [-36, 12.43],
+          [-48, 11.55],
+          [-60, 2.05]
+        ]
+      ],
+      "walls": [],
+      "lights": []
+    },
+    {
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-111, -33, 123, 33]
+        }
+      ],
+      "id": "deck",
+      "name": "main deck",
+      "y": 3,
+      "height": 14,
+      "lines": [
+        {
+          "from": [-36, -21],
+          "to": [-36, 21]
+        },
+        {
+          "from": [31, -19],
+          "to": [31, 19]
+        }
+      ],
+      "areas": [
+        [
+          [-68.5, -12.35],
+          [-63.67, -14.97],
+          [-62.39, -15.72],
+          [-61.5, -16.2],
+          [-48, -19.64],
+          [-36, -21.11],
+          [0, -21.11],
+          [18, -20.62],
+          [30, -19.64],
+          [31, -19.64],
+          [44, -17.18],
+          [58.43, -12.33],
+          [64.1, -8.42],
+          [66.8, -6.42],
+          [70.37, -1.83],
+          [72, 0],
+          [70.37, 1.83],
+          [66.8, 6.42],
+          [64.1, 8.42],
+          [58.43, 12.33],
+          [44, 17.18],
+          [31, 19.64],
+          [30, 19.64],
+          [18, 20.62],
+          [0, 21.11],
+          [-36, 21.11],
+          [-48, 19.64],
+          [-61.5, 16.2],
+          [-62.39, 15.72],
+          [-63.67, 14.97],
+          [-68.5, 12.35]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-36, -21],
+          "to": [-36, 21],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 6,
+              "height": 9,
+              "along": 18
+            }
+          ]
+        },
+        {
+          "from": [31, -19],
+          "to": [31, 19],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 6,
+              "height": 9,
+              "along": 16
+            }
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:b089lokm",
+          "at": [2, 0],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [2.5, 2.5]
+          },
+          "height": 30
+        },
+        {
+          "type": "stock-objects:b089lokm",
+          "at": [2, 0],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [2.5, 2.5]
+          },
+          "height": 30,
+          "up": 30
+        },
+        {
+          "type": "stock-objects:b1sbv7wv",
+          "at": [2, 0],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [16, 10]
+          },
+          "height": 3,
+          "up": 37.5
+        },
+        {
+          "type": "stock-objects:b0xd0oj7",
+          "at": [2, 0],
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "open": 22.07
+          },
+          "height": 19.95,
+          "up": 14
+        },
+        {
+          "type": "stock-objects:b0xd0oj7",
+          "at": [2, 0],
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "open": 22.07
+          },
+          "height": 19.95,
+          "up": 39
+        },
+        {
+          "type": "stock-objects:b0jgfmsx",
+          "at": [2, 19.5],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "open": 20.11
+          },
+          "height": 22.08
+        },
+        {
+          "type": "stock-objects:b0jgfmsx",
+          "at": [2, -19.5],
+          "yaw": 3.142,
+          "scale": 1,
+          "footprint": {
+            "open": 20.11
+          },
+          "height": 22.08
+        },
+        {
+          "type": "stock-objects:b0xnctnn",
+          "at": [14, 0],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "circle": 4.5
+          },
+          "height": 4.2
+        },
+        {
+          "type": "stock-objects:bfort005",
+          "at": [-28, 16],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "outlines": [
+              [
+                [-3.8, -1.2],
+                [1.9, -1.2],
+                [4.36, -0.8],
+                [4.36, 0.8],
+                [1.9, 1.2],
+                [-3.8, 1.2]
+              ],
+              [
+                [-0.7, -1.55],
+                [1.9, -1.55],
+                [1.9, -1.25],
+                [-0.7, -1.25]
+              ],
+              [
+                [-0.7, 1.25],
+                [1.9, 1.25],
+                [1.9, 1.55],
+                [-0.7, 1.55]
+              ]
+            ]
+          },
+          "height": 3.96
+        },
+        {
+          "type": "stock-objects:bfort005",
+          "at": [-28, -16],
+          "yaw": 3.142,
+          "scale": 1,
+          "footprint": {
+            "outlines": [
+              [
+                [-3.8, -1.2],
+                [1.9, -1.2],
+                [4.36, -0.8],
+                [4.36, 0.8],
+                [1.9, 1.2],
+                [-3.8, 1.2]
+              ],
+              [
+                [-0.7, -1.55],
+                [1.9, -1.55],
+                [1.9, -1.25],
+                [-0.7, -1.25]
+              ],
+              [
+                [-0.7, 1.25],
+                [1.9, 1.25],
+                [1.9, 1.55],
+                [-0.7, 1.55]
+              ]
+            ]
+          },
+          "height": 3.96
+        },
+        {
+          "type": "stock-objects:bfort005",
+          "at": [20, 16],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "outlines": [
+              [
+                [-3.8, -1.2],
+                [1.9, -1.2],
+                [4.36, -0.8],
+                [4.36, 0.8],
+                [1.9, 1.2],
+                [-3.8, 1.2]
+              ],
+              [
+                [-0.7, -1.55],
+                [1.9, -1.55],
+                [1.9, -1.25],
+                [-0.7, -1.25]
+              ],
+              [
+                [-0.7, 1.25],
+                [1.9, 1.25],
+                [1.9, 1.55],
+                [-0.7, 1.55]
+              ]
+            ]
+          },
+          "height": 3.96
+        },
+        {
+          "type": "stock-objects:bfort005",
+          "at": [20, -16],
+          "yaw": 3.142,
+          "scale": 1,
+          "footprint": {
+            "outlines": [
+              [
+                [-3.8, -1.2],
+                [1.9, -1.2],
+                [4.36, -0.8],
+                [4.36, 0.8],
+                [1.9, 1.2],
+                [-3.8, 1.2]
+              ],
+              [
+                [-0.7, -1.55],
+                [1.9, -1.55],
+                [1.9, -1.25],
+                [-0.7, -1.25]
+              ],
+              [
+                [-0.7, 1.25],
+                [1.9, 1.25],
+                [1.9, 1.55],
+                [-0.7, 1.55]
+              ]
+            ]
+          },
+          "height": 3.96
+        }
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [-35.65, -6],
+          "up": 0,
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "rect": [6, 0.2]
+          },
+          "height": 9,
+          "opening": [0, 0]
+        },
+        {
+          "type": "door",
+          "at": [31.35, -6],
+          "up": 0,
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "rect": [6, 0.2]
+          },
+          "height": 9,
+          "opening": [1, 0]
+        }
+      ],
+      "lights": []
+    },
+    {
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-80, -30, -36, 30]
+        }
+      ],
+      "id": "aft",
+      "name": "stern deck",
+      "y": 18,
+      "height": 5,
+      "lines": [
+        {
+          "from": [-36, -17],
+          "to": [-36, 10],
+          "rail": true
+        },
+        {
+          "from": [-36, 14],
+          "to": [-36, 17],
+          "rail": true
+        }
+      ],
+      "areas": [
+        [
+          [-72.25, -10.23],
+          [-63, -13.41],
+          [-48, -16.27],
+          [-36, -17.5],
+          [-36, 17.5],
+          [-48, 16.27],
+          [-63, 13.41],
+          [-72.25, 10.23]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-36, -17],
+          "to": [-36, 10],
+          "rail": true
+        },
+        {
+          "from": [-36, 14],
+          "to": [-36, 17],
+          "rail": true
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:b1q552oi",
+          "at": [-46, 0],
+          "yaw": -1.571,
+          "scale": 1,
+          "footprint": {
+            "rect": [3.4, 2.6]
+          },
+          "height": 6
+        },
+        {
+          "type": "stock-objects:b089lokm",
+          "at": [-58, 0],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [2.5, 2.5]
+          },
+          "height": 30
+        },
+        {
+          "type": "stock-objects:b0xd0oj7",
+          "at": [-58, 0],
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "open": 22.07
+          },
+          "height": 19.95,
+          "up": 8
+        },
+        {
+          "type": "stock-objects:b0jgfmsx",
+          "at": [-58, 13],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "open": 20.11
+          },
+          "height": 22.08
+        },
+        {
+          "type": "stock-objects:b0jgfmsx",
+          "at": [-58, -13],
+          "yaw": 3.142,
+          "scale": 1,
+          "footprint": {
+            "open": 20.11
+          },
+          "height": 22.08
+        }
+      ],
+      "lights": []
+    },
+    {
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [31, -30, 90, 30]
+        }
+      ],
+      "id": "fore",
+      "name": "forecastle",
+      "y": 18,
+      "height": 5,
+      "lines": [
+        {
+          "from": [31, -16],
+          "to": [31, -14],
+          "rail": true
+        },
+        {
+          "from": [31, -10],
+          "to": [31, 16],
+          "rail": true
+        }
+      ],
+      "areas": [
+        [
+          [31, -16.27],
+          [44, -14.23],
+          [61.6, -10.14],
+          [71.04, -5.85],
+          [72.05, -5.32],
+          [78.13, -0.73],
+          [79.5, 0],
+          [78.13, 0.73],
+          [72.05, 5.32],
+          [71.04, 5.85],
+          [61.6, 10.14],
+          [44, 14.23],
+          [31, 16.27]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [31, -16],
+          "to": [31, -14],
+          "rail": true
+        },
+        {
+          "from": [31, -10],
+          "to": [31, 16],
+          "rail": true
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:b089lokm",
+          "at": [48, 0],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [2.5, 2.5]
+          },
+          "height": 30
+        },
+        {
+          "type": "stock-objects:b089lokm",
+          "at": [48, 0],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [2.5, 2.5]
+          },
+          "height": 30,
+          "up": 30
+        },
+        {
+          "type": "stock-objects:b1sbv7wv",
+          "at": [48, 0],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [16, 10]
+          },
+          "height": 3,
+          "up": 37.5
+        },
+        {
+          "type": "stock-objects:b0xd0oj7",
+          "at": [48, 0],
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "open": 22.07
+          },
+          "height": 19.95,
+          "up": 14
+        },
+        {
+          "type": "stock-objects:b0xd0oj7",
+          "at": [48, 0],
+          "yaw": 1.571,
+          "scale": 1,
+          "footprint": {
+            "open": 22.07
+          },
+          "height": 19.95,
+          "up": 39
+        },
+        {
+          "type": "stock-objects:b0jgfmsx",
+          "at": [48, 14],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "open": 20.11
+          },
+          "height": 22.08
+        },
+        {
+          "type": "stock-objects:b0jgfmsx",
+          "at": [48, -14],
+          "yaw": 3.142,
+          "scale": 1,
+          "footprint": {
+            "open": 20.11
+          },
+          "height": 22.08
+        },
+        {
+          "type": "stock-objects:b18yhq6b",
+          "at": [70, 0],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "open": 28.44
+          },
+          "height": 10.89
+        },
+        {
+          "type": "stock-objects:b0pmpxzo",
+          "at": [56, 8],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [7.63, 0.5]
+          },
+          "height": 7.8
+        }
+      ],
+      "lights": []
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "hold",
+      "upper": "deck",
+      "foot": [-16, 0],
+      "head": [-4, 0],
+      "width": 5,
+      "rail": true
+    },
+    {
+      "kind": "stairs",
+      "lower": "deck",
+      "upper": "aft",
+      "foot": [-22, 12],
+      "head": [-37, 12],
+      "width": 4
+    },
+    {
+      "kind": "stairs",
+      "lower": "deck",
+      "upper": "fore",
+      "foot": [18, -12],
+      "head": [32, -12],
+      "width": 4
+    }
+  ],
+  "collection": "5q7jqewv"
+}

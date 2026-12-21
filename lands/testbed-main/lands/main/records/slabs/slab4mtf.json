@@ -1,0 +1,13 @@
+{
+  "id": "slab4mtf",
+  "at": [-334, 88.46, 724],
+  "turn": [-90, -32, 0],
+  "outline": [
+    [36, 42.45],
+    [0, 0],
+    [72, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru030"
+}

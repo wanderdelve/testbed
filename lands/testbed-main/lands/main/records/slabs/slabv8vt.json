@@ -1,0 +1,14 @@
+{
+  "id": "slabv8vt",
+  "at": [-416, 78.06, 1176],
+  "turn": [-90, -25, 0],
+  "outline": [
+    [0, 0],
+    [60, 0],
+    [60, -22.07],
+    [0, -22.07]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru064"
+}

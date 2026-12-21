@@ -1,0 +1,24 @@
+{
+  "id": "tbkill01",
+  "name": "Kill: wolves",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "rewards": {
+    "xp": 100
+  },
+  "text": {
+    "offer": "Kill objective with a count. The wolves are 300 ft west.",
+    "summary": "Kill 3 wolves west of the hub.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:wolf",
+      "count": 3
+    }
+  ],
+  "notes": "Kill objective with a count. The wolves are 300 ft west."
+}

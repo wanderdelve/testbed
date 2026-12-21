@@ -1,0 +1,14 @@
+{
+  "id": "slabh2dn",
+  "at": [-360, 51, 544],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [96, 0],
+    [96, 64],
+    [0, 64]
+  ],
+  "thickness": 1.5,
+  "surface": "stone",
+  "template": "bstru021"
+}

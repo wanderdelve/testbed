@@ -1,0 +1,14 @@
+{
+  "id": "slabepko",
+  "at": [333, 51, 749],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [18, 0],
+    [26, 0],
+    [26, 13],
+    [18, 13]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru052"
+}

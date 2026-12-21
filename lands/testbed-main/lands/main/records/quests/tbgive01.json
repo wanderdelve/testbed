@@ -1,0 +1,27 @@
+{
+  "id": "tbgive01",
+  "name": "Delivery: item handed to you",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "turnIn": "bram0001",
+  "given": [
+    {
+      "item": "stock-gameplay:junk-torn-parchment",
+      "count": 1
+    }
+  ],
+  "text": {
+    "offer": "The quest hands you the item, and takes it back if you abandon.",
+    "summary": "Take this parchment to Bram.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "stock-gameplay:junk-torn-parchment"
+    }
+  ],
+  "notes": "The quest hands you the item, and takes it back if you abandon."
+}

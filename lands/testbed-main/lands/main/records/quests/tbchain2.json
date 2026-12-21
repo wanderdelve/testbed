@@ -1,0 +1,22 @@
+{
+  "id": "tbchain2",
+  "name": "Chain 2 of 3",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "next": "tbchain3",
+  "turnIn": "bram0001",
+  "text": {
+    "offer": "Only offered once Chain 1 is finished. Bram gives the third part.",
+    "summary": "Speak with Bram.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "talk": "bram0001"
+    }
+  ],
+  "notes": "Only offered once Chain 1 is finished. Bram gives the third part."
+}

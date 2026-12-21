@@ -1,0 +1,17 @@
+{
+  "id": "lit6rzdg",
+  "at": [271.1, 50, 90.2],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [271.1, 90.2],
+      [242.8, 140.1],
+      [195.6, 108.9],
+      [228.6, 47.1]
+    ],
+    "loop": true
+  },
+  "creature": "stock-gameplay:deer",
+  "respawn": 30
+}

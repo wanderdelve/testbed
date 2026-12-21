@@ -1,0 +1,14 @@
+{
+  "id": "alch0001",
+  "npc": "villager",
+  "name": "Alchemist Maren",
+  "levels": 10,
+  "at": [-49, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Alchemy Trainer",
+  "trains": {
+    "profession": "alchemy",
+    "upTo": "Journeyman"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "minr0001",
+  "npc": "villager",
+  "name": "Miner Osk",
+  "levels": 10,
+  "at": [-37, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Mining Trainer",
+  "trains": {
+    "profession": "mining",
+    "upTo": "Journeyman"
+  }
+}

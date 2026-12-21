@@ -1,0 +1,16 @@
+{
+  "id": "slabr3o1",
+  "at": [199.5, 61, 1339.52],
+  "turn": [90, -46.64, 0],
+  "outline": [
+    [0, 0],
+    [7.04, 0],
+    [3.52, 12.38]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#9a8a5a",
+    "preset": "thatch"
+  },
+  "template": "bstru089"
+}

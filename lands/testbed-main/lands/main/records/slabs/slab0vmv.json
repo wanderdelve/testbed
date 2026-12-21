@@ -1,0 +1,14 @@
+{
+  "id": "slab0vmv",
+  "at": [-140, 51, 546],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [56, 0],
+    [56, 44],
+    [0, 44]
+  ],
+  "thickness": 1.5,
+  "surface": "flagstones",
+  "template": "bstru023"
+}

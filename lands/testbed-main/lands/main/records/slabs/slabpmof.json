@@ -1,0 +1,14 @@
+{
+  "id": "slabpmof",
+  "at": [184, 50, 922],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [0, 0],
+    [6, 0],
+    [6, 4],
+    [0, 4]
+  ],
+  "thickness": 1.2,
+  "surface": "stone",
+  "template": "bstru038"
+}

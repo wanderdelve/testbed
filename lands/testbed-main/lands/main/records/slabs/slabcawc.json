@@ -1,0 +1,17 @@
+{
+  "id": "slabcawc",
+  "at": [-402, 51, 1231],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [2, 0],
+    [2, 16],
+    [0, 16]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#b8b2a6",
+    "preset": "marble"
+  },
+  "template": "bstru064"
+}

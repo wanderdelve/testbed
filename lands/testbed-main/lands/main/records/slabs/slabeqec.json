@@ -1,0 +1,14 @@
+{
+  "id": "slabeqec",
+  "at": [-46, 50.1, 1018],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [92, 0],
+    [92, 76],
+    [0, 76]
+  ],
+  "thickness": 0.2,
+  "surface": "packedEarth",
+  "template": "bstru055"
+}

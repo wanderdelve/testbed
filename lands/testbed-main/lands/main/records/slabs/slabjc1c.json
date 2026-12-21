@@ -1,0 +1,17 @@
+{
+  "id": "slabjc1c",
+  "at": [-428, 63.33, 1040],
+  "turn": [90, -35, 0],
+  "outline": [
+    [0, 0],
+    [-60, 0],
+    [-48, 14.65],
+    [-12, 14.65]
+  ],
+  "thickness": 0.6,
+  "surface": {
+    "color": "#77736c",
+    "pattern": "rock"
+  },
+  "template": "bstru043"
+}

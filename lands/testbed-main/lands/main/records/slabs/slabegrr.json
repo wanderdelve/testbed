@@ -1,0 +1,14 @@
+{
+  "id": "slabegrr",
+  "at": [-148, 75, 1332],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [8, 0],
+    [8, 4],
+    [0, 4]
+  ],
+  "thickness": 1,
+  "surface": "flagstones",
+  "template": "bstru084"
+}

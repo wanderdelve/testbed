@@ -1,0 +1,29 @@
+{
+  "id": "tbmulti1",
+  "name": "Several objectives",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "text": {
+    "offer": "Three objectives of different kinds on one quest.",
+    "summary": "Kill a wolf, speak with Tove and reach the far marker.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "kill": "stock-gameplay:wolf"
+    },
+    {
+      "id": "b",
+      "talk": "tove0001"
+    },
+    {
+      "id": "c",
+      "reach": "areafar1",
+      "text": "Reach the far marker"
+    }
+  ],
+  "notes": "Three objectives of different kinds on one quest."
+}

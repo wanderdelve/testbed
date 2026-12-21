@@ -1,0 +1,17 @@
+{
+  "id": "lit79dro",
+  "at": [345, 50, 107.8],
+  "yaw": 0,
+  "levels": 5,
+  "patrol": {
+    "points": [
+      [345, 107.8],
+      [332.5, 135.6],
+      [289.5, 112.5],
+      [316.7, 60.8]
+    ],
+    "loop": true
+  },
+  "npc": "villager",
+  "name": "Lamplighter"
+}

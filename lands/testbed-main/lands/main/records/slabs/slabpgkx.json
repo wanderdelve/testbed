@@ -1,0 +1,14 @@
+{
+  "id": "slabpgkx",
+  "at": [-15.72, 51, 876],
+  "turn": [-45, -90, 0],
+  "outline": [
+    [0, 0],
+    [16.57, 0],
+    [16.57, 13],
+    [0, 13]
+  ],
+  "thickness": 2,
+  "surface": "stoneBlocks",
+  "template": "bstru036"
+}

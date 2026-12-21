@@ -1,0 +1,21 @@
+{
+  "id": "slabfrzb",
+  "at": [-296, 51, 1202],
+  "turn": [-90, -90, 0],
+  "outline": [
+    [0, 0],
+    [22, 0],
+    [22, 9],
+    [30, 9],
+    [30, 0],
+    [52, 0],
+    [52, 10],
+    [0, 10]
+  ],
+  "thickness": 2,
+  "surface": {
+    "color": "#6a665e",
+    "preset": "stoneBlocks"
+  },
+  "template": "bstru065"
+}

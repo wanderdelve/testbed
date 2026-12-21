@@ -1,0 +1,627 @@
+{
+  "id": "bstk0055",
+  "version": 1,
+  "name": "Orc war tower",
+  "tags": ["orc", "savage", "camp", "tower", "lookout", "hostile"],
+  "theme": "stock-objects:savage",
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 15,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-10, -22, 10, 0]
+        },
+        {
+          "op": "cut",
+          "rect": [-9, -21, -7, -19]
+        },
+        {
+          "op": "cut",
+          "rect": [7, -21, 9, -19]
+        },
+        {
+          "op": "cut",
+          "rect": [-9, -3, -7, -1]
+        },
+        {
+          "op": "cut",
+          "rect": [7, -3, 9, -1]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-9, -21],
+          "to": [-7, -21]
+        },
+        {
+          "from": [-7, -21],
+          "to": [-7, -19]
+        },
+        {
+          "from": [-7, -19],
+          "to": [-9, -19]
+        },
+        {
+          "from": [-9, -19],
+          "to": [-9, -21]
+        },
+        {
+          "from": [7, -21],
+          "to": [9, -21]
+        },
+        {
+          "from": [9, -21],
+          "to": [9, -19]
+        },
+        {
+          "from": [9, -19],
+          "to": [7, -19]
+        },
+        {
+          "from": [7, -19],
+          "to": [7, -21]
+        },
+        {
+          "from": [-9, -3],
+          "to": [-7, -3]
+        },
+        {
+          "from": [-7, -3],
+          "to": [-7, -1]
+        },
+        {
+          "from": [-7, -1],
+          "to": [-9, -1]
+        },
+        {
+          "from": [-9, -1],
+          "to": [-9, -3]
+        },
+        {
+          "from": [7, -3],
+          "to": [9, -3]
+        },
+        {
+          "from": [9, -3],
+          "to": [9, -1]
+        },
+        {
+          "from": [9, -1],
+          "to": [7, -1]
+        },
+        {
+          "from": [7, -1],
+          "to": [7, -3]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-10, -22],
+            [10, -22],
+            [10, 0],
+            [-10, 0]
+          ],
+          "theme": "stock-objects:yard"
+        }
+      ],
+      "areas": [
+        [
+          [-10, -22],
+          [10, -22],
+          [10, 0],
+          [-10, 0]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-9, -21],
+          "to": [-7, -21],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-7, -21],
+          "to": [-7, -19],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-7, -19],
+          "to": [-9, -19],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-9, -19],
+          "to": [-9, -21],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [7, -21],
+          "to": [9, -21],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [9, -21],
+          "to": [9, -19],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [9, -19],
+          "to": [7, -19],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [7, -19],
+          "to": [7, -21],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-9, -3],
+          "to": [-7, -3],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-7, -3],
+          "to": [-7, -1],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-7, -1],
+          "to": [-9, -1],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-9, -1],
+          "to": [-9, -3],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [7, -3],
+          "to": [9, -3],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [9, -3],
+          "to": [9, -1],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [9, -1],
+          "to": [7, -1],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [7, -1],
+          "to": [7, -3],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        }
+      ],
+      "holes": [
+        [
+          [-9, -21],
+          [-9, -19],
+          [-7, -19],
+          [-7, -21]
+        ],
+        [
+          [-9, -3],
+          [-9, -1],
+          [-7, -1],
+          [-7, -3]
+        ],
+        [
+          [7, -21],
+          [7, -19],
+          [9, -19],
+          [9, -21]
+        ],
+        [
+          [7, -3],
+          [7, -1],
+          [9, -1],
+          [9, -3]
+        ]
+      ],
+      "lights": []
+    },
+    {
+      "id": "deck",
+      "y": 16,
+      "thickness": 1,
+      "height": 9,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-10, -22, 10, 0]
+        },
+        {
+          "op": "cut",
+          "rect": [-9, -21, -7, -19]
+        },
+        {
+          "op": "cut",
+          "rect": [7, -21, 9, -19]
+        },
+        {
+          "op": "cut",
+          "rect": [-9, -3, -7, -1]
+        },
+        {
+          "op": "cut",
+          "rect": [7, -3, 9, -1]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-9, -21],
+          "to": [-7, -21]
+        },
+        {
+          "from": [-7, -21],
+          "to": [-7, -19]
+        },
+        {
+          "from": [-7, -19],
+          "to": [-9, -19]
+        },
+        {
+          "from": [-9, -19],
+          "to": [-9, -21]
+        },
+        {
+          "from": [7, -21],
+          "to": [9, -21]
+        },
+        {
+          "from": [9, -21],
+          "to": [9, -19]
+        },
+        {
+          "from": [9, -19],
+          "to": [7, -19]
+        },
+        {
+          "from": [7, -19],
+          "to": [7, -21]
+        },
+        {
+          "from": [-9, -3],
+          "to": [-7, -3]
+        },
+        {
+          "from": [-7, -3],
+          "to": [-7, -1]
+        },
+        {
+          "from": [-7, -1],
+          "to": [-9, -1]
+        },
+        {
+          "from": [-9, -1],
+          "to": [-9, -3]
+        },
+        {
+          "from": [7, -3],
+          "to": [9, -3]
+        },
+        {
+          "from": [9, -3],
+          "to": [9, -1]
+        },
+        {
+          "from": [9, -1],
+          "to": [7, -1]
+        },
+        {
+          "from": [7, -1],
+          "to": [7, -3]
+        },
+        {
+          "from": [-10, -22],
+          "to": [10, -22],
+          "rail": true
+        },
+        {
+          "from": [10, -22],
+          "to": [10, 0],
+          "rail": true
+        },
+        {
+          "from": [10, 0],
+          "to": [-10, 0],
+          "rail": true
+        },
+        {
+          "from": [-10, 0],
+          "to": [-10, -22],
+          "rail": true
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-10, -22],
+            [10, -22],
+            [10, 0],
+            [-10, 0]
+          ],
+          "theme": "stock-objects:deck"
+        }
+      ],
+      "areas": [
+        [
+          [-10, -22],
+          [10, -22],
+          [10, 0],
+          [-10, 0]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [-9, -21],
+          "to": [-7, -21],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-7, -21],
+          "to": [-7, -19],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-7, -19],
+          "to": [-9, -19],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-9, -19],
+          "to": [-9, -21],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [7, -21],
+          "to": [9, -21],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [9, -21],
+          "to": [9, -19],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [9, -19],
+          "to": [7, -19],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [7, -19],
+          "to": [7, -21],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-9, -3],
+          "to": [-7, -3],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-7, -3],
+          "to": [-7, -1],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-7, -1],
+          "to": [-9, -1],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-9, -1],
+          "to": [-9, -3],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [7, -3],
+          "to": [9, -3],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [9, -3],
+          "to": [9, -1],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [9, -1],
+          "to": [7, -1],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [7, -1],
+          "to": [7, -3],
+          "paint": {
+            "left": "logs",
+            "right": "logs"
+          }
+        },
+        {
+          "from": [-10, -22],
+          "to": [10, -22],
+          "rail": true
+        },
+        {
+          "from": [10, -22],
+          "to": [10, 0],
+          "rail": true
+        },
+        {
+          "from": [10, 0],
+          "to": [-10, 0],
+          "rail": true
+        },
+        {
+          "from": [-10, 0],
+          "to": [-10, -22],
+          "rail": true
+        }
+      ],
+      "holes": [
+        [
+          [-9, -21],
+          [-9, -19],
+          [-7, -19],
+          [-7, -21]
+        ],
+        [
+          [-9, -3],
+          [-9, -1],
+          [-7, -1],
+          [-7, -3]
+        ],
+        [
+          [7, -21],
+          [7, -19],
+          [9, -19],
+          [9, -21]
+        ],
+        [
+          [7, -3],
+          [7, -1],
+          [9, -1],
+          [9, -3]
+        ]
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:bfort002",
+          "at": [5, -11],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [2.6, 2.6]
+          },
+          "height": 6
+        }
+      ],
+      "lights": []
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "ground",
+      "upper": "deck",
+      "foot": [-4, -3],
+      "head": [-4, -19],
+      "width": 4,
+      "rail": true
+    }
+  ],
+  "roofs": [
+    {
+      "outline": [
+        [-10, -22],
+        [10, -22],
+        [10, 0],
+        [-10, 0]
+      ],
+      "y": 25,
+      "style": "hip",
+      "pitch": 30,
+      "overhang": 2
+    }
+  ],
+  "collection": "vfqqrp8x"
+}

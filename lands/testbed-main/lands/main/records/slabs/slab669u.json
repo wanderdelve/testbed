@@ -1,0 +1,13 @@
+{
+  "id": "slab669u",
+  "at": [-596, 68.54, 724],
+  "turn": [90, -30, 0],
+  "outline": [
+    [0, 0],
+    [-20, 23.09],
+    [-40, 0]
+  ],
+  "thickness": 0.6,
+  "surface": "clayTiles",
+  "template": "bstru028"
+}

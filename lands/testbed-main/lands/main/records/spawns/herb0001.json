@@ -1,0 +1,14 @@
+{
+  "id": "herb0001",
+  "npc": "villager",
+  "name": "Herbalist Wenna",
+  "levels": 10,
+  "at": [-61, 50, -19],
+  "yaw": 0,
+  "wander": 0,
+  "title": "Herbalism Trainer",
+  "trains": {
+    "profession": "herbalism",
+    "upTo": "Journeyman"
+  }
+}

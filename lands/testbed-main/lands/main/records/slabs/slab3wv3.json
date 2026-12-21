@@ -1,0 +1,14 @@
+{
+  "id": "slab3wv3",
+  "at": [184, 50, 922],
+  "turn": [-180, -90, 0],
+  "outline": [
+    [26, 0],
+    [38, 0],
+    [38, 4],
+    [26, 4]
+  ],
+  "thickness": 1.2,
+  "surface": "stone",
+  "template": "bstru038"
+}

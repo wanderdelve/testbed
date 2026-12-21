@@ -1,0 +1,14 @@
+{
+  "id": "slabqipt",
+  "at": [-328, 110, 1046.63],
+  "turn": [90, -90, 0],
+  "outline": [
+    [0, 0],
+    [13.26, 0],
+    [13.26, 12],
+    [0, 12]
+  ],
+  "thickness": 1.5,
+  "surface": "plaster",
+  "template": "bstru044"
+}

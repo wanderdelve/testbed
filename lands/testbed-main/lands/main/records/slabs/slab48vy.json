@@ -1,0 +1,14 @@
+{
+  "id": "slab48vy",
+  "at": [-496, 70.73, 1176],
+  "turn": [-90, -35, 0],
+  "outline": [
+    [0, 0],
+    [32, 0],
+    [32, -14.65],
+    [0, -14.65]
+  ],
+  "thickness": 0.6,
+  "surface": "slateTiles",
+  "template": "bstru063"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "slabuja0",
+  "kind": "stairs",
+  "at": [204, 73, 609],
+  "turn": [90, -40.24, 0],
+  "outline": [
+    [0, 0],
+    [6, 0],
+    [6, 34.06],
+    [0, 34.06]
+  ],
+  "thickness": 1,
+  "surface": "stoneBlocks",
+  "steps": 37,
+  "template": "bstru025"
+}

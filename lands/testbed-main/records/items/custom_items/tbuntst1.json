@@ -1,0 +1,18 @@
+{
+  "id": "tbuntst1",
+  "name": "Untested Wolf Sample",
+  "icon": "poison-bottle",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "Test it with a sampling kit.",
+  "makes": {
+    "item": "tbtestd1",
+    "uses": [
+      {
+        "item": "tbkit001"
+      }
+    ],
+    "chance": 0.6
+  }
+}

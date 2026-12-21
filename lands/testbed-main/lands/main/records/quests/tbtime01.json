@@ -1,0 +1,16 @@
+{
+  "id": "tbtime01",
+  "name": "Timed: hand in within 90 seconds",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "turnIn": "bram0001",
+  "timeLimit": 90,
+  "text": {
+    "offer": "Time limit: you have 90 seconds from taking this to hand it in to Scout Bram, or it fails. The tracker counts down, and the time runs on while you're logged out.",
+    "summary": "Get to Scout Bram within 90 seconds.",
+    "waiting": "Not yet.",
+    "done": "Just in time."
+  },
+  "notes": "Time limit: you have 90 seconds from taking this to hand it in to Scout Bram, or it fails. The tracker counts down, and the time runs on while you're logged out."
+}

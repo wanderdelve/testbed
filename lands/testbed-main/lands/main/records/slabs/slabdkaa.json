@@ -1,0 +1,14 @@
+{
+  "id": "slabdkaa",
+  "at": [-426, 52, 1180.5],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [20, 0],
+    [20, 7.5],
+    [0, 7.5]
+  ],
+  "thickness": 1,
+  "surface": "marble",
+  "template": "bstru064"
+}

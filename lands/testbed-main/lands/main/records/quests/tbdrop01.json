@@ -1,0 +1,27 @@
+{
+  "id": "tbdrop01",
+  "name": "Bring: creature drops",
+  "level": 1,
+  "zone": "tbwest01",
+  "giver": "elsa0001",
+  "text": {
+    "offer": "Wolves drop this item only for those on the quest.",
+    "summary": "Collect 2 claws from wolves.",
+    "waiting": "Not yet.",
+    "done": "Well done."
+  },
+  "objectives": [
+    {
+      "id": "a",
+      "bring": "stock-gameplay:junk-bent-claw",
+      "count": 2,
+      "drops": [
+        {
+          "creature": "stock-gameplay:wolf",
+          "chance": 1
+        }
+      ]
+    }
+  ],
+  "notes": "Wolves drop this item only for those on the quest."
+}
