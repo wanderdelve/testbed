@@ -1,0 +1,12 @@
+{
+  "id": "73cgw8id",
+  "name": "test-chambers",
+  "at": [0.0, 50.0, 200.0],
+  "yaw": 0.0,
+  "width": 8.0,
+  "height": 10.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-22T22:29:35Z"
+  }
+}

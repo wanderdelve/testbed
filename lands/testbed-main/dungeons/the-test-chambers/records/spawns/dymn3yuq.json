@@ -1,0 +1,13 @@
+{
+  "id": "dymn3yuq",
+  "creature": "stock-gameplay:goblin",
+  "at": [25.0, 0.0, -80.0],
+  "yaw": 160.0,
+  "levels": [10, 10],
+  "respawn": 300.0,
+  "pack": "pull-2",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-22T22:29:50Z"
+  }
+}

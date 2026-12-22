@@ -1,0 +1,12 @@
+{
+  "id": "d6pyqids",
+  "name": "test-chambers",
+  "at": [0.0, 0.0, 55.0],
+  "yaw": 3.1415953071795863,
+  "width": 8.0,
+  "height": 10.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-22T22:31:13Z"
+  }
+}
