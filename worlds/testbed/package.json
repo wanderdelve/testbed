@@ -1,7 +1,7 @@
 {
   "slug": "testbed",
   "name": "Testbed",
-  "version": "0.6",
+  "version": "0.7",
   "format": "1.0",
   "dependencies": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "slug": "testbed-main",
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "slug": "testbed-verdant",
