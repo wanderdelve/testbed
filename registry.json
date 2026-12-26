@@ -1,0 +1,380 @@
+{
+  "address": "https://github.com/wanderdelve/testbed/releases/download/{tag}/{file}",
+  "packages": [
+    {
+      "manifest": {
+        "slug": "testbed",
+        "name": "Testbed",
+        "version": "0.6",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0",
+            "hash": "6e615d2891aa0ae15c633e7be00351f7f42cf0b5174fcd9221285d0644579ad9"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0",
+            "hash": "5621de4b160121fb49e1333a2b14d5df35955694034a95db30bfba25ffb2732c"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "testbed-classes",
+            "version": "0.2"
+          },
+          {
+            "slug": "testbed-main",
+            "version": "0.2"
+          },
+          {
+            "slug": "testbed-verdant",
+            "version": "0.2"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "professions",
+            "world"
+          ],
+          "lands": [],
+          "assets": []
+        }
+      },
+      "hash": "17d170d6cee94090eda8e197fdf50eadae012a340ffa9e1f6df29c2bd60711b9",
+      "size": 1988,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/worlds/testbed-0.6/testbed-0.6-17d170d6.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed-classes",
+        "name": "Testbed classes",
+        "version": "0.2",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [
+            "classes"
+          ],
+          "lands": [],
+          "assets": []
+        }
+      },
+      "hash": "355a3fd99fa4dc8d73c1a3889d2d91ea3524a77d3dad37525dfbb194e06ede7f",
+      "size": 4843,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-classes-0.2/testbed-classes-0.2-355a3fd9.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed-main",
+        "name": "Testbed main",
+        "version": "0.2",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          },
+          {
+            "slug": "testbed-classes",
+            "version": "0.2"
+          }
+        ],
+        "holds": {
+          "records": [
+            "items",
+            "npcs",
+            "structure-collections",
+            "structures"
+          ],
+          "lands": [
+            "main"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "993bc0e9726893adf3c391dae5e00e46c0311b55b862d327e6ffe9928bf1bf9e",
+      "size": 246124,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-main-0.2/testbed-main-0.2-993bc0e9.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed-verdant",
+        "name": "Testbed verdant",
+        "version": "0.2",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "items",
+            "npcs",
+            "structure-collections",
+            "structures"
+          ],
+          "lands": [
+            "verdant"
+          ],
+          "dungeons": [
+            "the-two-rooms"
+          ],
+          "assets": [
+            "icons",
+            "lore",
+            "scores"
+          ]
+        }
+      },
+      "hash": "d035e5b8121704d78572f4daf30b0ca5734b901c630b9220ce64988d6794c759",
+      "size": 10100241,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-verdant-0.2/testbed-verdant-0.2-d035e5b8.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed-main",
+        "name": "Testbed main",
+        "version": "0.3",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          },
+          {
+            "slug": "testbed-classes",
+            "version": "0.2"
+          }
+        ],
+        "holds": {
+          "records": [
+            "items",
+            "npcs",
+            "structure-collections",
+            "structures"
+          ],
+          "lands": [
+            "main"
+          ],
+          "dungeons": [
+            "the-test-chambers"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "3408803f0533b7da7cb311287423dccdc037ded09fb996faaff92043b820ce75",
+      "size": 247659,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-main-0.3/testbed-main-0.3-3408803f.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed",
+        "name": "Testbed",
+        "version": "0.7",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0",
+            "hash": "6e615d2891aa0ae15c633e7be00351f7f42cf0b5174fcd9221285d0644579ad9"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0",
+            "hash": "5621de4b160121fb49e1333a2b14d5df35955694034a95db30bfba25ffb2732c"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "testbed-classes",
+            "version": "0.2"
+          },
+          {
+            "slug": "testbed-main",
+            "version": "0.3"
+          },
+          {
+            "slug": "testbed-verdant",
+            "version": "0.2"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "professions",
+            "world"
+          ],
+          "lands": [],
+          "assets": []
+        }
+      },
+      "hash": "b3f47c2007807e1b20a9806496b718bd0ab372f529038aa91d6788caaece985d",
+      "size": 1991,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/worlds/testbed-0.7/testbed-0.7-b3f47c20.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed-verdant",
+        "name": "Testbed verdant",
+        "version": "0.3",
+        "format": "1.10",
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.2"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "items",
+            "npcs",
+            "structure-collections",
+            "structures"
+          ],
+          "lands": [
+            "verdant"
+          ],
+          "dungeons": [
+            "the-two-rooms"
+          ],
+          "assets": [
+            "icons",
+            "lore",
+            "scores"
+          ]
+        }
+      },
+      "hash": "2ba82f70bedc830b6c22bf49082058f34eb8849cc63899e65d24e8b7f1de9769",
+      "size": 10100261,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-verdant-0.3/testbed-verdant-0.3-2ba82f70.zip"
+    }
+  ]
+}
