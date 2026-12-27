@@ -1,7 +1,11 @@
 {
-  "id": "goblin0",
+  "id": "goblin2",
   "creature": "stock-gameplay:goblin",
-  "at": [13032, 29, 12878],
+  "at": [
+    2060.0,
+    10.0,
+    2056.0
+  ],
   "levels": 1,
   "pack": "a"
 }
