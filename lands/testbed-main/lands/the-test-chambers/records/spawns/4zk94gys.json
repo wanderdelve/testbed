@@ -1,9 +1,16 @@
 {
   "id": "4zk94gys",
   "creature": "stock-gameplay:goblin-firecaller",
-  "at": [35.0, 0.0, -208.0],
+  "at": [
+    2083.0,
+    10.0,
+    1950.0
+  ],
   "yaw": 160.0,
-  "levels": [10, 10],
+  "levels": [
+    10,
+    10
+  ],
   "respawn": 300.0,
   "$written": {
     "build": "unknown",

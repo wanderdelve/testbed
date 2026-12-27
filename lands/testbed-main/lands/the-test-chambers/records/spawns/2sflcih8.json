@@ -1,9 +1,16 @@
 {
   "id": "2sflcih8",
   "creature": "stock-gameplay:goblin-boss",
-  "at": [0.0, 0.0, -262.0],
+  "at": [
+    2048.0,
+    10.0,
+    1896.0
+  ],
   "yaw": 180.0,
-  "levels": [12, 12],
+  "levels": [
+    12,
+    12
+  ],
   "respawn": 300.0,
   "notes": "Placeholder boss until boss fights are built (#153).",
   "$written": {

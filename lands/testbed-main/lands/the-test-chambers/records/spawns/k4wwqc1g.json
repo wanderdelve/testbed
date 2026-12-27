@@ -1,9 +1,16 @@
 {
   "id": "k4wwqc1g",
   "creature": "stock-gameplay:goblin-brawler",
-  "at": [-25.0, 0.0, -55.0],
+  "at": [
+    2023.0,
+    10.0,
+    2103.0
+  ],
   "yaw": 210.0,
-  "levels": [10, 10],
+  "levels": [
+    10,
+    10
+  ],
   "respawn": 300.0,
   "$written": {
     "build": "unknown",

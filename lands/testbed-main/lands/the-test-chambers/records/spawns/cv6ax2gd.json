@@ -1,9 +1,16 @@
 {
   "id": "cv6ax2gd",
   "creature": "stock-gameplay:goblin-archer",
-  "at": [31.0, 0.0, -88.0],
+  "at": [
+    2079.0,
+    10.0,
+    2070.0
+  ],
   "yaw": 160.0,
-  "levels": [10, 10],
+  "levels": [
+    10,
+    10
+  ],
   "respawn": 300.0,
   "pack": "pull-2",
   "$written": {

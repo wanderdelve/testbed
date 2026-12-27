@@ -1,7 +1,11 @@
 {
   "id": "a7o3st21",
   "structure": "yvvip6lu",
-  "at": [0.0, 0.0, 60.0],
+  "at": [
+    2048.0,
+    10.0,
+    2218.0
+  ],
   "turn": 0.0,
   "$written": {
     "build": "unknown",

@@ -1,9 +1,16 @@
 {
   "id": "8sr8ec5x",
   "creature": "stock-gameplay:goblin-cutthroat",
-  "at": [-35.0, 0.0, -192.0],
+  "at": [
+    2013.0,
+    10.0,
+    1966.0
+  ],
   "yaw": 200.0,
-  "levels": [10, 10],
+  "levels": [
+    10,
+    10
+  ],
   "respawn": 300.0,
   "pack": "pull-3",
   "$written": {
