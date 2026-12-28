@@ -193,9 +193,6 @@
           "lands": [
             "verdant"
           ],
-          "dungeons": [
-            "the-two-rooms"
-          ],
           "assets": [
             "icons",
             "lore",
@@ -248,9 +245,6 @@
           ],
           "lands": [
             "main"
-          ],
-          "dungeons": [
-            "the-test-chambers"
           ],
           "assets": []
         }
@@ -361,9 +355,6 @@
           ],
           "lands": [
             "verdant"
-          ],
-          "dungeons": [
-            "the-two-rooms"
           ],
           "assets": [
             "icons",
