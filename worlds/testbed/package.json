@@ -1,7 +1,7 @@
 {
   "slug": "testbed",
   "name": "Testbed",
-  "version": "0.10",
+  "version": "0.11",
   "format": "2.0",
   "dependencies": [
     {
@@ -26,8 +26,8 @@
     },
     {
       "slug": "stock-audio",
-      "version": "1.1",
-      "hash": "e45acaef98a1f5508bf03f01da7d076b5e169de226ba7f371be3e93aceea2685"
+      "version": "1.2",
+      "hash": "cc779c7b9b87f1849ee554079ffe26290bdbe47089086bc739a2a15cb20cd172"
     },
     {
       "slug": "testbed-classes",
