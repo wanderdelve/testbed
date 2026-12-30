@@ -1,13 +1,13 @@
 {
   "slug": "testbed",
   "name": "Testbed",
-  "version": "0.12",
+  "version": "0.13",
   "format": "2.0",
   "dependencies": [
     {
       "slug": "stock-objects",
-      "version": "1.14",
-      "hash": "72bbad05c2fa481939eaa85d9a9fc460beb4b2ae4d73d2670f5399e15a49e511"
+      "version": "1.15",
+      "hash": "e776407c48e196d4e8a6b1c4b94dfb0bd7018c209b09de084caa6321f57e5e8b"
     },
     {
       "slug": "stock-gameplay",
