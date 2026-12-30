@@ -1,23 +1,23 @@
 {
   "slug": "testbed",
   "name": "Testbed",
-  "version": "0.11",
+  "version": "0.12",
   "format": "2.0",
   "dependencies": [
     {
       "slug": "stock-objects",
-      "version": "1.11",
-      "hash": "25dcd65d851f798f18b0319187935b8a9f4ffba6fc5aef7a516fda7297f37916"
+      "version": "1.14",
+      "hash": "72bbad05c2fa481939eaa85d9a9fc460beb4b2ae4d73d2670f5399e15a49e511"
     },
     {
       "slug": "stock-gameplay",
-      "version": "1.18",
-      "hash": "60659fb0ceaf6da82d97d3ea2003a0b26da6e70138ca8d7e78e7bfc217a73cd6"
+      "version": "1.21",
+      "hash": "26e7150ddff4e117b3c1345dccbc470ba18a77740755612edebe26fcd070d5c4"
     },
     {
       "slug": "stock-grounds",
-      "version": "1.2",
-      "hash": "218bc115ee1a5f7e5018abe17c5fdb12a155c95f7e80544332342f7c7e33ca2e"
+      "version": "1.7",
+      "hash": "114fae742343ac944792a947474205e638bb35acdc49e7a13b0daa3f03cf3be4"
     },
     {
       "slug": "stock-models",
