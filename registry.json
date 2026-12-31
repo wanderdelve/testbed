@@ -1078,6 +1078,58 @@
       "hash": "6e192bc78b621e0bfd981071385c65af5062d5f1df425f5d05855fb6e62a964d",
       "size": 248399,
       "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-main-0.6/testbed-main-0.6-6e192bc7.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed-verdant",
+        "name": "Testbed verdant",
+        "version": "0.6",
+        "format": "3.1",
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.2"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "dialogues",
+            "items",
+            "npcs",
+            "structure-collections",
+            "structures"
+          ],
+          "lands": [
+            "the-two-rooms",
+            "verdant"
+          ],
+          "assets": [
+            "icons",
+            "lore",
+            "scores"
+          ]
+        }
+      },
+      "hash": "c5b9c1ef9495dafe43634e4df251aed8298c5a2b29e3bb03ea3d3ce933fe0048",
+      "size": 10100881,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-verdant-0.6/testbed-verdant-0.6-c5b9c1ef.zip"
     }
   ]
 }
