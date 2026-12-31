@@ -2,7 +2,7 @@
   "slug": "testbed-verdant",
   "name": "Testbed verdant",
   "version": "0.5",
-  "format": "2.0",
+  "format": "3.1",
   "dependencies": [
     {
       "slug": "stock-objects",
