@@ -2,7 +2,7 @@
   "slug": "testbed",
   "name": "Testbed",
   "version": "0.13",
-  "format": "2.0",
+  "format": "3.1",
   "dependencies": [
     {
       "slug": "stock-objects",
