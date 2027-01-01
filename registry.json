@@ -1193,6 +1193,46 @@
       "hash": "2497315e021e56f7715464da5a59b41481dc1eef4dcd3c0c4b4f66c816453516",
       "size": 2008,
       "url": "https://github.com/wanderdelve/testbed/releases/download/worlds/testbed-0.14/testbed-0.14-2497315e.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed-classes",
+        "name": "Testbed classes",
+        "version": "0.5",
+        "format": "3.11",
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.22"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [
+            "classes"
+          ],
+          "lands": [],
+          "assets": []
+        }
+      },
+      "hash": "11f647b8cbaf9af53d1f56516472ab8589d07df91f192cb76dd772fcd8f0cb8b",
+      "size": 4858,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-classes-0.5/testbed-classes-0.5-11f647b8.zip"
     }
   ]
 }
