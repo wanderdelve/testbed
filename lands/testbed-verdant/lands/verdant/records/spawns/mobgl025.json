@@ -1,6 +1,6 @@
 {
   "id": "mobgl025",
-  "creature": "stock-gameplay:bandit-thief",
+  "creature": "stock-gameplay:thug",
   "at": [12642.5, null, 13776.7],
   "yaw": 257,
   "levels": [3, 4],
