@@ -1,13 +1,13 @@
 {
   "slug": "testbed",
   "name": "Testbed",
-  "version": "0.14",
+  "version": "0.15",
   "format": "3.1",
   "dependencies": [
     {
       "slug": "stock-objects",
-      "version": "1.17",
-      "hash": "57c4c6b8e88dad5a83a1431c42fc2f60b33104c73248487370a609961fbb41d1"
+      "version": "1.22",
+      "hash": "827fb9da55ba09b6a28a9dc254ed33cab25cf4379934ef81cecf31b126916d25"
     },
     {
       "slug": "stock-gameplay",
@@ -16,8 +16,8 @@
     },
     {
       "slug": "stock-grounds",
-      "version": "1.8",
-      "hash": "40642f798010929c0b65b555caea7b22466ac67beef600f15d4b1fcc861cf25f"
+      "version": "2.0",
+      "hash": "aee03c8a7bfa91567d63fed43f7c1b1c0eca2919fc3d00d1c33cded046450591"
     },
     {
       "slug": "stock-models",
@@ -31,15 +31,15 @@
     },
     {
       "slug": "testbed-classes",
-      "version": "0.4"
+      "version": "0.5"
     },
     {
       "slug": "testbed-main",
-      "version": "0.6"
+      "version": "0.7"
     },
     {
       "slug": "testbed-verdant",
-      "version": "0.6"
+      "version": "0.7"
     },
     {
       "slug": "stock-soundfonts",

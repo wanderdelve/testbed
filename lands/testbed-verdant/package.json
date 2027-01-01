@@ -1,12 +1,12 @@
 {
   "slug": "testbed-verdant",
   "name": "Testbed verdant",
-  "version": "0.6",
+  "version": "0.7",
   "format": "3.1",
   "dependencies": [
     {
       "slug": "stock-objects",
-      "version": "1.0"
+      "version": "1.22"
     },
     {
       "slug": "stock-gameplay",
@@ -14,7 +14,7 @@
     },
     {
       "slug": "stock-grounds",
-      "version": "1.0"
+      "version": "2.0"
     },
     {
       "slug": "stock-models",
