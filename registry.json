@@ -1655,6 +1655,69 @@
       "hash": "09a2f269febbc9f76537024b5d776d57b39aa902c5a36d438e4e752ffe8476e0",
       "size": 248421,
       "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-main-0.8/testbed-main-0.8-09a2f269.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed",
+        "name": "Testbed",
+        "version": "0.17",
+        "format": "4.1",
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.24",
+            "hash": "f2546f6d5e77ba121f9ca95570a9e1afa2cd766150557f2ae57aba474e3f4a26"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.26",
+            "hash": "696f770e1191e1f5d1d8ecf8a46e0881d766524fa3ff7944874953995f66a980"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.1",
+            "hash": "1d519126512bf8bf4baabb904a895857fba3bb6b01865e6ec27e8541f52d6bfc"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.27",
+            "hash": "4089af93b5456adee09ac2cb0ee99ccc2a8f33c1dff3c1cb1e495d41979ffec4"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.4",
+            "hash": "d9e0a2083c891420a7b636d36d849a430dad737ad59c9914201ff16adf258055"
+          },
+          {
+            "slug": "testbed-classes",
+            "version": "0.6"
+          },
+          {
+            "slug": "testbed-main",
+            "version": "0.8"
+          },
+          {
+            "slug": "testbed-verdant",
+            "version": "0.9"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.3",
+            "hash": "a65917153f52f2a1f03ad14e90013c289a6117cb5c514528d5b3b6010a3b911e"
+          }
+        ],
+        "holds": {
+          "records": [
+            "professions",
+            "world"
+          ],
+          "lands": [],
+          "assets": []
+        }
+      },
+      "hash": "fc3300df1a9d5d6238f6a499c274466f969be383ac7a7be49535fff0d17ee5fe",
+      "size": 2009,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/worlds/testbed-0.17/testbed-0.17-fc3300df.zip"
     }
   ]
 }
