@@ -1605,6 +1605,56 @@
       "hash": "c82dd94166984088b8bf448a8e46a195e3ba704d03458009dc4bd4f5270ef085",
       "size": 10100847,
       "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-verdant-0.9/testbed-verdant-0.9-c82dd941.zip"
+    },
+    {
+      "manifest": {
+        "slug": "testbed-main",
+        "name": "Testbed main",
+        "version": "0.8",
+        "format": "4.1",
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.24"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.26"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.1"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.27"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.4"
+          },
+          {
+            "slug": "testbed-classes",
+            "version": "0.6"
+          }
+        ],
+        "holds": {
+          "records": [
+            "items",
+            "npcs",
+            "structure-collections",
+            "structures"
+          ],
+          "lands": [
+            "main",
+            "the-test-chambers"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "09a2f269febbc9f76537024b5d776d57b39aa902c5a36d438e4e752ffe8476e0",
+      "size": 248421,
+      "url": "https://github.com/wanderdelve/testbed/releases/download/lands/testbed-main-0.8/testbed-main-0.8-09a2f269.zip"
     }
   ]
 }
